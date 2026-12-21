@@ -1,74 +1,258 @@
-[
- {
-  "title": "井上尚弥「破談」のバム戦に言及",
-  "link": "https://news.yahoo.co.jp/pickup/6607085?source=rss",
-  "source": "Yahoo!ニュース 主要",
-  "region": "jp",
-  "ts": 1797845756.0,
-  "summary": ""
- },
- {
-  "title": "激動期の安保:活況に沸く「御三家」　三菱電機、防衛特需で株価は4倍に",
-  "link": "https://mainichi.jp/articles/20261221/k00/00m/020/185000c",
-  "source": "毎日新聞",
-  "region": "jp",
-  "ts": 1797845669.0,
-  "summary": ""
- },
- {
-  "title": "蔵内前議長「金銭授受はございません」　福岡県議会の百条委でも否定",
-  "link": "http://www.asahi.com/articles/ASVDN12R8VDNTIPE01HM.html?ref=rss",
-  "source": "朝日新聞",
-  "region": "jp",
-  "ts": 1797845314.0,
-  "summary": ""
- },
- {
-  "title": "トラブル相次ぐ中古車IKKI 破産へ",
-  "link": "https://news.yahoo.co.jp/pickup/6607073?source=rss",
-  "source": "Yahoo!ニュース 経済",
-  "region": "jp",
-  "ts": 1797841380.0,
-  "summary": ""
- },
- {
-  "title": "駅で男性を切りつけたか 少女逮捕",
-  "link": "https://news.yahoo.co.jp/pickup/6607086?source=rss",
-  "source": "Yahoo!ニュース 主要",
-  "region": "jp",
-  "ts": 1797845724.0,
-  "summary": ""
- },
- {
-  "title": "イランでもGTA6禁止 規制の動き",
-  "link": "https://news.yahoo.co.jp/pickup/6607039?source=rss",
-  "source": "Yahoo!ニュース 国際",
-  "region": "world",
-  "ts": 1797817624.0,
-  "summary": ""
- },
- {
-  "title": "ガザ7割テント生活 16万張り水没",
-  "link": "https://news.yahoo.co.jp/pickup/6607034?source=rss",
-  "source": "Yahoo!ニュース 国際",
-  "region": "world",
-  "ts": 1797814357.0,
-  "summary": ""
- },
- {
-  "title": "中国のゴルフ場 急な閉鎖が相次ぐ",
-  "link": "https://news.yahoo.co.jp/pickup/6607020?source=rss",
-  "source": "Yahoo!ニュース 国際",
-  "region": "world",
-  "ts": 1797809160.0,
-  "summary": ""
- },
- {
-  "title": "米の移民「流出超過」懸念の声",
-  "link": "https://news.yahoo.co.jp/pickup/6607016?source=rss",
-  "source": "Yahoo!ニュース 国際",
-  "region": "world",
-  "ts": 1797807445.0,
-  "summary": ""
- }
-]
+{
+ "weather": [
+  {
+   "city": "東京",
+   "icon": "☀️",
+   "text": "快晴",
+   "hi": 10,
+   "lo": -1,
+   "pop": 0
+  },
+  {
+   "city": "千葉県(千葉市)",
+   "icon": "☀️",
+   "text": "快晴",
+   "hi": 10,
+   "lo": 1,
+   "pop": 2
+  }
+ ],
+ "news": [
+  {
+   "title": "川崎市発注の工事費漏らしたか　容疑で元公社職員を書類送検",
+   "link": "https://mainichi.jp/articles/20261221/k00/00m/310/297000c",
+   "source": "毎日新聞",
+   "region": "jp",
+   "ts": 1797851601.0,
+   "summary": ""
+  },
+  {
+   "title": "発達特性の子らポンコツ 市議発言",
+   "link": "https://news.yahoo.co.jp/pickup/6607096?source=rss",
+   "source": "Yahoo!ニュース 主要",
+   "region": "jp",
+   "ts": 1797851005.0,
+   "summary": ""
+  },
+  {
+   "title": "衛生隊員が「訓練」を目撃、陸幕長が臨時会見で明かす　3尉死亡事件",
+   "link": "http://www.asahi.com/articles/ASVDP14SWVDPUTIL009M.html?ref=rss",
+   "source": "朝日新聞",
+   "region": "jp",
+   "ts": 1797850580.0,
+   "summary": ""
+  },
+  {
+   "title": "神奈川・大和市長、ディスコで部下に「ノリ悪い」　パワハラ認定",
+   "link": "https://mainichi.jp/articles/20261221/k00/00m/310/301000c",
+   "source": "毎日新聞",
+   "region": "jp",
+   "ts": 1797851432.0,
+   "summary": ""
+  },
+  {
+   "title": "SnowMan渡辺翔太が骨折 TBS謝罪",
+   "link": "https://news.yahoo.co.jp/pickup/6607095?source=rss",
+   "source": "Yahoo!ニュース 主要",
+   "region": "jp",
+   "ts": 1797850547.0,
+   "summary": ""
+  },
+  {
+   "title": "イランでもGTA6禁止 規制の動き",
+   "link": "https://news.yahoo.co.jp/pickup/6607039?source=rss",
+   "source": "Yahoo!ニュース 国際",
+   "region": "world",
+   "ts": 1797817624.0,
+   "summary": ""
+  },
+  {
+   "title": "ガザ7割テント生活 16万張り水没",
+   "link": "https://news.yahoo.co.jp/pickup/6607034?source=rss",
+   "source": "Yahoo!ニュース 国際",
+   "region": "world",
+   "ts": 1797814357.0,
+   "summary": ""
+  },
+  {
+   "title": "中国のゴルフ場 急な閉鎖が相次ぐ",
+   "link": "https://news.yahoo.co.jp/pickup/6607020?source=rss",
+   "source": "Yahoo!ニュース 国際",
+   "region": "world",
+   "ts": 1797809160.0,
+   "summary": ""
+  },
+  {
+   "title": "米の移民「流出超過」懸念の声",
+   "link": "https://news.yahoo.co.jp/pickup/6607016?source=rss",
+   "source": "Yahoo!ニュース 国際",
+   "region": "world",
+   "ts": 1797807445.0,
+   "summary": ""
+  }
+ ],
+ "economy": [
+  {
+   "title": "【現物のみで300万円→26億円】勝つより「負けない」投資術／3800社中たった2社の中小型成長株を四季報で発掘／銘柄調査は1社2〜3時間まで／市況低迷期のマインドとは？／過去の大化け銘柄は？（前編） | ビジネス | 東洋経済オンライン",
+   "link": "https://toyokeizai.net/articles/-/968166?utm_source=rss&utm_medium=http&utm_campaign=link_back",
+   "source": "東洋経済オンライン",
+   "region": "biz",
+   "ts": 1797847200.0,
+   "summary": "元高校球児でフリーアナウンサーの上重聡がお送りする資産運用をテーマにした動画シリーズ。いつか「億り人」になれる日を目指して、資産運用の先輩からさまざまな極意を学んでいきます。今回のゲストは、中小型株…"
+  },
+  {
+   "title": "トラブル相次ぐ中古車IKKI 破産へ",
+   "link": "https://news.yahoo.co.jp/pickup/6607073?source=rss",
+   "source": "Yahoo!ニュース 経済",
+   "region": "biz",
+   "ts": 1797841380.0,
+   "summary": ""
+  },
+  {
+   "title": "｢劣化コピーじゃん｣｢リスペクトがない｣と批判殺到→企画者のポストで発売中止に⋯3COINSの｢ボドゲ炎上｣はなぜ起きたか | ライフ | 東洋経済オンライン",
+   "link": "https://toyokeizai.net/articles/-/968067?utm_source=rss&utm_medium=http&utm_campaign=link_back",
+   "source": "東洋経済オンライン",
+   "region": "biz",
+   "ts": 1797836400.0,
+   "summary": "クリスマス目前､パーティ需要に応え人気を集めるはずだった3COINSのボードゲーム新商品が､突如発売中止に。SNS炎上の背景には既存ゲームとの酷似が指摘され､クリエイターへのリスペクトが問われていま…"
+  },
+  {
+   "title": "パスワード管理文具 売り切れ続出",
+   "link": "https://news.yahoo.co.jp/pickup/6607065?source=rss",
+   "source": "Yahoo!ニュース 経済",
+   "region": "biz",
+   "ts": 1797835597.0,
+   "summary": ""
+  },
+  {
+   "title": "管理職の｢罰ゲーム｣化をどう打破するか…｢管理職になりたい正社員｣の割合が過去最低になったワケ | 政治・経済・投資 | 東洋経済オンライン",
+   "link": "https://toyokeizai.net/articles/-/967751?utm_source=rss&utm_medium=http&utm_campaign=link_back",
+   "source": "東洋経済オンライン",
+   "region": "biz",
+   "ts": 1797836400.0,
+   "summary": "近年､管理職を志望する正社員が過去最低となり､その背景には業務の高度化や精神的負担､給与面のメリット縮小が影響しています。管理職離れが進む今､企業に求められる対策や､管理職の本当の魅力とは何なのでし…"
+  },
+  {
+   "title": "NORTH FACE古着人気も新品課題",
+   "link": "https://news.yahoo.co.jp/pickup/6607062?source=rss",
+   "source": "Yahoo!ニュース 経済",
+   "region": "biz",
+   "ts": 1797832211.0,
+   "summary": ""
+  },
+  {
+   "title": "｢昔の名前で出ています｣と冷笑される小沢新党､それでも永田町が決して無視できない｢参院5議席｣という数字が持つ意味 | 政治・経済・投資 | 東洋経済オンライン",
+   "link": "https://toyokeizai.net/articles/-/968131?utm_source=rss&utm_medium=http&utm_campaign=link_back",
+   "source": "東洋経済オンライン",
+   "region": "biz",
+   "ts": 1797834600.0,
+   "summary": "｢政界の壊し屋｣と呼ばれた小沢一郎氏が､新たな自由党を旗揚げし再び表舞台に登場しました。永田町では冷淡な反応が相次ぐ中､小沢氏の\"最後の勝負\"は政界にどのような影響を与えるのでしょうか。"
+  },
+  {
+   "title": "「タコベル」が日本で増えぬ背景",
+   "link": "https://news.yahoo.co.jp/pickup/6607050?source=rss",
+   "source": "Yahoo!ニュース 経済",
+   "region": "biz",
+   "ts": 1797826397.0,
+   "summary": ""
+  },
+  {
+   "title": "自衛官の｢私的訓練｣死亡事件､イギリス･フランス･ドイツ軍にも存在する過酷な｢しごき｣と暴力を正当化する軍隊文化 | 政治・経済・投資 | 東洋経済オンライン",
+   "link": "https://toyokeizai.net/articles/-/968052?utm_source=rss&utm_medium=http&utm_campaign=link_back",
+   "source": "東洋経済オンライン",
+   "region": "biz",
+   "ts": 1797832800.0,
+   "summary": "自衛隊員の｢私的訓練｣による死亡事件。同様なケースは､欧州の軍隊にも過激な私的訓練や屈辱的な通過儀礼が黙認されてきました。規律や結束を理由に正当化されたその文化が､いまや社会の倫理観や人権意識と鋭く…"
+  },
+  {
+   "title": "首都圏の中古マンション価格下落",
+   "link": "https://news.yahoo.co.jp/pickup/6607042?source=rss",
+   "source": "Yahoo!ニュース 経済",
+   "region": "biz",
+   "ts": 1797822062.0,
+   "summary": ""
+  }
+ ],
+ "ai": [
+  {
+   "title": "プロンプトに埋め込む json.dumps()、ensure_ascii=False がないと日本語トークンが2.1〜4.5倍になる【4トークナイザーで実測】",
+   "link": "https://qiita.com/kaihatsu_kensho/items/557ff3dc08eba455a169",
+   "source": "Qiita LLM",
+   "region": "ai",
+   "ts": 1797850058.0,
+   "summary": "TL;DR\nプロンプトに埋め込む JSON を json.dumps(data) で作っているなら、ensure_ascii=False を付けてください。日本語の業務データ3種（各20件）を4つの公式トークナイザーで測ったところ、同じ内容でもトークン数が 52.7〜77..."
+  },
+  {
+   "title": "【診断スキル解剖 #1】Claude Code の /security-review は何を見て何を見ないか（中）探す観点と進め方",
+   "link": "https://zenn.dev/zuck3r/articles/cd5c45775862e2",
+   "source": "Zenn LLM",
+   "region": "ai",
+   "ts": 1797827338.0,
+   "summary": "「診断スキル解剖」シリーズでは、公開されているセキュリティ診断用のスキルやプロンプトの中身を読んで、どういう設計になっているのかを解説します。この記事は第1回 /security-review の中編です（全3本）。 上編では、/security-review の元になったプロンプト（anthropics/claude-code-security-review の .claude/commands"
+  },
+  {
+   "title": "Claudeで日本株をスクリーニングする：有価証券報告書の31項目と6つのプロンプト",
+   "link": "https://zenn.dev/tracer0tong/articles/112eec45a4a51c",
+   "source": "Zenn Claude",
+   "region": "ai",
+   "ts": 1797824764.0,
+   "summary": "Kabuken MCPサーバーの screen_companies が、有価証券報告書の31項目を条件にできるようになりました（2026年12月19日）。この記事では、Claudeにプロンプトを1つずつ渡しながら、無料の範囲から順に試します。 機能の全体像は、ブログの記事にまとめています： Kabukenは株価を扱わず、投資助言も行いません。この記事の結果は「条件を満たす企業の一覧」で、推奨ではあ"
+  },
+  {
+   "title": "AI顧客対応メールのプロンプト構築手順とブランドトーン点検リスト【コピペ用プロンプト2本＋16項目チェック】",
+   "link": "https://zenn.dev/andyailab/articles/7bba68848f396f",
+   "source": "Zenn ChatGPT",
+   "region": "ai",
+   "ts": 1797808796.0,
+   "summary": "「この度はお問い合わせいただき……」。AIに顧客メールを書かせると、だいたいこの一文から始まる。 AIを使った顧客対応メールの作成で、このような違和感を覚えたことはないだろうか。 この記事の結論： 自社のブランドボイスをAIに正確に認識させるための「定義シート」の作り方。 「いかにもAIが書いた」というロボット感や、自社らしさのない丁寧すぎる謝罪文は、読んだ相手に冷たい印象を与える。 かといって、"
+  },
+  {
+   "title": "Muse あれこれ 第14回: 実オンポリシー DPO と OPSD→Dr.GRPO",
+   "link": "https://qiita.com/hiyoko1729/items/81e1a2f9c2bfefce2d59",
+   "source": "Qiita LLM",
+   "region": "ai",
+   "ts": 1797851504.0,
+   "summary": "はじめに\nこんにちは、ひよこ🐣です。前回の第 13 回では、本番 v4 でファン口調にしたところ肯定バイアスが出た原因を 3 つ挙げ、v5 の処方箋をまとめました。\n今回はその続きとして、v5〜v7 の 3 バージョンを一気に追います。やったことは大きく 3 つです。\n\n..."
+  },
+  {
+   "title": "LLM WikiをObsidianで実装したらClaudeCodeが使うほど賢くなった",
+   "link": "https://zenn.dev/bigbridge/articles/bc384f5e34be82",
+   "source": "Zenn LLM",
+   "region": "ai",
+   "ts": 1797851088.0,
+   "summary": "別のプロジェクトを開くたび、Claude Code が初対面に戻る。好みも、前に踏んだミスも、決めたはずの方針も、全部リセットされる。 これに困って、LLM Wiki の考え方を取り入れた。脳をプロジェクトの外、Obsidian の Vault に出す。セッションの終わりに「おつかれさまでした」と言うと学びが溜まり、次のセッションの開始時に自動で読み込まれる。約7か月回して、仕事の進み方が変わった"
+  },
+  {
+   "title": "Claude Duetと低遅延に双方向通信する方式の検証 — CLI直接起床とRemote MCPによる送受信設計",
+   "link": "https://zenn.dev/nuits_jp/articles/2026-12-21-claude-duet-bidirectional-mcp",
+   "source": "Zenn Claude",
+   "region": "ai",
+   "ts": 1797851075.0,
+   "summary": "普段使っている claude.ai / アプリの常設パーソナルチャット（Claude Duet）とローカルプロセスを双方向通信させる構成として、Claude CLI による直接起床と Cloudflare Tunnel 経由の Remote MCP を組み合わせた送受信設計を検証しました。通知中継セッションを排した最新構成では、追加承認ゼロ・往復中央値 14.205秒（最短 10.502秒）での連"
+  },
+  {
+   "title": "AI文字起こしツール「Notta」、サイバー攻撃でサービス停止　顧客データへの影響を調査中",
+   "link": "https://www.itmedia.co.jp/news/article/2612/21/2000004260/",
+   "source": "ITmedia NEWS",
+   "region": "ai",
+   "ts": 1797849833.0,
+   "summary": "AI文字起こしツール「Notta」がサイバー攻撃を受け、サービスを停止している。Web版やスマートフォンアプリなどが利用できない状況が続いており、1?2日以内の再開を目指す。顧客データへの影響も調査中だ。"
+  },
+  {
+   "title": "なんてズボラなAIなんだ！ ― Codexの2万文字制限から考えるAIエージェントの説明責任",
+   "link": "https://qiita.com/comty/items/cd65f2670bcfc9041906",
+   "source": "Qiita ChatGPT",
+   "region": "ai",
+   "ts": 1797848504.0,
+   "summary": "はじめに\nなんてズボラなAIなんだ！\nCodexにChatGPTでの対話内容を参照させ、作業を依頼していたところ、どうにも情報の抜け漏れが多いことが気になりました。\nもっと丁寧に確認するように指示し、再調査させ、それでも情報が足りないため、さらに対話を重ねました。そこで..."
+  },
+  {
+   "title": "AI活用ハッキングが半年で91倍に急増、ハッキング被害が増える中で「重要な記録は紙に印刷」で対策する経営陣も",
+   "link": "https://gigazine.net/news/20261221-ai-cyberattacks/",
+   "source": "GIGAZINE",
+   "region": "ai",
+   "ts": 1797847500.0,
+   "summary": "AIを利用したデータ侵害は2026年7月から11月で91倍に増加したとサイバーセキュリティ企業が報告しており、一部の上場企業ではサイバー攻撃の身代金要求に備えて「サイバー交渉担当者」を雇っていたり、一部の経営幹部などが重要インフラへの攻撃に備えて重要なデータをオフラインで管理したり紙に印刷することを推奨したりとパニック状態に陥っています。続きを読む..."
+  }
+ ]
+}

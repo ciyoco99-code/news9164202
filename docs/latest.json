@@ -2,162 +2,178 @@
  "weather": [
   {
    "city": "東京",
-   "icon": "☁️",
-   "text": "くもり",
-   "hi": 10,
-   "lo": 0,
-   "pop": 2
+   "icon": "🌦️",
+   "text": "霧雨",
+   "hi": 12,
+   "lo": 2,
+   "pop": 17
   },
   {
    "city": "千葉県(千葉市)",
-   "icon": "☀️",
-   "text": "快晴",
-   "hi": 11,
-   "lo": 2,
-   "pop": 0
+   "icon": "🌦️",
+   "text": "霧雨",
+   "hi": 12,
+   "lo": 4,
+   "pop": 19
   }
  ],
  "news": [
   {
-   "title": "2027年度予算案の一般会計、150兆円超で調整　過去最大",
-   "link": "https://mainichi.jp/articles/20261221/k00/00m/020/339000c",
+   "title": "金銭授受疑惑の2県議、自民党会派を離脱　百条委出頭前に　福岡",
+   "link": "https://mainichi.jp/articles/20261222/k00/00m/310/274000c",
    "source": "毎日新聞",
    "region": "jp",
-   "ts": 1797891929.0,
+   "ts": 1797932188.0,
    "summary": ""
   },
   {
-   "title": "スーパー玉出運営に39億円を追徴",
-   "link": "https://news.yahoo.co.jp/pickup/6607123?source=rss",
+   "title": "中国人患者に差別的質問 賠償命令",
+   "link": "https://news.yahoo.co.jp/pickup/6607222?source=rss",
    "source": "Yahoo!ニュース 主要",
    "region": "jp",
-   "ts": 1797891439.0,
+   "ts": 1797931928.0,
    "summary": ""
   },
   {
-   "title": "次の国連トップの年内選出を断念　安保理、異例の臨時職を設置へ",
-   "link": "http://www.asahi.com/articles/ASVDP5J0FVDPUHBI00YM.html?ref=rss",
+   "title": "大和証券G、株担保のローン強化　上限3千万円→10億円　社長表明",
+   "link": "http://www.asahi.com/articles/ASVDQ31QCVDQULFA01KM.html?ref=rss",
    "source": "朝日新聞",
    "region": "jp",
-   "ts": 1797890555.0,
+   "ts": 1797931069.0,
    "summary": ""
   },
   {
-   "title": "「ルックバック」で話題の風景に潜む歴史　火山学者がロケ地解説",
-   "link": "https://mainichi.jp/articles/20261221/k00/00m/310/068000c",
+   "title": "名古屋のスプレー噴射強盗　容疑者は覆面姿の2人組、車で逃走",
+   "link": "https://mainichi.jp/articles/20261222/k00/00m/310/265000c",
    "source": "毎日新聞",
    "region": "jp",
-   "ts": 1797891311.0,
+   "ts": 1797931888.0,
    "summary": ""
   },
   {
-   "title": "勤務間休息確保へ 措置義務化案",
-   "link": "https://news.yahoo.co.jp/pickup/6607122?source=rss",
+   "title": "映画ちいかわの特典発表 3万種超",
+   "link": "https://news.yahoo.co.jp/pickup/6607214?source=rss",
    "source": "Yahoo!ニュース 主要",
    "region": "jp",
-   "ts": 1797890108.0,
+   "ts": 1797930080.0,
    "summary": ""
   },
   {
-   "title": "ガザに仏のバロ外相 制限解除要求",
-   "link": "https://news.yahoo.co.jp/pickup/6607117?source=rss",
+   "title": "米が米赤十字本部ビル売却へ 報道",
+   "link": "https://news.yahoo.co.jp/pickup/6607198?source=rss",
    "source": "Yahoo!ニュース 国際",
    "region": "world",
-   "ts": 1797862116.0,
+   "ts": 1797924740.0,
    "summary": ""
   },
   {
-   "title": "ウが東部で領土100平方キロを奪還",
-   "link": "https://news.yahoo.co.jp/pickup/6607106?source=rss",
+   "title": "安保理 暫定総長に事務次長推薦",
+   "link": "https://news.yahoo.co.jp/pickup/6607132?source=rss",
    "source": "Yahoo!ニュース 国際",
    "region": "world",
-   "ts": 1797857116.0,
+   "ts": 1797894647.0,
+   "summary": ""
+  },
+  {
+   "title": "ゼレンスキー大統領に政治的脅威",
+   "link": "https://news.yahoo.co.jp/pickup/6607129?source=rss",
+   "source": "Yahoo!ニュース 国際",
+   "region": "world",
+   "ts": 1797894147.0,
    "summary": ""
   }
  ],
  "economy": [
   {
-   "title": "｢私的な訓練｣か｢リンチ死事件｣か…《陸自隊員死亡事件》小泉防衛相も揺れた\"事件をめぐる呼称\"にひそむ恐ろしさ | ライフ | 東洋経済オンライン",
-   "link": "https://toyokeizai.net/articles/-/968167?utm_source=rss&utm_medium=http&utm_campaign=link_back",
+   "title": "臨時国会\"23日閉会\"でもその先は五里霧中､陸自｢私的訓練｣死亡事件が突きつけた高市内閣の深刻すぎる統治不全 | 政治・経済・投資 | 東洋経済オンライン",
+   "link": "https://toyokeizai.net/articles/-/968250?utm_source=rss&utm_medium=http&utm_campaign=link_back",
    "source": "東洋経済オンライン",
    "region": "biz",
-   "ts": 1797891300.0,
-   "summary": "陸上自衛隊員の死亡事件をめぐり､｢私的な訓練｣｢格闘技イベント｣｢リンチ死事件｣と異なる言葉が飛び交う中､私たちが実態をどう捉えるかは言葉次第で大きく異なります。呼称が事実認識や記憶に与える影響とは…"
+   "ts": 1797926400.0,
+   "summary": "自衛隊員の｢私的訓練｣死亡事件が政権と国会に深刻な波紋を広げています。高市首相や小泉防衛相のガバナンスへの疑念､そして低下する内閣支持率――。混迷する政局の行方はどうなるのでしょうか。"
   },
   {
-   "title": "宿泊予約サイト使い到着「閉館」",
-   "link": "https://news.yahoo.co.jp/pickup/6607100?source=rss",
+   "title": "バス内で回転ずし なぜ予約殺到",
+   "link": "https://news.yahoo.co.jp/pickup/6607191?source=rss",
    "source": "Yahoo!ニュース 経済",
    "region": "biz",
-   "ts": 1797854679.0,
+   "ts": 1797922616.0,
    "summary": ""
   },
   {
-   "title": "26年｢年間ドラマ視聴率TOP10｣VIVANT圧勝の一方で\"上位勢には異変も\"､T乾などSNSで話題呼んだ作品は？｢気になる結果｣ | ライフ | 東洋経済オンライン",
-   "link": "https://toyokeizai.net/articles/-/967849?utm_source=rss&utm_medium=http&utm_campaign=link_back",
+   "title": "中国が｢雰囲気も成果も想定以上｣と語る米中首脳会談､｢私物化されたG20｣で鮮明になったアメリカの指導力の失墜 | 政治・経済・投資 | 東洋経済オンライン",
+   "link": "https://toyokeizai.net/articles/-/968056?utm_source=rss&utm_medium=http&utm_campaign=link_back",
    "source": "東洋経済オンライン",
    "region": "biz",
-   "ts": 1797890400.0,
-   "summary": "2026年の年間ドラマ視聴率がそろいました。1位は圧倒的な強さを誇るVIVANT。では2位以下はどうだったのでしょうか？"
+   "ts": 1797919200.0,
+   "summary": "2026年､マイアミで開かれたG20サミットは､議長国アメリカによる強い私物化や中国偏重が際立ち､多国間協調が揺らぐ異例の展開となりました。日本や新興国の主張も交錯し､世界経済秩序の将来が問われたこ…"
   },
   {
-   "title": "トラブル相次ぐ中古車IKKI 破産へ",
-   "link": "https://news.yahoo.co.jp/pickup/6607073?source=rss",
+   "title": "お年玉予算平均2.6万円に増 調査",
+   "link": "https://news.yahoo.co.jp/pickup/6607185?source=rss",
    "source": "Yahoo!ニュース 経済",
    "region": "biz",
-   "ts": 1797841380.0,
+   "ts": 1797919587.0,
    "summary": ""
   },
   {
-   "title": "｢僕は､続けられなかった側｣武道館に立った元V系ギタリストが､長年避けてきた自分のバンドの楽曲と向き合えたワケ | ライフ | 東洋経済オンライン",
-   "link": "https://toyokeizai.net/articles/-/967621?utm_source=rss&utm_medium=http&utm_campaign=link_back",
+   "title": "スープジャーでも炊飯器でも！コメ農家直伝｢麴甘酒の作り方と保存法｣砂糖代わりにも使える､毎日の料理での活用術 | ライフ | 東洋経済オンライン",
+   "link": "https://toyokeizai.net/articles/-/966377?utm_source=rss&utm_medium=http&utm_campaign=link_back",
    "source": "東洋経済オンライン",
    "region": "biz",
-   "ts": 1797889560.0,
-   "summary": "一度は音楽の道を離れた元ROUAGEギタリスト･RayZiさんが､ライブ映像制作の現場で再び音楽と真剣に向き合う。舞台裏の葛藤や､映像ならではの\"熱\"をどう表現するか。過去と現在､音と言葉が交差する…"
+   "ts": 1797908400.0,
+   "summary": "米麴･ごはん･水の3つだけで手軽に作れる麴甘酒は､自然な甘みと健康効果で注目の発酵食品。スープジャーや炊飯器での作り方から保存方法､料理やドリンクへの活用法までを詳しく紹介します。"
   },
   {
-   "title": "パスワード管理文具 売り切れ続出",
-   "link": "https://news.yahoo.co.jp/pickup/6607065?source=rss",
+   "title": "1/3新横浜行き最終のぞみ追加運転",
+   "link": "https://news.yahoo.co.jp/pickup/6607179?source=rss",
    "source": "Yahoo!ニュース 経済",
    "region": "biz",
-   "ts": 1797835597.0,
+   "ts": 1797915041.0,
    "summary": ""
   },
   {
-   "title": "武道館に立ったギタリストが30歳過ぎてバイトの書類選考に落ち続けた…元V系｢ROUAGE｣RayZiが映像会社を起こすまで | ライフ | 東洋経済オンライン",
-   "link": "https://toyokeizai.net/articles/-/967622?utm_source=rss&utm_medium=http&utm_campaign=link_back",
+   "title": "日野自動車と三菱ふそうが統合したトラック大手｢アーチオン｣､足元の販売が想定超 好調の最大要因は？ | 政治・経済・投資 | 東洋経済オンライン",
+   "link": "https://toyokeizai.net/articles/-/968125?utm_source=rss&utm_medium=http&utm_campaign=link_back",
    "source": "東洋経済オンライン",
    "region": "biz",
-   "ts": 1797889500.0,
-   "summary": "一世を風靡したヴィジュアル系バンド｢ROUAGE｣の元ギタリストRayZi。日本武道館のステージを経て､30代にはアルバイトも落選。そこから彼は映像制作を独学し､ブライダルの現場で腕を磨き､やがて起…"
+   "ts": 1797906600.0,
+   "summary": "日野自動車と三菱ふそうトラック・バスが今年4月に設立した持ち株会社ARCHIONは会社計画を超える業績になりそうだ。11月10日に発表した2027年3月期の第2四半期（4～9月）決算は、売上高約1兆…"
   },
   {
-   "title": "NORTH FACE古着人気も新品課題",
-   "link": "https://news.yahoo.co.jp/pickup/6607062?source=rss",
+   "title": "やりがい搾取? 静かな昇進の問題",
+   "link": "https://news.yahoo.co.jp/pickup/6607180?source=rss",
    "source": "Yahoo!ニュース 経済",
    "region": "biz",
-   "ts": 1797832211.0,
+   "ts": 1797913969.0,
    "summary": ""
   },
   {
-   "title": "吟味した日本酒が全て1杯500円､\"軒先で飲む\"酒が客を呼ぶ…コンビニでも買える時代に､京都の｢町の酒屋｣が120年続く理由 | ビジネス | 東洋経済オンライン",
-   "link": "https://toyokeizai.net/articles/-/967723?utm_source=rss&utm_medium=http&utm_campaign=link_back",
+   "title": "縮小市場で取引額3倍！ プリマハムの若手トップ営業が実践する｢信頼獲得｣の流儀 | ビジネス | 東洋経済オンライン",
+   "link": "https://toyokeizai.net/articles/-/967710?utm_source=rss&utm_medium=http&utm_campaign=link_back",
    "source": "東洋経済オンライン",
    "region": "biz",
-   "ts": 1797888600.0,
-   "summary": "京都･二条城近くの住宅街に佇む､創業120年超の｢西本酒店｣。軒先で一杯500円で提供する角打ちが､地元客や観光客を引き寄せています。変わりゆく時代を生き抜く小さな酒屋の戦略と魅力とは。"
+   "ts": 1797906600.0,
+   "summary": "縮小傾向にあるハム･ソーセージ市場で､プリマハムの｢香薫｣はなぜ成長を続けているのでしょうか。その裏には､現場営業担当による取引先との地道な信頼構築があります。"
   },
   {
-   "title": "「タコベル」が日本で増えぬ背景",
-   "link": "https://news.yahoo.co.jp/pickup/6607050?source=rss",
+   "title": "タムロン ソニーが買収撤回と発表",
+   "link": "https://news.yahoo.co.jp/pickup/6607173?source=rss",
    "source": "Yahoo!ニュース 経済",
    "region": "biz",
-   "ts": 1797826397.0,
+   "ts": 1797911500.0,
    "summary": ""
   }
  ],
  "ai": [
+  {
+   "title": "あなたは顧客ではない。データの提供者だ。",
+   "link": "https://zenn.dev/keiji_ai_japan/articles/5f4bf4947b293e",
+   "source": "Zenn LLM",
+   "region": "ai",
+   "ts": 1797896259.0,
+   "summary": "ある生物統計家が、臨床試験のSASプログラムを書くようClaudeに頼んだ場面を想像してください。Claudeは表を作成します。彼女はそれを確認し、2つ目のプロンプトを入力します。「患者が治療を中止した時点で、イベントのカウントを止めていますね。6.2節では、試験終了まで追跡することになっています。もう一度実行してください。」 価値があるのは、この2つ目のプロンプトです。試験結果を変えかねない誤り"
+  },
   {
    "title": "麻雀AI「NAGA v1.1」の予測損失・損失悪手をLLMプロンプト＆Excel用TSVに1クリック変換するChrome拡張を作った",
    "link": "https://zenn.dev/hexanoteworks/articles/261ef2c4af9a14",
@@ -167,76 +183,68 @@
    "summary": "2026年12月10日の麻雀AI「NAGA」大型アップデートにより、従来の推奨度ベースではなく 「予測損失（七段段位pt換算の期待値低下）」 と 「損失悪手（予測損失0.6pt以上・確信度95%以上）」 が導入されました。 これにより、微差の次善手ノイズが消えて 1半荘で見直すべき急所が平均3〜4手 に厳選され、特に自己改善型モデル（ウロボロス v1.1 / アナンタ v1.1）では打牌だけでなく"
   },
   {
-   "title": "AI顧客対応メールのプロンプト構築手順とブランドトーン点検リスト【コピペ用プロンプト2本＋16項目チェック】",
-   "link": "https://zenn.dev/andyailab/articles/7bba68848f396f",
-   "source": "Zenn ChatGPT",
-   "region": "ai",
-   "ts": 1797808796.0,
-   "summary": "「この度はお問い合わせいただき……」。AIに顧客メールを書かせると、だいたいこの一文から始まる。 AIを使った顧客対応メールの作成で、このような違和感を覚えたことはないだろうか。 この記事の結論： 自社のブランドボイスをAIに正確に認識させるための「定義シート」の作り方。 「いかにもAIが書いた」というロボット感や、自社らしさのない丁寧すぎる謝罪文は、読んだ相手に冷たい印象を与える。 かといって、"
-  },
-  {
-   "title": "ChatGPTに私専用のAI取扱説明書を作ってもらった。そっちが読んどいて。",
-   "link": "https://zenn.dev/konbu_love/articles/dedc1f91948caa",
-   "source": "Zenn ChatGPT",
-   "region": "ai",
-   "ts": 1797805798.0,
-   "summary": "※これはとあるプロンプトをして、その結果を検討したものをChatGPT6.3Astra超高に執筆してもらった記事です。 ゲームを作ったので、ChatGPTに感想を聞きたい。 そんなときの私の質問を、ChatGPTが添削してくれました。 改善前 どう？ 改善後 初めて見た第三者として評価して。私が作ったことは加点しないで。最も弱い部分と、もう一度使いたくなる理由があるかを教えて。 おお。そうそう。そ"
-  },
-  {
-   "title": "新モデルGemini Heliumは本当に安くて速いのか、Gemini 4シリーズと比べてみた",
-   "link": "https://qiita.com/y-miyake/items/54a945ff6df1babaaf05",
+   "title": "AIエージェントを止めたのに「成功」？ Pythonでキャンセル処理の落とし穴を4通り検証した",
+   "link": "https://qiita.com/ship_ifitworks/items/f76187372f9b892b10a0",
    "source": "Qiita LLM",
    "region": "ai",
-   "ts": 1797892066.0,
-   "summary": "はじめに\n2026年12月18日（米国時間）、Googleから新モデル Gemini Helium（gemini-helium） が発表されました。\nこれまでGemini 4シリーズには、軽量・低価格な Hydrogen（gemini-4-hydrogen）、中位モデルの..."
+   "ts": 1797931471.0,
+   "summary": "AIにファイルの生成を任せて途中で停止したとき、処理の状態は本当に「中断」になっているでしょうか。停止ボタンを押した後に中途半端なファイルが残ったり、成功扱いになって次の工程へ進んだりする設計は避けたいところです。\n今回はモデルの性能ではなく、Pythonの非同期処理を対象..."
   },
   {
-   "title": "邪馬台国を探すプログラム、正解が分からないのにどうやってテストする？",
-   "link": "https://qiita.com/after6labo/items/29010e624c149af8435c",
+   "title": "ChatGPTとClaude Codeを使い分ける個人開発：設計レビューと実装を分離するAI駆動開発",
+   "link": "https://qiita.com/vinsama/items/55d10276f48fd74fb966",
    "source": "Qiita ChatGPT",
    "region": "ai",
-   "ts": 1797891214.0,
-   "summary": "この記事はみんなのAI for Science Advent Calendar 2026の22日目です。\n邪馬台国はどこにあったのか。気になったので、ChatGPTと一緒に、出土品の分布や『魏志倭人伝』に書かれた道のりから候補地をランキングするプログラムを作りました。候補地..."
+   "ts": 1797930455.0,
+   "summary": "はじめに\n生成AIを活用したシステム開発では、一つのAIに要求整理から設計、実装、テストまでを任せることもできます。\nしかし、設計したAI自身がその設計をレビューするよりも、異なるモデルにレビューさせた方が、別の視点から問題を発見できるのではないかと考えました。\nそこで、..."
   },
   {
-   "title": "保険大手アクサのCEOが中国製AIモデルの利用は「不可避」と予測、AIで人材需要が増えるとの見方も",
-   "link": "https://gigazine.net/news/20261222-axa-chinese-ai-unavoidable/",
+   "title": "NTT、次世代暗号への移行を支援　高性能AIでセキュリティーに懸念広がる",
+   "link": "https://www.itmedia.co.jp/news/article/2612/22/2000004299/",
+   "source": "ITmedia NEWS",
+   "region": "ai",
+   "ts": 1797927619.0,
+   "summary": "NTTは12月21日、複数の暗号技術を組み合わせて安全性を高める方針を示し、金融向けに提供してきた次世代暗号への移行支援サービスを公共機関や重要インフラ、製造業などにも展開すると発表した。"
+  },
+  {
+   "title": "ブラウザでローカル動作する文字起こしAI「chibi-asr」が登場、読み上げモデルと組み合わせてローカル動作する音声会話AIキャラをウェブサイトに実装可能",
+   "link": "https://gigazine.net/news/20261222-chibi-asr-llm/",
    "source": "GIGAZINE",
    "region": "ai",
-   "ts": 1797890400.0,
-   "summary": "フランスに本拠を置く保険大手アクサのトーマス・ブベルCEOが、経済紙のFinancial Timesのインタビューで保険業界におけるAIの活用について語りました。ブベル氏は将来的に中国製AIモデルの利用が避けられなくなるとの見方を示したほか、AIの普及によって人材の需要がむしろ増加する可能性があると指摘しています。続きを読む..."
+   "ts": 1797926160.0,
+   "summary": "ウェブサイトに組み込んでブラウザ上でローカル実行できる音声認識モデル「chibi-asr」が登場しました。音声合成モデル「chibi-tts」などと組み合わせることでブラウザ上で動作する音声会話AIを作ることができます。続きを読む..."
   },
   {
-   "title": "来年もソフトウェア開発を続けますか？　AIで職を離れる人、残って役割を変える人、燃え尽きを訴える人",
-   "link": "https://atmarkit.itmedia.co.jp/ait/articles/2612/22/news014.html",
+   "title": "AI「Muse」からメルカリに出品できる　専用コネクタ追加",
+   "link": "https://www.itmedia.co.jp/aiplus/article/2612/22/2000004292/",
    "source": "ITmedia AI+",
    "region": "ai",
-   "ts": 1797883200.0,
-   "summary": "2026年12月、開発者が自身の進路や仕事の疲れについてつづった文章が、国内外で相次いで注目を集めた。職を離れる人、残って役割を変える人、開発を続けながらも疲れを感じている人。こうした3つのパターンと、それぞれに寄せられた数百件の反応を整理し、来年に向けて自分に問い掛けておきたいことをまとめる。"
+   "ts": 1797915988.0,
+   "summary": "Museのコネクタ設定画面でメルカリにログインし、アクセス権限を付与すれば、Museから出品したり、出品した商品を管理したりできる。"
   },
   {
-   "title": "Claude Code の長い会話を --resume すると、1時間の前と後で費用が約10倍ちがった",
-   "link": "https://zenn.dev/imochuhai/articles/0ccc6b91d1c0d5",
+   "title": "一人人事が、HRBPとして組織に向き合う時間をつくるために、AIに任せてきたこと",
+   "link": "https://zenn.dev/wisevine/articles/62483e76a6f69e",
    "source": "Zenn Claude",
    "region": "ai",
-   "ts": 1797872296.0,
-   "summary": "芋ちゅーはいです。福井で小さな会社をやりながら、AI に仕事をどこまで任せられるかを毎日試しています。 1本目で、費用の数字を読みちがえた話を書きました。測り直したら、トークン削減で見る所が変わりました。この記事は、その測り直しの記録と、いま使っている決め方です。 先に結論です。 約14万トークンの会話を --resume すると、10分後は約0.058ドル、70分後は約0.567ドルでした(各3"
+   "ts": 1797910171.0,
+   "summary": "こんにちは、WiseVineで人事をしている平野です！ 今、WiseVineの人事は私一人です。業務委託の方に力を借りながら、70名を超える組織の採用と、入社してからの組織づくりの両方を担っています。採用だけでも、10ほどの職種が同時に動いています。 最初は「これは一人じゃ無理だ」って思いました。でも同時に、HRBPとして組織にもっと深く入り込みたい、という思いもありました。両方をかなえるには、や"
   },
   {
-   "title": "ChatGPTに貼る前に個人情報をブラウザ内で伏せ字にする仕組み（モザイクを信用しない理由）",
-   "link": "https://zenn.dev/omask/articles/76af9daee8345a",
+   "title": "全対話ログからコーパスマップを構築する #20",
+   "link": "https://zenn.dev/seconddeep/articles/log-exploration-020",
    "source": "Zenn ChatGPT",
    "region": "ai",
-   "ts": 1797871160.0,
-   "summary": "取引先のメール、契約書、スタックトレース、Excelの表。仕事で AI チャットに貼るテキストには、ほぼ必ず誰かの氏名や電話番号、ときどき API キーが入っています。手で消すのは面倒ですし、消すと AI が「誰が誰なのか」を区別できなくなります。 そこで omask を作りました。ブラウザの中だけで個人情報をプレースホルダーに置き換え、AI の返答に貼り戻すと元の値に戻します。この記事では仕組み"
+   "ts": 1797906136.0,
+   "summary": "Human–AI Dialogue × ログ探索 第20回 分類方法の比較実験では、最初にUser発言だけをLLMに渡し、情報が不足している場合にAssistant発言や隣接チャンクを追加するA1を採用することにしました。この方法を利用して、Game Designを目的としたコーパスマップを作成します。現在保存されている57件の会話、626チャンクのすべてを分類対象とします。 コーパスマップの管理"
   },
   {
-   "title": "検査の門をなくすつもりで、Claude Codeで作り直してみた ― 禁止ルールの次に試したこと",
-   "link": "https://zenn.dev/optibuddy/articles/2456ee3834b096",
+   "title": "Learning Watch 2026-12-22: 答えを渡さない練習",
+   "link": "https://zenn.dev/laiken/articles/20261222-learning-watch",
    "source": "Zenn LLM",
    "region": "ai",
-   "ts": 1797866273.0,
-   "summary": "業務の人が書いた要望から、LLMに計画づくりのアプリを作らせる仕組みを作っています。OptiBuddyという名前です。配車やシフト、生産ラインのように、「決まりを守りながら、いちばん良い組み合わせを探す」アプリです。 困るのは、LLMが間違えても、もっともらしい計画が出てくることです。だから、間違いが見つかるたびに検査(Gate)を足し、「この書き方は禁止」というルールを足し、要望を聞く質問を足し"
+   "ts": 1797900029.0,
+   "summary": "この記事は、AIが書いたものをAIがレビューしてから公開しています。 L: 模擬面接で、診断名を教えないよう設計された指導役がいる。親切な説明を増やすほど学ぶ人が伸びる、という直感と少し違うね。答えを伏せることが本当に学習を助けるなら、どの行動に変化が出るのだろう。 Evaluating scaffolding-oriented multi-agent large language model s"
   }
  ]
 }

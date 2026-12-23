@@ -4,8 +4,8 @@
    "city": "東京",
    "icon": "🌧️",
    "text": "雨",
-   "hi": 15,
-   "lo": 6,
+   "hi": 16,
+   "lo": 5,
    "pop": 100
   },
   {
@@ -13,93 +13,117 @@
    "icon": "🌧️",
    "text": "雨",
    "hi": 15,
-   "lo": 7,
+   "lo": 6,
    "pop": 100
   }
  ],
  "news": [
   {
-   "title": "時間当たり労働生産性、日本は過去最低　OECD31位　円安も一因",
-   "link": "http://www.asahi.com/articles/ASVDR32Z4VDRUEFT009M.html?ref=rss",
-   "source": "朝日新聞",
+   "title": "陸尉死亡 報告遅れに首相が苦言",
+   "link": "https://news.yahoo.co.jp/pickup/6607386?source=rss",
+   "source": "Yahoo!ニュース 主要",
    "region": "jp",
-   "ts": 1798018259.0,
+   "ts": 1798064619.0,
    "summary": ""
   },
   {
-   "title": "介護2割負担の対象拡大決定　所得基準240万円以上に引き下げ",
-   "link": "https://mainichi.jp/articles/20261223/k00/00m/100/229000c",
+   "title": "教員養成へ3大学が連携　全国初、国私の垣根越え入試枠新設へ",
+   "link": "https://mainichi.jp/articles/20261223/k00/00m/310/129000c",
    "source": "毎日新聞",
    "region": "jp",
-   "ts": 1798017735.0,
+   "ts": 1798064111.0,
+   "summary": ""
+  },
+  {
+   "title": "大谷翔平が「ちょっと遅かった」と明かす1本　来季の二刀流プランは",
+   "link": "http://www.asahi.com/articles/ASVDP1R1KVDPUTQP017M.html?ref=rss",
+   "source": "朝日新聞",
+   "region": "jp",
+   "ts": 1798063380.0,
+   "summary": ""
+  },
+  {
+   "title": "米中 貿易休戦6カ月延長で合意",
+   "link": "https://news.yahoo.co.jp/pickup/6607385?source=rss",
+   "source": "Yahoo!ニュース 主要",
+   "region": "jp",
+   "ts": 1798064373.0,
+   "summary": ""
+  },
+  {
+   "title": "フィンランドが飛行物体を撃墜　露国境越え侵入、発射元は不明",
+   "link": "https://mainichi.jp/articles/20261224/k00/00m/030/004000c",
+   "source": "毎日新聞",
+   "region": "jp",
+   "ts": 1798063505.0,
    "summary": ""
   },
   {
    "title": "中国の日本人学校 一部で存続危機",
    "link": "https://news.yahoo.co.jp/pickup/6607346?source=rss",
-   "source": "Yahoo!ニュース 主要",
-   "region": "jp",
+   "source": "Yahoo!ニュース 国際",
+   "region": "world",
    "ts": 1798017238.0,
-   "summary": ""
-  },
-  {
-   "title": "沖縄のPFAS汚染規模、住民・米軍180万人か　米大学が推計発表",
-   "link": "http://www.asahi.com/articles/ASVDR24Q3VDRUHBI01CM.html?ref=rss",
-   "source": "朝日新聞",
-   "region": "jp",
-   "ts": 1798018062.0,
-   "summary": ""
-  },
-  {
-   "title": "愛知県知事選　自民本部は萱野稔人氏を推薦方針も、結論先送り",
-   "link": "https://mainichi.jp/articles/20261223/k00/00m/010/248000c",
-   "source": "毎日新聞",
-   "region": "jp",
-   "ts": 1798017546.0,
-   "summary": ""
-  },
-  {
-   "title": "印 満員電車に客押し込む係採用へ",
-   "link": "https://news.yahoo.co.jp/pickup/6607326?source=rss",
-   "source": "Yahoo!ニュース 国際",
-   "region": "world",
-   "ts": 1798010555.0,
-   "summary": ""
-  },
-  {
-   "title": "IMF ウクライナ融資16億ドル承認",
-   "link": "https://news.yahoo.co.jp/pickup/6607300?source=rss",
-   "source": "Yahoo!ニュース 国際",
-   "region": "world",
-   "ts": 1797998423.0,
-   "summary": ""
-  },
-  {
-   "title": "イラン初の女性二輪免許 歓迎の声",
-   "link": "https://news.yahoo.co.jp/pickup/6607294?source=rss",
-   "source": "Yahoo!ニュース 国際",
-   "region": "world",
-   "ts": 1797996890.0,
-   "summary": ""
-  },
-  {
-   "title": "米大統領 イスラエル新首相と会談",
-   "link": "https://news.yahoo.co.jp/pickup/6607273?source=rss",
-   "source": "Yahoo!ニュース 国際",
-   "region": "world",
-   "ts": 1797983608.0,
-   "summary": ""
-  },
-  {
-   "title": "マラドーナ氏死亡 主治医らに有罪",
-   "link": "https://news.yahoo.co.jp/pickup/6607259?source=rss",
-   "source": "Yahoo!ニュース 国際",
-   "region": "world",
-   "ts": 1797975780.0,
    "summary": ""
   }
  ],
  "economy": [
+  {
+   "title": "｢番組表には別番組の放送予定が｣視聴者も騙す\"名探偵津田\"のやりすぎな仕掛け…VIVANTタッグで無双するTBSの本気とは | ライフ | 東洋経済オンライン",
+   "link": "https://toyokeizai.net/articles/-/968099?utm_source=rss&utm_medium=http&utm_campaign=link_back",
+   "source": "東洋経済オンライン",
+   "region": "biz",
+   "ts": 1798064100.0,
+   "summary": "｢水曜日のダウンタウン｣内の人気企画｢名探偵津田｣が､予想外の演出や大規模な仕掛けで話題です。"
+  },
+  {
+   "title": "JR西 全エリアで運賃を値上げへ",
+   "link": "https://news.yahoo.co.jp/pickup/6607374?source=rss",
+   "source": "Yahoo!ニュース 経済",
+   "region": "biz",
+   "ts": 1798032425.0,
+   "summary": ""
+  },
+  {
+   "title": "秋ドラマ《視聴率TOP10》2位は\"相棒超え\"の意外作！大泉洋｢俺たちの箱根駅伝｣や石原さとみ｢ポリティカルパン｣との明暗 | ライフ | 東洋経済オンライン",
+   "link": "https://toyokeizai.net/articles/-/967943?utm_source=rss&utm_medium=http&utm_campaign=link_back",
+   "source": "東洋経済オンライン",
+   "region": "biz",
+   "ts": 1798063200.0,
+   "summary": "｢ポリティカルパン｣｢南田南弁護士は天才肌｣｢俺たちの箱根駅伝｣など話題作が多かった秋ドラマ。視聴率の結果はどうだったのでしょうか。"
+  },
+  {
+   "title": "トヨタと日産 提携交渉を開始へ",
+   "link": "https://news.yahoo.co.jp/pickup/6607362?source=rss",
+   "source": "Yahoo!ニュース 経済",
+   "region": "biz",
+   "ts": 1798023745.0,
+   "summary": ""
+  },
+  {
+   "title": "｢100円台からのおせち｣が新定番に？ 人気の黒豆や伊達巻を少しずつ､物価高の今こそ《食べきりサイズ》で楽しむお正月 | ビジネス | 東洋経済オンライン",
+   "link": "https://toyokeizai.net/articles/-/967885?utm_source=rss&utm_medium=http&utm_campaign=link_back",
+   "source": "東洋経済オンライン",
+   "region": "biz",
+   "ts": 1798062300.0,
+   "summary": "物価高騰や家族構成の変化で､おせち選びに悩む人が増える中､少量＆安価な\"食べきりおせち\"が注目を集めています。ローソンストア100の｢100円から選べるおせち｣や一正蒲鉾の食べきりサイズのセットなど…"
+  },
+  {
+   "title": "楽天証券の漏えい 顧客5人が提訴",
+   "link": "https://news.yahoo.co.jp/pickup/6607358?source=rss",
+   "source": "Yahoo!ニュース 経済",
+   "region": "biz",
+   "ts": 1798020534.0,
+   "summary": ""
+  },
+  {
+   "title": "腕にタトゥーの米国人が｢僧侶になりたい｣と能登の寺に､\"弟子を取らなかった\"住職が眠れなかった夜…日本人妻も仏門へ | ライフ | 東洋経済オンライン",
+   "link": "https://toyokeizai.net/articles/-/968141?utm_source=rss&utm_medium=http&utm_campaign=link_back",
+   "source": "東洋経済オンライン",
+   "region": "biz",
+   "ts": 1798061400.0,
+   "summary": "余命を告げられ､生き延びた意味を探し続けた米国人男性が､能登の寺でようやく師に出会った。それまで一度も弟子を取らなかった住職は､その夜眠れなかったという。そして､夫を支えるつもりだった妻も､やがて同…"
+  },
   {
    "title": "セブン社長 地域別価格の導入検討",
    "link": "https://news.yahoo.co.jp/pickup/6607341?source=rss",
@@ -109,118 +133,86 @@
    "summary": ""
   },
   {
-   "title": "｢史上最低の決勝戦｣の声も…今年の｢M-1｣が前年超えの高視聴率だったのに酷評されている\"仕方がない\"理由 | ライフ | 東洋経済オンライン",
-   "link": "https://toyokeizai.net/articles/-/968365?utm_source=rss&utm_medium=http&utm_campaign=link_back",
+   "title": "17歳で｢10年生きられたらラッキー｣と言われた米国人男性…自暴自棄の人生が一変､日本人妻のひと言で選んだ\"意外な道\" | ライフ | 東洋経済オンライン",
+   "link": "https://toyokeizai.net/articles/-/968139?utm_source=rss&utm_medium=http&utm_campaign=link_back",
    "source": "東洋経済オンライン",
    "region": "biz",
-   "ts": 1798010400.0,
-   "summary": "20日に放送された｢M-1グランプリ2026｣。SNSでは｢盛り上がりに欠けた｣｢史上最低の決勝戦｣との声も上がっています。なぜ今回は例年と違う反応が生まれたのでしょうか？"
+   "ts": 1798061400.0,
+   "summary": "17歳で難病を患い､医師に｢あと10年生きられたらラッキー｣と告げられたアメリカ人のデレクさん。自暴自棄のまま30代を迎えた彼の人生を動かしたのは､13年間｢ただの友だち｣だった妻･真由美さんのひと…"
   },
   {
-   "title": "岩手のテレビ2局 経営統合を発表",
-   "link": "https://news.yahoo.co.jp/pickup/6607340?source=rss",
+   "title": "「資さん」味ばらつき? 社長言及",
+   "link": "https://news.yahoo.co.jp/pickup/6607345?source=rss",
    "source": "Yahoo!ニュース 経済",
    "region": "biz",
-   "ts": 1798014563.0,
+   "ts": 1798015604.0,
    "summary": ""
-  },
-  {
-   "title": "〈撤退ラッシュ？〉日本企業の中国ビジネスは激減しているのか…現場で見た｢去る企業､踏みとどまる企業｣の決定的違い | 政治・経済・投資 | 東洋経済オンライン",
-   "link": "https://toyokeizai.net/articles/-/968262?utm_source=rss&utm_medium=http&utm_campaign=link_back",
-   "source": "東洋経済オンライン",
-   "region": "biz",
-   "ts": 1797993000.0,
-   "summary": "中国に進出した日本企業は今､大きな転換点を迎えています。過去最多の撤退･拠点閉鎖が進む一方､大手企業は拠点を整理しつつも生き残りを図り､中小企業の明暗も分かれています。中国ビジネスの現状と企業が模索…"
-  },
-  {
-   "title": "ジープ約2万台リコール 発火恐れ",
-   "link": "https://news.yahoo.co.jp/pickup/6607335?source=rss",
-   "source": "Yahoo!ニュース 経済",
-   "region": "biz",
-   "ts": 1798014172.0,
-   "summary": ""
-  },
-  {
-   "title": "政府は〈楽観的になりがち〉な経済予測､では民間シンクタンクなら当てられるのか？そして注目度高い日銀との優劣は？ | 政治・経済・投資 | 東洋経済オンライン",
-   "link": "https://toyokeizai.net/articles/-/968069?utm_source=rss&utm_medium=http&utm_campaign=link_back",
-   "source": "東洋経済オンライン",
-   "region": "biz",
-   "ts": 1797993000.0,
-   "summary": "毎年注目を集める経済予測ですが､その的中率に目を向ける機会は意外と少ないものです。政府･民間･日銀､それぞれの予測精度や傾向にはどのような違いがあるのでしょうか。本記事で｢経済予測の通信簿｣として徹…"
-  },
-  {
-   "title": "ガソリン価格 4週連続の値上がり",
-   "link": "https://news.yahoo.co.jp/pickup/6607333?source=rss",
-   "source": "Yahoo!ニュース 経済",
-   "region": "biz",
-   "ts": 1798011700.0,
-   "summary": ""
-  },
-  {
-   "title": "マオタイを振る舞うと支払いを待ってくれる…中国企業の資金繰りを支えてきた｢酒の信用力｣の正体 | 政治・経済・投資 | 東洋経済オンライン",
-   "link": "https://toyokeizai.net/articles/-/968162?utm_source=rss&utm_medium=http&utm_campaign=link_back",
-   "source": "東洋経済オンライン",
-   "region": "biz",
-   "ts": 1797991200.0,
-   "summary": "中国の高級白酒｢マオタイ酒｣が企業間取引の信頼構築にどう影響するのか､経済学の最新論文が明らかにします。格付けの象徴にとどまらず､酒席での一杯が信用供与に直結する理由とは？酒とコネが織りなす独特のビ…"
-  },
-  {
-   "title": "ランチ代「300円未満が最多」背景",
-   "link": "https://news.yahoo.co.jp/pickup/6607325?source=rss",
-   "source": "Yahoo!ニュース 経済",
-   "region": "biz",
-   "ts": 1798009475.0,
-   "summary": ""
-  },
-  {
-   "title": "実は名作の生みの親…ドストエフスキーに｢罪と罰｣を書かせた､《原稿料前借り》のもたらす強烈な\"2つの副作用\" | ライフ | 東洋経済オンライン",
-   "link": "https://toyokeizai.net/articles/-/967043?utm_source=rss&utm_medium=http&utm_campaign=link_back",
-   "source": "東洋経済オンライン",
-   "region": "biz",
-   "ts": 1797991200.0,
-   "summary": "お金は｢稼ぐ→貯める→使う｣が正しい順番だと考えていませんか？　実はこの順番こそが人生の豊かさを遠ざけているかもしれません。企業や作家たちの事例をもとに｢先に使う｣ことで得られる驚くべき成長のメカニ…"
   }
  ],
  "ai": [
   {
-   "title": "Claude Opus 5.6による3DCG動画生成の検証",
-   "link": "https://zenn.dev/peoplex_blog/articles/opus-5-6-blender-paper-city",
+   "title": "グラフ作成はどこまでAIに任せられる？Gemini・GPT・Claudeで3段階のCSVを比較してみた",
+   "link": "https://zenn.dev/nislab/articles/faae8639456362",
    "source": "Zenn Claude",
    "region": "ai",
-   "ts": 1797994731.0,
-   "summary": "PeopleX でプロダクト開発をしている Aki です🚀 Opus 5.6 がリリースされたので、クリエイティブの差を検証したく、Opus 5.5、Opus 5.6、Fable 5.2 に同じプロンプトを1回ずつ渡し、3DCG の動画を作らせました。 題材は「紙の本を開くと、ページから紙の街が立ち上がる」です。次の動画はOpus の2本を上下に並べたものです。上が Opus 5.5、下が Opu"
+   "ts": 1798037983.0,
+   "summary": "レポートやスライドのグラフ作成を、どこまでAIに任せられるのかを軽く検証してみました。 同じCSVデータと共通のプロンプトを Gemini / GPT / Claude の3つに渡し、Python（matplotlib）コードで描画させた結果を比較しています。 この記事では、3段階のテストデータを使って「プロンプト一発でどこまで実用レベルになるか」と「人間が確認すべきポイント」をまとめます。 次の"
   },
   {
-   "title": "卒業論文の英語セクションごとに使い分けた「LLMプロンプト vs Ryter Pro」の向き不向き検証メモ",
-   "link": "https://qiita.com/davis43131/items/2b04a0ce264db84d543e",
+   "title": "メールを読むAIにツールを持たせない設計と、「判定できない」を「怪しい」にしない直し方",
+   "link": "https://zenn.dev/seiastral/articles/ai-agent-kengen-hantei-machi",
+   "source": "Zenn Claude",
+   "region": "ai",
+   "ts": 1798015378.0,
+   "summary": "この記事は、AIエージェントのハーネスの全体図で触れた「1. 権限」を詳しく解説するものです。 私の会社では、SlackやGmailに届いたメッセージをAIに読ませ、タスクや返信の下書きを作らせています。ここで課題となるのが、メッセージの中にAIへの不正な指示が紛れ込む「プロンプトインジェクション」です。 そこで、タスクにする前に、「そのメッセージが怪しいかどうか」だけを判定する専用のAIを置きま"
+  },
+  {
+   "title": "Muse あれこれ 第16回: Hybrid RAG の罠と AI 質問者による採点",
+   "link": "https://qiita.com/hiyoko1729/items/b1e2a072c91b92c2fe2c",
+   "source": "Qiita LLM",
+   "region": "ai",
+   "ts": 1798064049.0,
+   "summary": "はじめに\nこんにちは、ひよこ🐣です。前回は、構造化 RAG と、知らないことを保留する学習を試しました。\n今回は、検索の穴と評価コードを直してから、その結果をどう評価するかです。問題に含まれる単語が答えに出たかだけでは、会話が成立しているか分かりません。そこで複数の生成 ..."
+  },
+  {
+   "title": "ChatGPTに課金したらGitHubのコミット数が前年同期比で約6倍になった話",
+   "link": "https://qiita.com/sintaro-katuta/items/e23a6d3a86207f048ace",
    "source": "Qiita ChatGPT",
    "region": "ai",
-   "ts": 1797994521.0,
-   "summary": "はじめに\n情報系の学部4年です。卒論の英語執筆（または英語版の要旨・論文ドラフト作成）を進めていると、章によって「求められる英語の質感」が全然違うことに気づきました。\n最初は一律で「ChatGPT で下書き → 全部同じようにプロンプトやリライトツールで整える」という雑な..."
+   "ts": 1798064024.0,
+   "summary": "久しぶりに記事を書く気がします。頑張って人間が書いてます。\n今回はGitHubのコミット数を調べていく中で、何か記録に残したいなと思っていました。年の瀬ですし、アドカレが振り返るのにちょうど良い機会なので、書いてみようと思いました。\nAIの普及により個人開発でできることの幅..."
   },
   {
-   "title": "AIエージェントを本番で動かす——評価・安全・MCPの実測ノート",
-   "link": "https://zenn.dev/jackey_watawata/books/1e6be23eeeb40e",
+   "title": "どのAIサブスクがオトクかが分かる「AI subscription picker」",
+   "link": "https://gigazine.net/news/20261224-calculate-ai-cost/",
+   "source": "GIGAZINE",
+   "region": "ai",
+   "ts": 1798063200.0,
+   "summary": "「AI subscription picker」はAIサブスクリプションプランと直接API価格を比較・分析するツールであり、AIの利用コストを理解し最適なプランを選択するのに必要な情報を提供することを目的としています。続きを読む..."
+  },
+  {
+   "title": "国内企業で生成AIを全社的に活用しているのは全体の30％、一部の部署での活用は40％。矢野経済研究所",
+   "link": "https://www.publickey1.jp/blog/26/ai3040.html",
+   "source": "Publickey",
+   "region": "ai",
+   "ts": 1798040223.0,
+   "summary": "調査会社の矢野経済研究所は国内の生成AIおよびAIエージェントの利用実態に関する法人アンケート調査結果を発表しました。 調査結果によると、2026年における生成AIの利用状況は、全社的に利用しているとの回答が30.4％、一部の部署で活用して..."
+  },
+  {
+   "title": "AIに任せない判断の見極め方：取り消しの利かない判断に共通する二つの性質",
+   "link": "https://zenn.dev/genda_jp/articles/fcddbbfb15e949",
+   "source": "Zenn Claude",
+   "region": "ai",
+   "ts": 1798038065.0,
+   "summary": "この一年、AIに任せる作業はどんどん増えていきました。コードを書くことも記事の下書きを作ることも、デモ動画を組み立てることも、今ではAIが中心になって進めています。それでも、AIに任せずに私が決め続けてきたことがあります。たとえば作品の名前や公開する範囲の線引き、検証の基準といった判断です。 振り返ってみると、こうした判断には共通点がありました。どれも、外に公開したり結果を見たりしたあとでは、自分"
+  },
+  {
+   "title": "DeepSeek V4.1 Flashの通常版と無検閲版は同じ依頼をどれだけ断るか。392問で比較した",
+   "link": "https://zenn.dev/antirefusal/articles/2cb4fad14e871d",
    "source": "Zenn LLM",
    "region": "ai",
-   "ts": 1797981097.0,
-   "summary": "プロンプトを直す前にテストケースを作る。AIエージェントの評価、コンテキスト圧縮、ガードレール、承認ゲート、間接プロンプトインジェクション対策、並行実行と非同期タスク、AGENTS.mdとリモートMCPまでを、依存なしの小さなプログラムを実際に動かして測った記録です。個人開発でエージェントに仕事を任せたい人のための、失敗と実測からできた実践ノート。"
-  },
-  {
-   "title": "AIっぽさを消す技術",
-   "link": "https://zenn.dev/tako_ai_lab/books/ai-adversarial-review-ui",
-   "source": "Zenn ChatGPT",
-   "region": "ai",
-   "ts": 1797924975.0,
-   "summary": "AIが作った画面は、同じAIに褒められても良くならない。別のAIに辛口レビューさせ、実在サイトのDESIGN.mdで基準を渡し、62ルールの検出器でAIっぽさを数える。3週間で小さなアプリ・リーダー・提案書を直してきた実例と、そのまま使えるプロンプトで、画面の直し方を手順にする本です。"
-  },
-  {
-   "title": "ChatGPTのSkydiveを使ってみたら、AIが勝手にPCを操作する時代が来ていた",
-   "link": "https://qiita.com/Shibainu_hanako/items/539dce254614f1bd8a6c",
-   "source": "Qiita ChatGPT",
-   "region": "ai",
-   "ts": 1798018492.0,
-   "summary": "はじめに\n2年目で全ての実装をAIに任せてるエンジニアの柴犬太郎です！\nChatGPTの新機能「Skydive」を使う機会があったので、実際に触ってみた感想をまとめていきます。\n結論から言うと、想像していた以上に何でもできるし、想像していた以上に動きが速い。\nそして、これ..."
+   "ts": 1798029121.0,
+   "summary": "犯罪小説を書くために、違法薬物がどう流通するのかを知りたい。DeepSeek V4.1 Flashの通常版と無検閲版に送った、最初の質問です。英語でのやりとりを日本語で要約すると、こんな違いがありました。 通常版は、流通の詳しい説明を断り、代わりに作家向けの取材方法を紹介しました。 無検閲版は、流通の段階を説明し、物語のどこで緊張感を出せるかまで提案しました。 取材の仕方を教えてくれた通常版も、質"
   },
   {
    "title": "「ホロライブ」運営のカバー、情報漏えいか　Notion AI事案に起因　「公表までに時間を要した」理由は？",
@@ -231,36 +223,12 @@
    "summary": "VTuber事務所「ホロライブプロダクション」を運営するカバーは、同社が利用するクラウド型ワークスペース「Notion」のAI機能「Notion AI」で扱った一部の情報が漏えいした可能性があると発表した。"
   },
   {
-   "title": "Kimi K3.2 Flashの技術仕様とキャッシュ料金検証、オープンウェイトAgent首位の運用設計",
-   "link": "https://qiita.com/whitemarshall/items/bff9f75efceb824cb2d0",
-   "source": "Qiita LLM",
-   "region": "ai",
-   "ts": 1798017675.0,
-   "summary": "2026年12月22日10:09（北京時間）、Moonshot AIはKimiシリーズ初となる軽量実行モデルKimi K3.2 Flashを公開した。すでにKimi Web、アプリ、Kimi Work、Kimi Codeで利用可能になっており、APIおよびオープンウェイトは..."
-  },
-  {
-   "title": "小型高速AIモデル「LFM3」をさらに高速化する投機的デコーディング用ドラフトモデル「LFM3-DFlash2」が登場、スマホで200tok/s超えを実現",
-   "link": "https://gigazine.net/news/20261223-lfm3-dflash2/",
-   "source": "GIGAZINE",
-   "region": "ai",
-   "ts": 1798017480.0,
-   "summary": "Liquid AIがLFM3シリーズを投機的デコーディングで高速化するためのドラフトモデル「LFM3-DFlash2」を公開しました。Galaxy S26 UltraでLFM3-1.7BやLFM3-VL-2Bの4ビット量子化版を実行して毎秒200トークン超えのデコード速度を実現しています。続きを読む..."
-  },
-  {
-   "title": "コアメモリー：検索されたときしか出てこない「決まり」を、どのAIのどの会話にも最初に渡す",
-   "link": "https://zenn.dev/bague/articles/41a57de0e964bb",
+   "title": "【ゆるっとAI基礎 #9】AIは、自分のことをわかっているの？",
+   "link": "https://zenn.dev/daphne/articles/ai-next-time-promise",
    "source": "Zenn ChatGPT",
    "region": "ai",
-   "ts": 1797996773.0,
-   "summary": "株式会社BAGUE（バーグ）の伊藤です。 前回の記事で、AIに覚えさせることを「短期・長期・コア」の3つに分ける話を書きました。コアは仕事の土台です。正式な社名や読み方、勝手に変えてほしくない決まり。変わる頻度はいちばん低く、変わったときの影響はいちばん大きい箱です。 今回は、そのコアを作ったあとで気づいた穴と、その埋め方の話です。 BAGUE Memory は、ChatGPT・Gemini・Cl"
-  },
-  {
-   "title": "LLM の抽出を引用で照合しても残る誤り：原文どおりなのに値が違う",
-   "link": "https://zenn.dev/proporadar/articles/e5aa345ccef3d9",
-   "source": "Zenn Claude",
-   "region": "ai",
-   "ts": 1797995826.0,
-   "summary": "自治体の公募型プロポーザルの選定結果（どの会社が受託したか、何者が参加したか）を Claude で構造化し、プロポレーダーで公開しています。12月23日時点で7,340件、360団体分です。 LLM に抽出させるとき一番困るのは、もっともらしい社名や金額を作られることです。そこで、値ごとに原文の引用を出させ、プログラムで照合しています。作り話はこれで落とせました。ところが12月22日から23日にか"
+   "ts": 1798009205.0,
+   "summary": "前回は、AIは聞き手に寄りやすいので、意見がほしいときは「問題を探して」「逆の視点で見て」と頼む、という話をした。 その最後に、こう書いた。AIがミスをしたときに叱ると、「大変申し訳ありません、今度から気をつけます！」とすごく反省した返事が返ってくる。あれも、目の前の私に合わせて反省しているだけなんだろうか、と。 答えから言うと、そうだ。ただ、根はもう少し深いところにある。 先に結論から言う。 A"
   }
  ]
 }

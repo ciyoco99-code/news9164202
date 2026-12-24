@@ -4,8 +4,8 @@
    "city": "東京",
    "icon": "🌧️",
    "text": "雨",
-   "hi": 8,
-   "lo": 4,
+   "hi": 7,
+   "lo": 5,
    "pop": 100
   },
   {
@@ -19,87 +19,103 @@
  ],
  "news": [
   {
-   "title": "クリスマス停戦開始も…ロシアとウクライナ、和平交渉は難航必至",
-   "link": "https://mainichi.jp/articles/20261224/k00/00m/030/274000c",
+   "title": "露、テラドローン社長ら16人の入国禁止　日本への「対抗措置」",
+   "link": "https://mainichi.jp/articles/20261225/k00/00m/030/010000c",
    "source": "毎日新聞",
    "region": "jp",
-   "ts": 1798104909.0,
+   "ts": 1798150920.0,
    "summary": ""
   },
   {
-   "title": "2年ぶり頂点をめざす京都精華学園　けがから復帰した主将が引っ張る",
-   "link": "http://www.asahi.com/articles/ASVDS2VP0VDSPTQP00JM.html?ref=rss",
-   "source": "朝日新聞",
-   "region": "jp",
-   "ts": 1798104600.0,
-   "summary": ""
-  },
-  {
-   "title": "元WEST. 藤井&小瀧が新ユニット",
-   "link": "https://news.yahoo.co.jp/pickup/6607460?source=rss",
+   "title": "建設労働者の「退職金」転売横行",
+   "link": "https://news.yahoo.co.jp/pickup/6607500?source=rss",
    "source": "Yahoo!ニュース 主要",
    "region": "jp",
-   "ts": 1798104426.0,
+   "ts": 1798150557.0,
    "summary": ""
   },
   {
-   "title": "神奈川県警の失効免許流用　「全容」判明でも残った最後の「謎」",
-   "link": "https://mainichi.jp/articles/20261224/k00/00m/050/255000c",
-   "source": "毎日新聞",
-   "region": "jp",
-   "ts": 1798104633.0,
-   "summary": ""
-  },
-  {
-   "title": "ウィシュマさん入管収容死めぐる訴訟、国が控訴　地裁判決を不服",
-   "link": "http://www.asahi.com/articles/ASVDS2SL2VDSOIPE01MM.html?ref=rss",
+   "title": "「いま楽しいよ」　中華街で聞いた、やまゆり園を卒業した女性のいま",
+   "link": "http://www.asahi.com/articles/ASVDR3DBVVDRULOB00FM.html?ref=rss",
    "source": "朝日新聞",
    "region": "jp",
-   "ts": 1798103944.0,
+   "ts": 1798149600.0,
    "summary": ""
   },
   {
-   "title": "拘束記者と日本大使館3回目の面会",
-   "link": "https://news.yahoo.co.jp/pickup/6607422?source=rss",
-   "source": "Yahoo!ニュース 国際",
-   "region": "world",
-   "ts": 1798085874.0,
+   "title": "地域からの挑戦:日本を驚かせる挑戦を　鉄工所の強み生かしクラフトビール醸造",
+   "link": "https://mainichi.jp/articles/20261223/k00/00m/310/060000c",
+   "source": "毎日新聞",
+   "region": "jp",
+   "ts": 1798150511.0,
    "summary": ""
   },
   {
-   "title": "トランプ氏 イーストウッド氏追悼",
-   "link": "https://news.yahoo.co.jp/pickup/6607402?source=rss",
-   "source": "Yahoo!ニュース 国際",
-   "region": "world",
-   "ts": 1798072593.0,
-   "summary": ""
-  },
-  {
-   "title": "サンタクロース 北欧から出発",
-   "link": "https://news.yahoo.co.jp/pickup/6607401?source=rss",
-   "source": "Yahoo!ニュース 国際",
-   "region": "world",
-   "ts": 1798071533.0,
-   "summary": ""
-  },
-  {
-   "title": "露とウでXマス一時停戦が始まる",
-   "link": "https://news.yahoo.co.jp/pickup/6607394?source=rss",
-   "source": "Yahoo!ニュース 国際",
-   "region": "world",
-   "ts": 1798068264.0,
-   "summary": ""
-  },
-  {
-   "title": "露軍への偽装勧誘 タイ人救出要請",
-   "link": "https://news.yahoo.co.jp/pickup/6607391?source=rss",
-   "source": "Yahoo!ニュース 国際",
-   "region": "world",
-   "ts": 1798066789.0,
+   "title": "サスケくん 完全制覇→引退宣言",
+   "link": "https://news.yahoo.co.jp/pickup/6607499?source=rss",
+   "source": "Yahoo!ニュース 主要",
+   "region": "jp",
+   "ts": 1798150281.0,
    "summary": ""
   }
  ],
  "economy": [
+  {
+   "title": "｢高校生には早い｣｢本人の自由｣巨人ドラ1･織田翔希の《エルメス疑惑コート》に物議…18歳に世間が期待した\"勝手な物語\" | ライフ | 東洋経済オンライン",
+   "link": "https://toyokeizai.net/articles/-/968517?utm_source=rss&utm_medium=http&utm_campaign=link_back",
+   "source": "東洋経済オンライン",
+   "region": "biz",
+   "ts": 1798150500.0,
+   "summary": "ドラフト1位で巨人と契約した横浜高校･織田翔希投手。その晴れ舞台と同日に､身につけていたコートとバッグが高級ブランドのものではないかとSNSで賛否両論を呼びました。なぜ人は他人の服装にこれほど反応す…"
+  },
+  {
+   "title": "京成押上線 25日か26日再開目指す",
+   "link": "https://news.yahoo.co.jp/pickup/6607478?source=rss",
+   "source": "Yahoo!ニュース 経済",
+   "region": "biz",
+   "ts": 1798113891.0,
+   "summary": ""
+  },
+  {
+   "title": "｢営業できなくなったら私が買い取る｣\"熱海秘宝館\"を変えた30代女性の覚悟…\"笑い\"と\"主語\"にこだわった大改装の舞台裏 | ビジネス | 東洋経済オンライン",
+   "link": "https://toyokeizai.net/articles/-/968133?utm_source=rss&utm_medium=http&utm_campaign=link_back",
+   "source": "東洋経済オンライン",
+   "region": "biz",
+   "ts": 1798149600.0,
+   "summary": "昭和の夜遊び文化を象徴した熱海秘宝館が､｢ネオ秘宝館｣として生まれ変わり､今や女性客が男性を上回る現象が起きている。大胆リニューアルの背景と､プロデューサー･渡邉美聡さんがこめた\"エロス＝クリエイテ…"
+  },
+  {
+   "title": "ラジオ局に公取勧告 会長は堀江氏",
+   "link": "https://news.yahoo.co.jp/pickup/6607470?source=rss",
+   "source": "Yahoo!ニュース 経済",
+   "region": "biz",
+   "ts": 1798109888.0,
+   "summary": ""
+  },
+  {
+   "title": "\"社員旅行の夜の前座\"だった｢秘宝館｣で､女性客が男性を上回った…44年ぶりに大改装｢熱海秘宝館｣が残したもの､変えたもの | ビジネス | 東洋経済オンライン",
+   "link": "https://toyokeizai.net/articles/-/968132?utm_source=rss&utm_medium=http&utm_campaign=link_back",
+   "source": "東洋経済オンライン",
+   "region": "biz",
+   "ts": 1798149600.0,
+   "summary": "熱海港からロープウェイでたどり着く｢熱海秘宝館｣。性をテーマにした伝統的な展示に加え､2024年の大規模リニューアルで女性客が急増し話題となっています。エロスと幻想が交錯する新たな体験型空間の魅力と…"
+  },
+  {
+   "title": "ホンダ 日産に資本提携含め打診",
+   "link": "https://news.yahoo.co.jp/pickup/6607455?source=rss",
+   "source": "Yahoo!ニュース 経済",
+   "region": "biz",
+   "ts": 1798101888.0,
+   "summary": ""
+  },
+  {
+   "title": "ポテチもラーメンも｢トリュフ風味｣が流行中…本場イタリアでは《本物の白トリュフ》が消えつつある\"深刻な事情\" | ライフ | 東洋経済オンライン",
+   "link": "https://toyokeizai.net/articles/-/967068?utm_source=rss&utm_medium=http&utm_campaign=link_back",
+   "source": "東洋経済オンライン",
+   "region": "biz",
+   "ts": 1798147800.0,
+   "summary": "近年､日本でも空前のトリュフブームが広がり､｢トリュフ風味｣の食品が次々登場しています。しかし､その一方で白トリュフの本場･イタリアでは深刻な危機が迫っていました。"
+  },
   {
    "title": "イタリアンなど専門店苦境 3要因",
    "link": "https://news.yahoo.co.jp/pickup/6607448?source=rss",
@@ -109,79 +125,39 @@
    "summary": ""
   },
   {
-   "title": "｢働いて､働いて…｣宣言から1年余､高市首相はなぜ\"正式会見\"を避けたのか？ ｢12分会見｣に透ける官邸\"内向き志向\"の是非 | 政治・経済・投資 | 東洋経済オンライン",
-   "link": "https://toyokeizai.net/articles/-/968511?utm_source=rss&utm_medium=http&utm_campaign=link_back",
+   "title": "｢1058円のローストチキン｣の味に驚愕⋯賛否両論｢イオン･トップバリュ｣の激安PB食品でぼっちクリパした\"正直な感想\" | ライフ | 東洋経済オンライン",
+   "link": "https://toyokeizai.net/articles/-/968506?utm_source=rss&utm_medium=http&utm_campaign=link_back",
    "source": "東洋経済オンライン",
    "region": "biz",
-   "ts": 1798095600.0,
-   "summary": "政権の実績を誇示する一方で､異例の短時間\"ぶら下がり会見\"で臨時国会に幕を下ろした高市首相。その深層心理はどのようなものだったのでしょうか。｢働いて､働いて…｣宣言から1年余りを経た､初の女性宰相の…"
+   "ts": 1798146900.0,
+   "summary": "賛否両論ありながらも､コスパも味も良い商品も少なくないイオン･トップバリュのPB（プライベートブランド）商品。クリスマスにちょっと豪華なディナーを楽しむにも最適です。"
   },
   {
-   "title": "京成押上線 運行再開のめど立たず",
-   "link": "https://news.yahoo.co.jp/pickup/6607430?source=rss",
+   "title": "ジブリパーク新施設 イメージ公開",
+   "link": "https://news.yahoo.co.jp/pickup/6607442?source=rss",
    "source": "Yahoo!ニュース 経済",
    "region": "biz",
-   "ts": 1798090904.0,
+   "ts": 1798097724.0,
    "summary": ""
-  },
-  {
-   "title": "初めての登校日にUFOに誘拐された…4分の3を超える子どもたちに《偽の記憶》を刷りこませた驚くべき\"実験の手口\" | ライフ | 東洋経済オンライン",
-   "link": "https://toyokeizai.net/articles/-/966931?utm_source=rss&utm_medium=http&utm_campaign=link_back",
-   "source": "東洋経済オンライン",
-   "region": "biz",
-   "ts": 1798081200.0,
-   "summary": "私たちの記憶は驚くほどあやふやで､時に｢偽の記憶｣を簡単につくり出すことが明らかになっています。脳の複雑な仕組みや他者からの情報によって､実際には起きていない出来事さえリアルに記憶されることがあるの…"
-  },
-  {
-   "title": "ゆうちょ銀と信金がATM提携へ",
-   "link": "https://news.yahoo.co.jp/pickup/6607414?source=rss",
-   "source": "Yahoo!ニュース 経済",
-   "region": "biz",
-   "ts": 1798080788.0,
-   "summary": ""
-  },
-  {
-   "title": "《マイナポータルに不正アクセス》デジタル庁\"役所へ行かずに済む社会\"のはずが｢手続きは窓口へ｣…年末の大いなる皮肉 | ライフ | 東洋経済オンライン",
-   "link": "https://toyokeizai.net/articles/-/968416?utm_source=rss&utm_medium=http&utm_campaign=link_back",
-   "source": "東洋経済オンライン",
-   "region": "biz",
-   "ts": 1798079400.0,
-   "summary": "マイナポータルの一部サービスが不正アクセスで停止し､デジタル庁は急ぐ人に｢役所の窓口へ｣と呼びかけました。しかし､年末年始は窓口も閉まるところが多い時期です。\"役所に行かずに済む社会\"は､どこへ行っ…"
-  },
-  {
-   "title": "社員ほぼ男性 跡取り娘浴びた言葉",
-   "link": "https://news.yahoo.co.jp/pickup/6607419?source=rss",
-   "source": "Yahoo!ニュース 経済",
-   "region": "biz",
-   "ts": 1798080118.0,
-   "summary": ""
-  },
-  {
-   "title": "OKY（お前､来てやってみろ）…\"何となく怖い国\"とみなされがちな中国でビジネス最前線に立つ駐在員たちの本音 | 政治・経済・投資 | 東洋経済オンライン",
-   "link": "https://toyokeizai.net/articles/-/968386?utm_source=rss&utm_medium=http&utm_campaign=link_back",
-   "source": "東洋経済オンライン",
-   "region": "biz",
-   "ts": 1798079400.0,
-   "summary": "中国ビジネスの現場は今､急速な変化と混乱に直面しています。名門ゴルフ場の閉鎖から駐在員減少､日中関係悪化の余波､人材確保の難しさまで､最前線で奮闘する駐在員のリアルな声を紹介します。"
-  },
-  {
-   "title": "岩手の民放2社が経営統合 狙いは",
-   "link": "https://news.yahoo.co.jp/pickup/6607399?source=rss",
-   "source": "Yahoo!ニュース 経済",
-   "region": "biz",
-   "ts": 1798070317.0,
-   "summary": ""
-  },
-  {
-   "title": "〈自動車失速の陰で…〉中国で店舗倍増のアシックス､世界への足場とするパナソニック､もう単なる工場でも市場でもない | 政治・経済・投資 | 東洋経済オンライン",
-   "link": "https://toyokeizai.net/articles/-/968266?utm_source=rss&utm_medium=http&utm_campaign=link_back",
-   "source": "東洋経済オンライン",
-   "region": "biz",
-   "ts": 1798079400.0,
-   "summary": "中国市場でのビジネス環境が激変する中､日本企業は中国を再定義し始めています。進化する中国ビジネスの最前線に迫ります。"
   }
  ],
  "ai": [
+  {
+   "title": "AIに嘘をつかせないプロンプト SNSで人気の型は本当に効く？",
+   "link": "https://zenn.dev/jiraiyablog/articles/anti-hallucination-prompt-test",
+   "source": "Zenn ChatGPT",
+   "region": "ai",
+   "ts": 1798120573.0,
+   "summary": "株の話で適当な値を返された覚えのある私が、AIの嘘を防ぐ方法を実際に試した記録です。 よく見かける頼み方でどこまで嘘が減るのかと、頼み方では消せなかった分が分かります。 はずだった：間違った前提の質問を10問そろえたつもりだった 実際は：1問は間違いと言い切れない質問だった 原因：エジソンは電話の部品の特許を実際に持っていました。電話の特許はベルという事だけを確かめて出題していました。 対処：この"
+  },
+  {
+   "title": "【診断スキル解剖 #1】Claude Code の /security-review は何を見て何を見ないか（下）報告しないものの決め方",
+   "link": "https://zenn.dev/zuck3r/articles/db776ca6ded35b",
+   "source": "Zenn LLM",
+   "region": "ai",
+   "ts": 1798106347.0,
+   "summary": "「診断スキル解剖」シリーズでは、公開されているセキュリティ診断用のスキルやプロンプトの中身を読んで、どういう設計になっているのかを解説します。この記事は第1回 /security-review の下編です（全3本）。 上編と中編では、/security-review の元になったプロンプト（anthropics/claude-code-security-review の .claude/comma"
+  },
   {
    "title": "雇用関係の紛争を扱う雇用審判所が当事者が書類作成を行うときに役立つAIプロンプト例を含むガイダンスを公開",
    "link": "https://gigazine.net/news/20261224-presidential-guidance-the-use-of-ai/",
@@ -191,76 +167,60 @@
    "summary": "イングランドおよびウェールズで雇用主と労働者の間の紛争を扱う機関である雇用審判所が、当事者がAIを適切に利用するためのガイダンスを発表しました。続きを読む..."
   },
   {
-   "title": "プロンプトキャッシュを効かせるために、固定プレフィックスと可変入力を分離する",
-   "link": "https://qiita.com/routerbase/items/0c3fb78bc5c929900aa2",
-   "source": "Qiita LLM",
+   "title": "クリスマスイブなので学園モノのラノベ(20ページ)をプロンプト(PDF形式)にしてAI(ChatGPTとか)に渡すよ🧑‍🎄",
+   "link": "https://zenn.dev/bakushu_t/articles/958146dd26fd6a",
+   "source": "Zenn ChatGPT",
    "region": "ai",
-   "ts": 1798096106.0,
-   "summary": "マルチターンのエージェントや長いシステム指示を扱うとき、先頭の文字列が毎リクエスト少しずつ変わると、プレフィックスキャッシュが外れやすくなります。\nよくある原因は、システムプロンプトの冒頭に現在時刻やリクエスト ID、ユーザーごとの状態を埋め込んでしまう設計です。プロンプト..."
+   "ts": 1798081289.0,
+   "summary": "生成AIの出力が、言語、AIモデルを問わず、ほぼ一意解に収束します。 2026年の12月24日が「木曜日」であることにちなんで、『外出日は木曜日』という短編小説を書きました。Gemini 君に手伝ってもらいました。ありがとう。 学園物のライトノベルです。表紙を含めて20ページ。 スマホで読むことができるようにフォントサイズを調整しています。 生成 AI（Gemini や ChatGPT、Claud"
   },
   {
-   "title": "Cherry StudioでOpenAI互換AIモデルを切り替えるときの基本設定と確認ポイント",
-   "link": "https://zenn.dev/codefashiondev/articles/25ace9cd3e810e",
-   "source": "Zenn LLM",
-   "region": "ai",
-   "ts": 1798048274.0,
-   "summary": "デスクトップAIクライアントのCherry Studioを使うと、複数のLLMプロバイダーを1つのUIにまとめて切り替えられます。特にOpenAI互換APIを提供するサービスを登録しておくと、プロンプト検証や日常のコーディング補助がぐっと楽になります。 Cherry Studioの設定画面からカスタムプロバイダーを追加する際、確認する項目は基本的に3つだけです。 API Host（Base URL"
-  },
-  {
-   "title": "グラフ作成はどこまでAIに任せられる？Gemini・GPT・Claudeで3段階のCSVを比較してみた",
-   "link": "https://zenn.dev/nislab/articles/faae8639456362",
-   "source": "Zenn Claude",
-   "region": "ai",
-   "ts": 1798037983.0,
-   "summary": "レポートやスライドのグラフ作成を、どこまでAIに任せられるのかを軽く検証してみました。 同じCSVデータと共通のプロンプトを Gemini / GPT / Claude の3つに渡し、Python（matplotlib）コードで描画させた結果を比較しています。 この記事では、3段階のテストデータを使って「プロンプト一発でどこまで実用レベルになるか」と「人間が確認すべきポイント」をまとめます。 次の"
-  },
-  {
-   "title": "中国が新たなレアアース輸出制限を検討、アメリカの半導体法案への報復措置として全面的な禁止の可能性",
-   "link": "https://gigazine.net/news/20261224-china-rare-earth-export/",
-   "source": "GIGAZINE",
-   "region": "ai",
-   "ts": 1798101960.0,
-   "summary": "高度なAIチップやチップ製造装置へのアクセスを制限するアメリカの包括的な法律への報復として、中国が全面的な禁止を含む新たなレアアース輸出規制を検討していると、関係者の証言から報じられています。続きを読む..."
-  },
-  {
-   "title": "ルネサスがアトムとヒューマノイド向け半導体を開発へ、半導体工場での活用も",
-   "link": "https://monoist.itmedia.co.jp/mn/articles/2612/24/news082.html",
-   "source": "ITmedia AI+",
-   "region": "ai",
-   "ts": 1798101000.0,
-   "summary": "ヒューマノイド開発スタートアップのアトムとルネサス エレクトロニクスは、ヒューマノイド向け半導体の開発と、半導体製造現場でのヒューマノイド活用に向けた協業に関する基本合意書を締結したと発表した。"
-  },
-  {
-   "title": "AIのデータ分析、本当に合っているのかな・・・[AI×データ分析の検証 第1回]",
-   "link": "https://qiita.com/k-taro1002/items/0c6b0c83f132f60cb12d",
-   "source": "Qiita LLM",
-   "region": "ai",
-   "ts": 1798098596.0,
-   "summary": "はじめに\n最近、AIにデータを分析させる話をよく見かけます。\n話題なので気になってはいたものの、「で、その結果って本当に合っているの？」というところは、自分でもよくわかっていませんでした。\nそこで今回は、実際に手を動かして検証してみます。\n1回の記事には収まりそうにないの..."
-  },
-  {
-   "title": "WordPressのACF入稿を効率化する4つの方法｜CSV・AI API・MCP・コピペ方式の比較",
-   "link": "https://qiita.com/zuruko_tools/items/9ff751e6a03c092bb4c4",
+   "title": "ChatGPT から Claude に乗り換えたかった話",
+   "link": "https://qiita.com/Aotumuri/items/f3ddce2ff8732aec96ca",
    "source": "Qiita ChatGPT",
    "region": "ai",
-   "ts": 1798096824.0,
-   "summary": "はじめに\nWordPressで店舗情報や施設紹介、制作実績などを管理していると、ACF（Advanced Custom Fields）を使って複数の入力項目を用意することがあります。\n例えば、店舗情報を登録する場合です。\n\n店舗名\n紹介文\n住所\n電話番号\n営業時間\n定休日..."
+   "ts": 1798150524.0,
+   "summary": "はじめに\n皆さんは、『codexはここが悪い、その点、claudeならここが良い』みたいなことをよく見たことはないでしょうか？\n少なくとも、適当にネットサーフィンしていても、私はよく見かけます。\nまぁ、そういう系の記事と変わりはないのですが、1 年間以上 CodeX のみ..."
   },
   {
-   "title": "「キムチ食べろ」に不満　AIの助言で母親を警察に通報　韓国の小学生、AI依存に懸念",
-   "link": "https://www.itmedia.co.jp/news/article/2612/24/2000004376/",
-   "source": "ITmedia NEWS",
+   "title": "AIエージェントには儚さが足りない",
+   "link": "https://qiita.com/Ayase00/items/24a094ac5ed616599973",
+   "source": "Qiita LLM",
    "region": "ai",
-   "ts": 1798090813.0,
-   "summary": "韓国の小学生が12月6日、生成AI「ジェミニ」に相談して警察に通報する騒ぎがあった。同国の青少年調査では41％がAIの回答に基づいて実際に行動した経験があると答えた。"
+   "ts": 1798150403.0,
+   "summary": "AIエージェントには儚さが足りない\nAIがまだSFだった頃。かつて私たちが夢見たようなAIは、創作の中では基本的に儚い。儚さがよいまである。この一連の出来事が終わったら消えてしまいそうなあの儚さが。\nしかし現代のエージェントは性能、文量、考えるスピードが全く儚くない。\nな..."
   },
   {
-   "title": "【2026/12/21】Claude Opus 5.6・Sonnet 5.6リリース——価格据え置き、危険な依頼は旧モデルに回す新方式",
-   "link": "https://zenn.dev/sktt_panda/articles/claude-opus-5-6-sonnet-5-6-release-2026-12",
+   "title": "席を外しても作業を続けられるAIコーディングエージェント「Octomind」、設定ファイル制御で承認待ちを解消",
+   "link": "https://gigazine.net/news/20261224-octomind/",
+   "source": "GIGAZINE",
+   "region": "ai",
+   "ts": 1798120800.0,
+   "summary": "AIにコーディング作業を任せても操作のたびに承認を求められて処理が止まり、席を外している間に作業が進まないことがあります。そこで設定ファイルで制御ルールと予算上限を定め、画面を見張っていなくても裏側で常駐するデーモンや自動テストを担うCI上で作業を続けられる無料のオープンソースAIコーディングエージェント「Octomind」を実際に使ってみました。続きを読む..."
+  },
+  {
+   "title": "Claude Codeのメモリに書いたパスは、17%がもう無かった。起動時のフックで警告すると、効き目は文の書き方で変わった",
+   "link": "https://zenn.dev/nishi0001/articles/claude-code-memory-stale-paths",
    "source": "Zenn Claude",
    "region": "ai",
-   "ts": 1798077610.0,
-   "summary": "2026年12月21日、Anthropic が Claude Opus 5.6（claude-opus-5-6）と Claude Sonnet 5.6（claude-sonnet-5-6）を同時に公開した。価格は 5.5 と同じで、Opus が入力 $4 / 出力 $20、Sonnet が $2 / $10（per MTok） 性能は大きく伸びた。FrontierCode 2.0 は Opus 5"
+   "ts": 1798114388.0,
+   "summary": "Claude Code には、作業で分かったことを自分で書き残す「自動メモリ」があります。次の会話で読み返してくれるので、同じ説明を繰り返さずに済みます。ただし、フォルダを移しても、メモリに書かれたパスは古いままです。 古いパスが残っていると、何が起きるのでしょうか。小さな場所を作って試しました。写真整理ツールのフォルダを photo-tool/ から tools/photo/ へ移し、メモリには"
+  },
+  {
+   "title": "ベンチマークはさておき、賢いほうのAIは本当にいつも賢いのか",
+   "link": "https://zenn.dev/techu_jp/articles/fe2ad622fbd7aa",
+   "source": "Zenn ChatGPT",
+   "region": "ai",
+   "ts": 1798113097.0,
+   "summary": "AWSの認定試験の勉強に、ChatGPTを使っています。 気に入っているのは、解説のあとにクイズを出してもらうやり方です。うまくいくと、チャットの中に選択肢がラジオボタンで並びます。選んで「提出」を押せば、答えが自分のメッセージとして送られて、そのまま採点される。「1はB、2はA……」と打たなくていい。地味ですが、これが快適なんです。 ある日、モデルをSolからAstraに替えました。OpenAI"
+  },
+  {
+   "title": "確定申告の準備や旅行も「Muse」におまかせ？　新たに7社と連携するMeta、日本市場に攻勢",
+   "link": "https://www.itmedia.co.jp/news/article/2612/24/2000004346/",
+   "source": "ITmedia AI+",
+   "region": "ai",
+   "ts": 1798111545.0,
+   "summary": "日本での提供開始から2カ月、Metaの「Muse」はApp Storeの無料ランキングで首位をほぼ守り続けている。利用者は何を任せ、次にどのサービスとつながるのか。日本法人代表は説明会で、新たに加わる国内7社や仕事での利用の広がり、モデルから自社で手掛ける考えを語った。一方で、説明会では触れられなかった新機能もある。"
   }
  ]
 }

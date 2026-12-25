@@ -2,111 +2,143 @@
  "weather": [
   {
    "city": "東京",
-   "icon": "⛅",
-   "text": "晴れ時々くもり",
+   "icon": "☁️",
+   "text": "くもり",
    "hi": 7,
    "lo": 1,
-   "pop": 81
+   "pop": 80
   },
   {
    "city": "千葉県(千葉市)",
    "icon": "☁️",
    "text": "くもり",
-   "hi": 9,
+   "hi": 8,
    "lo": 2,
    "pop": 76
   }
  ],
  "news": [
   {
-   "title": "八代市庁舎汚職でマネロン関与　会社役員に執行猶予付き判決",
-   "link": "https://mainichi.jp/articles/20261225/k00/00m/040/312000c",
-   "source": "毎日新聞",
-   "region": "jp",
-   "ts": 1798190663.0,
-   "summary": ""
-  },
-  {
-   "title": "3歳女児虐待死、暴行止めなかった容疑の母親不起訴　監禁罪では起訴",
-   "link": "http://www.asahi.com/articles/ASVDT1DMQVDTPTIL00FM.html?ref=rss",
-   "source": "朝日新聞",
-   "region": "jp",
-   "ts": 1798190421.0,
-   "summary": ""
-  },
-  {
-   "title": "京成押上線 25日は終日運休と発表",
-   "link": "https://news.yahoo.co.jp/pickup/6607591?source=rss",
+   "title": "MLBロックアウト 妥結糸口見えず",
+   "link": "https://news.yahoo.co.jp/pickup/6607622?source=rss",
    "source": "Yahoo!ニュース 主要",
    "region": "jp",
-   "ts": 1798190399.0,
+   "ts": 1798236950.0,
    "summary": ""
   },
   {
-   "title": "「思いやり予算」1.66兆円で日米が実質合意　過去最高",
-   "link": "https://mainichi.jp/articles/20261225/k00/00m/010/310000c",
+   "title": "成田山新勝寺で大しめ縄の飾り付け　初詣客を迎える準備進む",
+   "link": "https://mainichi.jp/articles/20261225/k00/00m/310/209000c",
    "source": "毎日新聞",
    "region": "jp",
-   "ts": 1798190504.0,
+   "ts": 1798236912.0,
    "summary": ""
   },
   {
-   "title": "「会長室に300万円置いた」証言、自民会派元幹部は「記憶ない」",
-   "link": "http://www.asahi.com/articles/ASVDS1T3LVDSTIPE004M.html?ref=rss",
-   "source": "朝日新聞",
+   "title": "永山絢斗 兄瑛太の代役で俳優復帰",
+   "link": "https://news.yahoo.co.jp/pickup/6607621?source=rss",
+   "source": "Yahoo!ニュース 主要",
    "region": "jp",
-   "ts": 1798189697.0,
+   "ts": 1798210338.0,
    "summary": ""
   },
   {
-   "title": "欧州27年は選挙イヤー 焦点は",
-   "link": "https://news.yahoo.co.jp/pickup/6607533?source=rss",
-   "source": "Yahoo!ニュース 国際",
-   "region": "world",
-   "ts": 1798166019.0,
+   "title": "読む政治:大きな塊目指したはずが…細分化する立憲系野党　政権交代遠く",
+   "link": "https://mainichi.jp/articles/20261225/k00/00m/010/398000c",
+   "source": "毎日新聞",
+   "region": "jp",
+   "ts": 1798236382.0,
    "summary": ""
   },
   {
-   "title": "露 日本企業社長ら16人入国禁止に",
-   "link": "https://news.yahoo.co.jp/pickup/6607519?source=rss",
-   "source": "Yahoo!ニュース 国際",
-   "region": "world",
-   "ts": 1798159046.0,
+   "title": "26～27日 日本海側で警報級大雪か",
+   "link": "https://news.yahoo.co.jp/pickup/6607619?source=rss",
+   "source": "Yahoo!ニュース 主要",
+   "region": "jp",
+   "ts": 1798209062.0,
    "summary": ""
   },
   {
-   "title": "ローマ教皇 聖夜のミサで祈り",
-   "link": "https://news.yahoo.co.jp/pickup/6607520?source=rss",
+   "title": "Xマス停戦 露とウ互いに違反主張",
+   "link": "https://news.yahoo.co.jp/pickup/6607614?source=rss",
    "source": "Yahoo!ニュース 国際",
    "region": "world",
-   "ts": 1798158716.0,
-   "summary": ""
-  },
-  {
-   "title": "コンゴ首都で洪水 100人超が死亡",
-   "link": "https://news.yahoo.co.jp/pickup/6607516?source=rss",
-   "source": "Yahoo!ニュース 国際",
-   "region": "world",
-   "ts": 1798157096.0,
-   "summary": ""
-  },
-  {
-   "title": "半導体輸出規制 トランプ氏署名へ",
-   "link": "https://news.yahoo.co.jp/pickup/6607507?source=rss",
-   "source": "Yahoo!ニュース 国際",
-   "region": "world",
-   "ts": 1798154895.0,
+   "ts": 1798205722.0,
    "summary": ""
   }
  ],
  "economy": [
   {
-   "title": "AIは頼れる仕事のパートナーへと進化､まずは｢つなぐ｣｢覚えさせる｣｢止める｣の3つの作法を身に付けよう | ビジネス | 東洋経済オンライン",
-   "link": "https://toyokeizai.net/articles/-/968434?utm_source=rss&utm_medium=http&utm_campaign=link_back",
+   "title": "だから板野友美は何をしても叩かれる…｢推し活｣と驚くほど似ている､嫌いな芸能人の粗を探し続ける｢堕とし活｣の病理 | ライフ | 東洋経済オンライン",
+   "link": "https://toyokeizai.net/articles/-/968243?utm_source=rss&utm_medium=http&utm_campaign=link_back",
    "source": "東洋経済オンライン",
    "region": "biz",
-   "ts": 1798187460.0,
-   "summary": "生成AIが｢ただの質問応答ツール｣から｢頼れる仕事のパートナー｣へと進化しています。初級編から上級編まで､目的やセキュリティーに合わせてAIエージェントを活用する方法を詳しく紹介します。"
+   "ts": 1798236900.0,
+   "summary": "SNSの普及とともに激化する芸能人への誹謗中傷。｢堕とし活｣と呼ばれる歪んだ\"叩き\"が､今や個人や家族にまで及んでいます。有名税では済まされないこの現状に､芸能事務所も法的措置で対抗しはじめました。…"
+  },
+  {
+   "title": "「長崎造船所」の名称廃止を検討",
+   "link": "https://news.yahoo.co.jp/pickup/6607607?source=rss",
+   "source": "Yahoo!ニュース 経済",
+   "region": "biz",
+   "ts": 1798200366.0,
+   "summary": ""
+  },
+  {
+   "title": "『探偵はBARにいる』新作の舞台は《巨大炭鉱の廃墟》…地下650mのスケール､閉山から32年を経た今も残る圧巻の光景 | ライフ | 東洋経済オンライン",
+   "link": "https://toyokeizai.net/articles/-/968475?utm_source=rss&utm_medium=http&utm_campaign=link_back",
+   "source": "東洋経済オンライン",
+   "region": "biz",
+   "ts": 1798236000.0,
+   "summary": "9年ぶりに復活した映画『探偵はBARにいる』最新作は､名バディの再会に加え､北海道赤平市の旧炭鉱を舞台にした壮大な物語が展開します。"
+  },
+  {
+   "title": "職場で2つの「見えない負荷」課題",
+   "link": "https://news.yahoo.co.jp/pickup/6607589?source=rss",
+   "source": "Yahoo!ニュース 経済",
+   "region": "biz",
+   "ts": 1798199777.0,
+   "summary": ""
+  },
+  {
+   "title": "《漫画》｢たま駅長｣が羨ましすぎて…木次線が思いついた\"まさかの新駅長\"～経済効果11億円も｢猫の手｣だけでは足りない現実 | ライフ | 東洋経済オンライン",
+   "link": "https://toyokeizai.net/articles/-/968462?utm_source=rss&utm_medium=http&utm_campaign=link_back",
+   "source": "東洋経済オンライン",
+   "region": "biz",
+   "ts": 1798235100.0,
+   "summary": "出雲の山中に全国の鉄道路線の精霊たちが集う――年に一度の再会は､廃線や存続の危機に揺れるローカル線への熱い思いと希望に満ちた瞬間。精霊たちのドラマを､鉄道への深い愛情と共に描きます。"
+  },
+  {
+   "title": "太秦映画村 冬ねぶた祭り名称変更",
+   "link": "https://news.yahoo.co.jp/pickup/6607603?source=rss",
+   "source": "Yahoo!ニュース 経済",
+   "region": "biz",
+   "ts": 1798198436.0,
+   "summary": ""
+  },
+  {
+   "title": "永山瑛太さん（44）が公表《椎骨動脈解離》はどんな病か？ 40～50代が注意したい\"肩こりと違う首痛\"【医師解説】 | ライフ | 東洋経済オンライン",
+   "link": "https://toyokeizai.net/articles/-/968576?utm_source=rss&utm_medium=http&utm_campaign=link_back",
+   "source": "東洋経済オンライン",
+   "region": "biz",
+   "ts": 1798234200.0,
+   "summary": "俳優の永山瑛太さんが公表した｢椎骨動脈解離｣。聞き慣れない病名ですが､40〜50代の働き盛りに起こり､脳梗塞やくも膜下出血の原因にもなります。いつもの肩こりとは違う､見逃したくない痛みとは――。"
+  },
+  {
+   "title": "大手冬ボーナス 平均104万9千円",
+   "link": "https://news.yahoo.co.jp/pickup/6607579?source=rss",
+   "source": "Yahoo!ニュース 経済",
+   "region": "biz",
+   "ts": 1798187309.0,
+   "summary": ""
+  },
+  {
+   "title": "医学部合格→父は｢東大受け直すなら費用は出す｣…進学校に通うため引っ越しまでする九州の教育一家の長男の人生 | ライフ | 東洋経済オンライン",
+   "link": "https://toyokeizai.net/articles/-/968602?utm_source=rss&utm_medium=http&utm_campaign=link_back",
+   "source": "東洋経済オンライン",
+   "region": "biz",
+   "ts": 1798233300.0,
+   "summary": "幼少期から厳しい家庭環境で育った神田さん。勉強一筋の少年時代と､家族の期待の狭間で揺れてきた彼はどんな道を選ぶのでしょうか。"
   },
   {
    "title": "「万博EVバス」190台を廃棄方針",
@@ -115,152 +147,88 @@
    "region": "biz",
    "ts": 1798184016.0,
    "summary": ""
-  },
-  {
-   "title": "AIビッグ4の使い勝手を総チェック､AIを上手に活用できるビジネスパーソンだけが成功する時代になった | ビジネス | 東洋経済オンライン",
-   "link": "https://toyokeizai.net/articles/-/968433?utm_source=rss&utm_medium=http&utm_campaign=link_back",
-   "source": "東洋経済オンライン",
-   "region": "biz",
-   "ts": 1798187400.0,
-   "summary": "生成AIは私たちの働き方や日常生活を劇的に変えつつあります。多彩なツールが登場する今､どのAIをどう使いこなせば､効率や成果を最大化できるのでしょうか？ 最新トレンドと選び方のコツを探ります。"
-  },
-  {
-   "title": "崎陽軒 シウマイ弁当値上げへ",
-   "link": "https://news.yahoo.co.jp/pickup/6607551?source=rss",
-   "source": "Yahoo!ニュース 経済",
-   "region": "biz",
-   "ts": 1798170953.0,
-   "summary": ""
-  },
-  {
-   "title": "日産とトヨタ､ホンダで再編機運高まる自動車業界､2027年の行方は？東海東京の杉浦誠司シニアアナリストに聞く | ビジネス | 東洋経済オンライン",
-   "link": "https://toyokeizai.net/articles/-/968585?utm_source=rss&utm_medium=http&utm_campaign=link_back",
-   "source": "東洋経済オンライン",
-   "region": "biz",
-   "ts": 1798178400.0,
-   "summary": "――統合協議が一度は破談となった日産とホンダですが、資本提携を含めた関係強化の機運が再燃しています。日産は、トヨタとの間でもエンジン分野での提携交渉に踏み出しており、出資を受ける可能性も取り沙汰され…"
-  },
-  {
-   "title": "大人用ランドセル なぜ注目集まる",
-   "link": "https://news.yahoo.co.jp/pickup/6607550?source=rss",
-   "source": "Yahoo!ニュース 経済",
-   "region": "biz",
-   "ts": 1798170561.0,
-   "summary": ""
-  },
-  {
-   "title": "｢イラン製ドローンにエヌビディア半導体｣で高まる懸念　中国は核兵器関連施設での使用を模索､ロシアは… | 政治・経済・投資 | 東洋経済オンライン",
-   "link": "https://toyokeizai.net/articles/-/968531?utm_source=rss&utm_medium=http&utm_campaign=link_back",
-   "source": "東洋経済オンライン",
-   "region": "biz",
-   "ts": 1798178400.0,
-   "summary": "中東で迎撃されたイラン製ドローンからエヌビディア製の半導体が発見され､｢密輸｣がいかに広がっているかが示されました。"
-  },
-  {
-   "title": "利上げ 若者の住宅ローン事情変化",
-   "link": "https://news.yahoo.co.jp/pickup/6607547?source=rss",
-   "source": "Yahoo!ニュース 経済",
-   "region": "biz",
-   "ts": 1798168990.0,
-   "summary": ""
-  },
-  {
-   "title": "河合郁人の突然の契約解除に残る疑問…｢コンプラ違反｣は便利な言葉？相次ぐ\"理由非公表\"の処分に抱く違和感の正体 | ライフ | 東洋経済オンライン",
-   "link": "https://toyokeizai.net/articles/-/968590?utm_source=rss&utm_medium=http&utm_campaign=link_back",
-   "source": "東洋経済オンライン",
-   "region": "biz",
-   "ts": 1798173000.0,
-   "summary": "背景を｢コンプライアンス違反｣とのみ説明し､詳細を明かさない処分発表が多くなっています。"
-  },
-  {
-   "title": "深刻「見えないホームレス」問題",
-   "link": "https://news.yahoo.co.jp/pickup/6607546?source=rss",
-   "source": "Yahoo!ニュース 経済",
-   "region": "biz",
-   "ts": 1798168896.0,
-   "summary": ""
   }
  ],
  "ai": [
   {
-   "title": "【2026年12月最新】LLM API料金21モデル徹底比較 — 日本語トークンは英語の約3倍、本当に安いモデルは？",
-   "link": "https://zenn.dev/1sectools/articles/a815261a93b4ac",
-   "source": "Zenn LLM",
-   "region": "ai",
-   "ts": 1798161754.0,
-   "summary": "LLM APIの料金表は「100万トークンあたり$0.10〜$8.00」のように書かれていて、正直ぴんと来ません。ところが実際のワークロードを当てはめると、同じ月5,000リクエストが$1.40で済むモデルと$112.00かかるモデルに分かれます。しかも日本語のプロンプトは同じ意味の英語より約3倍のトークンを消費し、プロンプトキャッシュを入れると「単価が安いモデル」が「請求が高いモデル」にひっくり"
-  },
-  {
-   "title": "AIに嘘をつかせないプロンプト SNSで人気の型は本当に効く？",
-   "link": "https://zenn.dev/jiraiyablog/articles/anti-hallucination-prompt-test",
-   "source": "Zenn ChatGPT",
-   "region": "ai",
-   "ts": 1798120573.0,
-   "summary": "株の話で適当な値を返された覚えのある私が、AIの嘘を防ぐ方法を実際に試した記録です。 よく見かける頼み方でどこまで嘘が減るのかと、頼み方では消せなかった分が分かります。 はずだった：間違った前提の質問を10問そろえたつもりだった 実際は：1問は間違いと言い切れない質問だった 原因：エジソンは電話の部品の特許を実際に持っていました。電話の特許はベルという事だけを確かめて出題していました。 対処：この"
-  },
-  {
-   "title": "同会話の自己レビューでバグが通る理由：3プロバイダ126試行の隔離検証で見えた別セッション監査・言葉遣いの罠・複数系統の設計",
-   "link": "https://zenn.dev/sagasa/articles/ai-cross-provider-adversarial-review",
-   "source": "Zenn LLM",
-   "region": "ai",
-   "ts": 1798153205.0,
-   "summary": "AI コーディングエージェントに自作コードを同じ会話のままレビューさせても、テストが通っていれば重大な不具合が見過ごされがちでした。そこで実装セッションからレビューを切り離し、中立な仕様監査プロンプトと CLI のレビュー記録で承認を管理する仕組みへ切り替えました。 次のような場面に心当たりがあるエンジニアに向けて書いています。 Claude Code・Codex・Antigravity を使い、"
-  },
-  {
-   "title": "AIがでっち上げた参考文献が1年間で12万8000件以上も学術論文に入り込んだとの推計",
-   "link": "https://gigazine.net/news/20261225-ai-credit-citations/",
-   "source": "GIGAZINE",
-   "region": "ai",
-   "ts": 1798191000.0,
-   "summary": "AIの普及に伴い、学術論文の執筆や参考文献の収集にAIを活用する研究者が増えています。そんな中、アメリカのコーネル大学などの研究チームが、2025年の1年間だけで主要な4つの学術論文データベースにAIがでっち上げたとみられる参考文献が12万8000件以上も入り込んでいたとの推計を発表しました。続きを読む..."
-  },
-  {
-   "title": "Qwen・DeepSeek・GLM API の料金と接続方法を比較する",
-   "link": "https://qiita.com/xhuoapi/items/a99d595083e0c57c13e6",
-   "source": "Qiita LLM",
-   "region": "ai",
-   "ts": 1798190698.0,
-   "summary": "Qwen・DeepSeek・GLM を比較するときは、単価だけでなく通貨、入力と出力の単位、リージョン、Model ID の違いも確認する必要があります。\n同じ OpenAI 互換リクエストで各モデルを試します。\ncurl https://api.xhuoapi.ai/v1..."
-  },
-  {
-   "title": "AI御三家で立教のクリスマスツリーをSlackスタンプにしたら、ハートと猫と連星になった（備忘録・2年目）",
-   "link": "https://qiita.com/sakaimaging/items/0b0a0184d6d9e9c65dfa",
+   "title": "モーショングラフィックスビデオ作成と比較",
+   "link": "https://qiita.com/SatoshiGachiFujimoto/items/14c80b0ec377135e620a",
    "source": "Qiita ChatGPT",
    "region": "ai",
-   "ts": 1798187691.0,
-   "summary": "はじめに\n今年も、立教大学のクリスマスツリーを見に来てくださった方、ありがとうございます。\n昨年は、立教大学の公式ホームページに掲載されているクリスマスツリーの写真をもとに、ChatGPTでSlackスタンプを制作しました。そして、1年後に振り返るための備忘録として記事を..."
+   "ts": 1798202109.0,
+   "summary": "動画制作する時に、このプロンプトが本当にすごい\n「あなたがどれほど素晴らしいモーションデザイナーかを示す、ダイナミックな15秒のモーショングラフィックスビデオを作成してください。履歴書用のショーリールのような感じで、全力でやって。」\n\nいまや、ベンチマークとなっている\n..."
   },
   {
-   "title": "ChatGPTと壁打ちしながら10年間の職歴と自分の強みを棚卸ししてみた",
-   "link": "https://zenn.dev/rain_squallman/articles/50331333da42db",
-   "source": "Zenn ChatGPT",
-   "region": "ai",
-   "ts": 1798185811.0,
-   "summary": "年末ということもあり, これまでの10年間の業務を棚卸しし, ChatGPTと壁打ちしながらLinkedInのプロフィールを更新してみた. 当初は職歴を整理するだけのつもりだった. ところがやり取りを進めるうちに, 自分の思考や行動の傾向, 仕事に対する価値観, 今後のキャリアの方向性まで考えるいいキッカケになった. この記事では私のキャリアそのものではなく, 生成AIを使った棚卸しの進め方と, "
-  },
-  {
-   "title": "千葉・松戸市が総合案内用の「AI市長」実証へ　市役所庁舎移転に向け案内円滑化",
-   "link": "https://www.itmedia.co.jp/news/article/2612/25/2000004411/",
-   "source": "ITmedia NEWS",
-   "region": "ai",
-   "ts": 1798183440.0,
-   "summary": "千葉県松戸市は、松戸隆政市長をモデルとしたアバター「DHまつど」をキテミテマツドに設置し、2027年3月末まで15言語の外国語に対応した対話形式で来庁者の質問に答える実証実験を行う。"
-  },
-  {
-   "title": "AWSの障害を切り分ける練習をするため、Claudeに問題を作ってもらった - Day8",
-   "link": "https://zenn.dev/tackkkk/articles/ba5011b436e0eb",
-   "source": "Zenn Claude",
-   "region": "ai",
-   "ts": 1798181227.0,
-   "summary": "8日目は、これまでの総復習として、実際に通信ができない環境をClaudeに考えてもらい、原因を知らされずに、症状だけから原因を探す練習をしました。 問題の出題 「新しく作ったWebサーバーが、ブラウザで見られません。見られるようにしてください。表示されるはずの文字は hello day8 です」という感じ。 故障の仕込み 自分で接続できないように設定を変えてしまっては原因を探る練習にはならないので"
-  },
-  {
-   "title": "AI開発の費用はどこで増えるか（測定記録）",
-   "link": "https://zenn.dev/moritashoten/articles/710a4a1b564745",
+   "title": "LLMを「脳」から「声帯」へ降格させた完全ローカル人工生命「Meu」（CB5T × 自由エネルギー原理）を個人PC1台で実装・公開した話",
+   "link": "https://zenn.dev/o0l/articles/741c50440ac198",
    "source": "Zenn LLM",
    "region": "ai",
-   "ts": 1798169675.0,
-   "summary": "著者：森田商店 AI開発の費用が増える主因は、過去文脈の再送、20万トークン超の割増帯、そして画像とブラウザ操作の3か所にありました。本記事は、その内訳を測った記録です。 本記事は個人の内部測定に基づき、推定を含みます。料金に関する前提は2026-09-06時点のものです。 2026-09-06の測定では、推定費用の77%が過去文脈の読み取りでした。さらに、その66%が20万トークン超の割増帯に該"
+   "ts": 1798198805.0,
+   "summary": "著者: O-l（X: ） GitHub（MIT License）: （v21.2 / v22.0 / v23.0 公開中） 大規模言語モデル（LLM）にシステムプロンプトで性格を演技させる人格エージェントには、次の 3 つの構造的な弱点があります。 未経験の過去を容易に捏造する（「昨日食べたラーメン美味しかったよね？」に迎合して話を合わせる） 質問と無関係な記憶を別話題へ混入させる（「関係ない記憶"
+  },
+  {
+   "title": "2027年に向けた商用生成 AI 設計チェックリスト ― 入力の 3 パターンと 6 つの落とし穴 🪤",
+   "link": "https://zenn.dev/bakushu_t/articles/c46e963d6c54a4",
+   "source": "Zenn Claude",
+   "region": "ai",
+   "ts": 1798196979.0,
+   "summary": "マルチモーダル処理や、ツール連携について、気をつけなければいけないのでは、と個人的に思っている点を挙げます： 無害な創作物であっても 「プロンプト（指示）」と「添付ファイル（データ）」の境界設計 が品質と安全性を大きく左右する。 マルチモーダル生成 AI を商用サービスに組み込む形態は、入力の主導権によって大きく ３パターン に分けられ、それぞれ落とし穴が異なる。 両方をユーザーに自由に任せる場合"
+  },
+  {
+   "title": "RTX A6000 48GBで70B級LLMはどこまで動くか — llama.cppで量子化別に実測",
+   "link": "https://zenn.dev/aifacwac/articles/c408e1a86666f4",
+   "source": "Zenn LLM",
+   "region": "ai",
+   "ts": 1798172090.0,
+   "summary": "48GB VRAMなら、70B級モデルを4bit量子化（約40GiB）で全レイヤーGPUに載せて実用的な速度で動かせる。 Llama-3.3-70B-Instruct Q4_K_M で生成 15.75 tok/s、4Kプロンプト処理 574.56 tok/s。 生成速度は重みサイズにほぼ反比例した。8B: 122.13 → 32B: 32.66 → 70B(Q4): 15.75 → 72B(Q4)"
+  },
+  {
+   "title": "vLLM 0.36.0 に上げると、GDN ハイブリッドの prefix_cache_retention_interval は 0 か None しか通らない",
+   "link": "https://qiita.com/nakanokensetsu/items/03aed3fca5f36e2fc4de",
+   "source": "Qiita LLM",
+   "region": "ai",
+   "ts": 1798236486.0,
+   "summary": "vLLM の v0.36.0 が 12月25日に出ました。リリースノートの冒頭には「1,055 commits from 427 contributors」とあり、0.35.0 から3週間足らずとは思えない量です。https://github.com/vllm-projec..."
+  },
+  {
+   "title": "アポロ8号のコードをPythonに組み直したArgusの検証範囲：139件の一致・未実施の比較・通過した命令の割合",
+   "link": "https://qiita.com/quotidia/items/675db13e890d56e6ca75",
+   "source": "Qiita ChatGPT",
+   "region": "ai",
+   "ts": 1798232468.0,
+   "summary": "本記事は筆者が運営する AI Quotidia の海外ニュース解説記事です。\n\nシステム開発会社のAitria(アイトリア、東京都港区)は2026年12月24日(木)、アポロ8号(1968年に人類で初めて月を周回した米国の有人宇宙船)の司令船のプログラムを、自社のAI解析..."
+  },
+  {
+   "title": "無料でWindowsのタスクバーのトレイにワイヤレスマウス・キーボード・ヘッドセット・コントローラーのバッテリー残量を表示できる「BatteryHub」",
+   "link": "https://gigazine.net/news/20261226-batteryhub/",
+   "source": "GIGAZINE",
+   "region": "ai",
+   "ts": 1798210800.0,
+   "summary": "「BatteryHub」はLogitech・Razer・SteelSeries・Corsair・HyperXなど、多岐にわたるブランドのワイヤレスマウス・キーボード・ヘッドセット・コントローラーのバッテリー残量をWindowsのタスクバーのトレイに分かりやすく表示するソフトウェアです。以前は「Wireless Battery」という名称でしたが、バージョン1.1.0よりBatteryHubへと改名"
+  },
+  {
+   "title": "GPT-6.3 Astra をサンプラーにして、HipHop のビートを作る",
+   "link": "https://zenn.dev/satto_workspace/articles/efc1841b184850",
+   "source": "Zenn ChatGPT",
+   "region": "ai",
+   "ts": 1798209497.0,
+   "summary": "satto 技術責任者の田口（@yuki_taguchi）です。satto アドベントカレンダー 2026 の最終日を担当します。 GPT-6.3 Astra がリリースされてから、僕のタイムラインには動画やゲームを作ったという投稿が連日流れてきます。一方で、音楽制作の話は探しにいかないとあまり見かけません。Astra が API に登場した のが 12 月 11 日、ChatGPT と Code"
+  },
+  {
+   "title": "ベクトルDBを使わないRAG。PageIndexの「目次をたどる」検索を触ってみた",
+   "link": "https://zenn.dev/lonebula/articles/pageindex-toc-reasoning-rag",
+   "source": "Zenn LLM",
+   "region": "ai",
+   "ts": 1798204392.0,
+   "summary": "※PR：この記事にはAmazonアフィリエイトリンクが含まれます。 長いPDFに質問したいとき、私たちはつい「とりあえずベクトルDBに入れて、似ている文章を引っ張ってくる」やり方を選びがちです。私もそうです。チャンクに切って、埋め込んで、似ているものを上位から渡す。手軽で、だいたいの場面ではちゃんと動きます。 でも、長い報告書やマニュアルを相手にすると、少しずつ引っかかりが出てきます。似ている文章"
+  },
+  {
+   "title": "AI が書いた障害のお詫びメールは、そのまま取引先に送れる？ Claude と Gemini の比較結果",
+   "link": "https://zenn.dev/itoken_lab/articles/ai-incident-apology-email",
+   "source": "Zenn Claude",
+   "region": "ai",
+   "ts": 1798203170.0,
+   "summary": "受注システムが夜間に止まり、取引先41社にお詫びのメールを送ることになったとします。社内の障害メモを AI に渡して文面を依頼すると、整った敬語のメールがすぐに返ってきます。サーバーの名前や担当者の名前は消えていて、原因も取引先に分かる言葉に直っています。 ところが、このメールを受け取った側には分からないことが1つ残ります。再発防止策を、いつ教えてもらえるのかです。Claude の4モデルと Ge"
   }
  ]
 }

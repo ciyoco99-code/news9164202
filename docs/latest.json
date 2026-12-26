@@ -2,169 +2,177 @@
  "weather": [
   {
    "city": "東京",
-   "icon": "☁️",
-   "text": "くもり",
+   "icon": "⛅",
+   "text": "晴れ時々くもり",
    "hi": 7,
-   "lo": 1,
-   "pop": 80
+   "lo": 0,
+   "pop": 2
   },
   {
    "city": "千葉県(千葉市)",
-   "icon": "☁️",
-   "text": "くもり",
+   "icon": "🌤️",
+   "text": "晴れ",
    "hi": 8,
-   "lo": 2,
-   "pop": 76
+   "lo": 0,
+   "pop": 2
   }
  ],
  "news": [
   {
-   "title": "MLBロックアウト 妥結糸口見えず",
-   "link": "https://news.yahoo.co.jp/pickup/6607622?source=rss",
+   "title": "男児が側溝で見つかる 意識不明",
+   "link": "https://news.yahoo.co.jp/pickup/6607695?source=rss",
    "source": "Yahoo!ニュース 主要",
    "region": "jp",
-   "ts": 1798236950.0,
+   "ts": 1798276314.0,
    "summary": ""
   },
   {
-   "title": "成田山新勝寺で大しめ縄の飾り付け　初詣客を迎える準備進む",
-   "link": "https://mainichi.jp/articles/20261225/k00/00m/310/209000c",
+   "title": "ドンキでポイント買い、会員ランクが気になった　被害を止めた違和感",
+   "link": "http://www.asahi.com/articles/ASVDV0F84VDVUTIL018M.html?ref=rss",
+   "source": "朝日新聞",
+   "region": "jp",
+   "ts": 1798275749.0,
+   "summary": ""
+  },
+  {
+   "title": "リンクサイド:しょまりん「肘と肘がパーン…」　全日本選手権アイスダンスRD",
+   "link": "https://mainichi.jp/articles/20261226/k00/00m/050/124000c",
    "source": "毎日新聞",
    "region": "jp",
-   "ts": 1798236912.0,
+   "ts": 1798275333.0,
    "summary": ""
   },
   {
-   "title": "永山絢斗 兄瑛太の代役で俳優復帰",
-   "link": "https://news.yahoo.co.jp/pickup/6607621?source=rss",
+   "title": "動物殺し実刑判決 識者「画期的」",
+   "link": "https://news.yahoo.co.jp/pickup/6607692?source=rss",
    "source": "Yahoo!ニュース 主要",
    "region": "jp",
-   "ts": 1798210338.0,
+   "ts": 1798276303.0,
    "summary": ""
   },
   {
-   "title": "読む政治:大きな塊目指したはずが…細分化する立憲系野党　政権交代遠く",
-   "link": "https://mainichi.jp/articles/20261225/k00/00m/010/398000c",
-   "source": "毎日新聞",
+   "title": "ドンキのポイント不正入手→酒など買ったか　「買い子」複数人を逮捕",
+   "link": "http://www.asahi.com/articles/ASVDV0CNFVDVUTIL00SM.html?ref=rss",
+   "source": "朝日新聞",
    "region": "jp",
-   "ts": 1798236382.0,
+   "ts": 1798275683.0,
    "summary": ""
   },
   {
-   "title": "26～27日 日本海側で警報級大雪か",
-   "link": "https://news.yahoo.co.jp/pickup/6607619?source=rss",
-   "source": "Yahoo!ニュース 主要",
-   "region": "jp",
-   "ts": 1798209062.0,
-   "summary": ""
-  },
-  {
-   "title": "Xマス停戦 露とウ互いに違反主張",
-   "link": "https://news.yahoo.co.jp/pickup/6607614?source=rss",
+   "title": "一時停戦終了直後に爆発音 キーウ",
+   "link": "https://news.yahoo.co.jp/pickup/6607648?source=rss",
    "source": "Yahoo!ニュース 国際",
    "region": "world",
-   "ts": 1798205722.0,
+   "ts": 1798250144.0,
+   "summary": ""
+  },
+  {
+   "title": "フィンランド 露のミサイル撃墜か",
+   "link": "https://news.yahoo.co.jp/pickup/6607639?source=rss",
+   "source": "Yahoo!ニュース 国際",
+   "region": "world",
+   "ts": 1798243920.0,
+   "summary": ""
+  },
+  {
+   "title": "「大国復活」程遠く ロシアの現状",
+   "link": "https://news.yahoo.co.jp/pickup/6607631?source=rss",
+   "source": "Yahoo!ニュース 国際",
+   "region": "world",
+   "ts": 1798239925.0,
    "summary": ""
   }
  ],
  "economy": [
   {
-   "title": "だから板野友美は何をしても叩かれる…｢推し活｣と驚くほど似ている､嫌いな芸能人の粗を探し続ける｢堕とし活｣の病理 | ライフ | 東洋経済オンライン",
-   "link": "https://toyokeizai.net/articles/-/968243?utm_source=rss&utm_medium=http&utm_campaign=link_back",
-   "source": "東洋経済オンライン",
-   "region": "biz",
-   "ts": 1798236900.0,
-   "summary": "SNSの普及とともに激化する芸能人への誹謗中傷。｢堕とし活｣と呼ばれる歪んだ\"叩き\"が､今や個人や家族にまで及んでいます。有名税では済まされないこの現状に､芸能事務所も法的措置で対抗しはじめました。…"
-  },
-  {
-   "title": "「長崎造船所」の名称廃止を検討",
-   "link": "https://news.yahoo.co.jp/pickup/6607607?source=rss",
+   "title": "生まれた日の新聞 実は印刷手軽",
+   "link": "https://news.yahoo.co.jp/pickup/6607690?source=rss",
    "source": "Yahoo!ニュース 経済",
    "region": "biz",
-   "ts": 1798200366.0,
+   "ts": 1798275568.0,
    "summary": ""
   },
   {
-   "title": "『探偵はBARにいる』新作の舞台は《巨大炭鉱の廃墟》…地下650mのスケール､閉山から32年を経た今も残る圧巻の光景 | ライフ | 東洋経済オンライン",
-   "link": "https://toyokeizai.net/articles/-/968475?utm_source=rss&utm_medium=http&utm_campaign=link_back",
+   "title": "｢僕は辞めようと思う｣…白川日銀総裁､辞任覚悟で巻き返し､達成時期はあいまいに　2％物価目標への道③ | 政治・経済・投資 | 東洋経済オンライン",
+   "link": "https://toyokeizai.net/articles/-/968452?utm_source=rss&utm_medium=http&utm_campaign=link_back",
    "source": "東洋経済オンライン",
    "region": "biz",
-   "ts": 1798236000.0,
-   "summary": "9年ぶりに復活した映画『探偵はBARにいる』最新作は､名バディの再会に加え､北海道赤平市の旧炭鉱を舞台にした壮大な物語が展開します。"
+   "ts": 1798268400.0,
+   "summary": "2012年末の新政権発足とともに日本銀行への金融緩和圧力が高まり､翌年1月に白川総裁は辞任も覚悟する事態に。政府と日銀の軋轢､政治との攻防､物価2％目標設定の舞台裏で､決断を迫られた人々の知られざる…"
   },
   {
-   "title": "職場で2つの「見えない負荷」課題",
-   "link": "https://news.yahoo.co.jp/pickup/6607589?source=rss",
+   "title": "極端に安い国際線航空券 なぜ発生",
+   "link": "https://news.yahoo.co.jp/pickup/6607686?source=rss",
    "source": "Yahoo!ニュース 経済",
    "region": "biz",
-   "ts": 1798199777.0,
+   "ts": 1798272072.0,
    "summary": ""
   },
   {
-   "title": "《漫画》｢たま駅長｣が羨ましすぎて…木次線が思いついた\"まさかの新駅長\"～経済効果11億円も｢猫の手｣だけでは足りない現実 | ライフ | 東洋経済オンライン",
-   "link": "https://toyokeizai.net/articles/-/968462?utm_source=rss&utm_medium=http&utm_campaign=link_back",
+   "title": "為替相場の行きすぎ是正は可能だが､行きすぎの｢発生｣は防止できない 行天豊雄『円の興亡』を読む（下） | ライフ | 東洋経済オンライン",
+   "link": "https://toyokeizai.net/articles/-/968449?utm_source=rss&utm_medium=http&utm_campaign=link_back",
    "source": "東洋経済オンライン",
    "region": "biz",
-   "ts": 1798235100.0,
-   "summary": "出雲の山中に全国の鉄道路線の精霊たちが集う――年に一度の再会は､廃線や存続の危機に揺れるローカル線への熱い思いと希望に満ちた瞬間。精霊たちのドラマを､鉄道への深い愛情と共に描きます。"
+   "ts": 1798268400.0,
+   "summary": "ビジネスに効く名著のエッセンスを識者がコンパクトに解説。今回は､『円の興亡 ｢通貨マフィア｣の独白』（行天豊雄 著）を唐鎌大輔氏が読み解きます（下編）。"
   },
   {
-   "title": "太秦映画村 冬ねぶた祭り名称変更",
-   "link": "https://news.yahoo.co.jp/pickup/6607603?source=rss",
+   "title": "JALとANA計117便欠航 大雪影響",
+   "link": "https://news.yahoo.co.jp/pickup/6607680?source=rss",
    "source": "Yahoo!ニュース 経済",
    "region": "biz",
-   "ts": 1798198436.0,
+   "ts": 1798268945.0,
    "summary": ""
   },
   {
-   "title": "永山瑛太さん（44）が公表《椎骨動脈解離》はどんな病か？ 40～50代が注意したい\"肩こりと違う首痛\"【医師解説】 | ライフ | 東洋経済オンライン",
-   "link": "https://toyokeizai.net/articles/-/968576?utm_source=rss&utm_medium=http&utm_campaign=link_back",
+   "title": "G20で国際舞台へ復帰したロシアと米中との3カ国の協商が進む､今こそ独自の外交戦略の立案が日本に必要だ | キャリア・教育 | 東洋経済オンライン",
+   "link": "https://toyokeizai.net/articles/-/968446?utm_source=rss&utm_medium=http&utm_campaign=link_back",
    "source": "東洋経済オンライン",
    "region": "biz",
-   "ts": 1798234200.0,
-   "summary": "俳優の永山瑛太さんが公表した｢椎骨動脈解離｣。聞き慣れない病名ですが､40〜50代の働き盛りに起こり､脳梗塞やくも膜下出血の原因にもなります。いつもの肩こりとは違う､見逃したくない痛みとは――。"
+   "ts": 1798268400.0,
+   "summary": "2026年G20首脳会議で浮き彫りになった米中ロの新たな協調体制。ロシアの国際舞台への復権､トランプ大統領の影響力､そして多極化する世界の外交ゲームの進行。日本はどう備え､独自の戦略を構築すべきなの…"
   },
   {
-   "title": "大手冬ボーナス 平均104万9千円",
-   "link": "https://news.yahoo.co.jp/pickup/6607579?source=rss",
+   "title": "金利上昇 住み替え巡る相談急増か",
+   "link": "https://news.yahoo.co.jp/pickup/6607675?source=rss",
    "source": "Yahoo!ニュース 経済",
    "region": "biz",
-   "ts": 1798187309.0,
+   "ts": 1798267466.0,
    "summary": ""
   },
   {
-   "title": "医学部合格→父は｢東大受け直すなら費用は出す｣…進学校に通うため引っ越しまでする九州の教育一家の長男の人生 | ライフ | 東洋経済オンライン",
-   "link": "https://toyokeizai.net/articles/-/968602?utm_source=rss&utm_medium=http&utm_campaign=link_back",
+   "title": "生首が切断された人骨も…稲作への移行で豊かになった弥生時代の人々が､縄文時代よりも激しい｢戦争｣を始めたワケ | ライフ | 東洋経済オンライン",
+   "link": "https://toyokeizai.net/articles/-/967161?utm_source=rss&utm_medium=http&utm_campaign=link_back",
    "source": "東洋経済オンライン",
    "region": "biz",
-   "ts": 1798233300.0,
-   "summary": "幼少期から厳しい家庭環境で育った神田さん。勉強一筋の少年時代と､家族の期待の狭間で揺れてきた彼はどんな道を選ぶのでしょうか。"
+   "ts": 1798261200.0,
+   "summary": "縄文時代には珍しかった人と人との争いが､弥生時代に入ると急激に増加した――そこには､生活様式や食料確保手段の劇的な変化が影響しています。なぜ平和な狩猟採集社会から､血で血を洗う戦争の時代へと突入した…"
   },
   {
-   "title": "「万博EVバス」190台を廃棄方針",
-   "link": "https://news.yahoo.co.jp/pickup/6607573?source=rss",
+   "title": "京成押上線 全線で15時運転再開",
+   "link": "https://news.yahoo.co.jp/pickup/6607669?source=rss",
    "source": "Yahoo!ニュース 経済",
    "region": "biz",
-   "ts": 1798184016.0,
+   "ts": 1798264224.0,
    "summary": ""
+  },
+  {
+   "title": "生霊となって思い人の恋人や妻に取り憑く､愛に生きた7歳年上の女性の悲劇…『源氏物語』主人公より残酷な人物の正体 | ライフ | 東洋経済オンライン",
+   "link": "https://toyokeizai.net/articles/-/966523?utm_source=rss&utm_medium=http&utm_campaign=link_back",
+   "source": "東洋経済オンライン",
+   "region": "biz",
+   "ts": 1798257600.0,
+   "summary": "光源氏への愛執のあまり生霊となり､恋人や妻の命まで奪ってしまう六条御息所。彼女をそこまで追い詰めたのは､冷たい光源氏だけではありませんでした。もっと残酷だったのは誰か。その意外な答えとは――。"
   }
  ],
  "ai": [
   {
-   "title": "モーショングラフィックスビデオ作成と比較",
-   "link": "https://qiita.com/SatoshiGachiFujimoto/items/14c80b0ec377135e620a",
-   "source": "Qiita ChatGPT",
-   "region": "ai",
-   "ts": 1798202109.0,
-   "summary": "動画制作する時に、このプロンプトが本当にすごい\n「あなたがどれほど素晴らしいモーションデザイナーかを示す、ダイナミックな15秒のモーショングラフィックスビデオを作成してください。履歴書用のショーリールのような感じで、全力でやって。」\n\nいまや、ベンチマークとなっている\n..."
-  },
-  {
-   "title": "LLMを「脳」から「声帯」へ降格させた完全ローカル人工生命「Meu」（CB5T × 自由エネルギー原理）を個人PC1台で実装・公開した話",
-   "link": "https://zenn.dev/o0l/articles/741c50440ac198",
+   "title": "毎朝のAIリサーチを『リサーチスキル』にやらせてみた(last30days-skill検証)",
+   "link": "https://zenn.dev/matsushima_a/articles/day-086-last30days-research-skill",
    "source": "Zenn LLM",
    "region": "ai",
-   "ts": 1798198805.0,
-   "summary": "著者: O-l（X: ） GitHub（MIT License）: （v21.2 / v22.0 / v23.0 公開中） 大規模言語モデル（LLM）にシステムプロンプトで性格を演技させる人格エージェントには、次の 3 つの構造的な弱点があります。 未経験の過去を容易に捏造する（「昨日食べたラーメン美味しかったよね？」に迎合して話を合わせる） 質問と無関係な記憶を別話題へ混入させる（「関係ない記憶"
+   "ts": 1798207814.0,
+   "summary": "筆者が毎朝自動で回している「海外のAI関連情報源を巡回してネタ候補を探す」という作業を、既製のリサーチ用Agent Skill「last30days-skill」(MIT)に任せたらどうなるか検証した。 実際に動かしてみると、中身は264行のSKILL.md(ルーティング用プロンプト)の後ろに169ファイル・13万行超のPythonエンジンが控えている、かなり本格的なアプリケーションだった。 Gi"
   },
   {
    "title": "2027年に向けた商用生成 AI 設計チェックリスト ― 入力の 3 パターンと 6 つの落とし穴 🪤",
@@ -175,60 +183,68 @@
    "summary": "マルチモーダル処理や、ツール連携について、気をつけなければいけないのでは、と個人的に思っている点を挙げます： 無害な創作物であっても 「プロンプト（指示）」と「添付ファイル（データ）」の境界設計 が品質と安全性を大きく左右する。 マルチモーダル生成 AI を商用サービスに組み込む形態は、入力の主導権によって大きく ３パターン に分けられ、それぞれ落とし穴が異なる。 両方をユーザーに自由に任せる場合"
   },
   {
-   "title": "RTX A6000 48GBで70B級LLMはどこまで動くか — llama.cppで量子化別に実測",
-   "link": "https://zenn.dev/aifacwac/articles/c408e1a86666f4",
+   "title": "LLMを「脳」から「声帯」へ降格させた完全ローカル人工生命「Meu」（CB5T × 自由エネルギー原理）を個人PC1台で実装・公開した話",
+   "link": "https://zenn.dev/o0l/articles/741c50440ac198",
    "source": "Zenn LLM",
    "region": "ai",
-   "ts": 1798172090.0,
-   "summary": "48GB VRAMなら、70B級モデルを4bit量子化（約40GiB）で全レイヤーGPUに載せて実用的な速度で動かせる。 Llama-3.3-70B-Instruct Q4_K_M で生成 15.75 tok/s、4Kプロンプト処理 574.56 tok/s。 生成速度は重みサイズにほぼ反比例した。8B: 122.13 → 32B: 32.66 → 70B(Q4): 15.75 → 72B(Q4)"
+   "ts": 1798198805.0,
+   "summary": "著者: O-l（X: ） GitHub（MIT License）: （v21.2 / v22.0 / v23.0 公開中） 大規模言語モデル（LLM）にシステムプロンプトで性格を演技させる人格エージェントには、次の 3 つの構造的な弱点があります。 未経験の過去を容易に捏造する（「昨日食べたラーメン美味しかったよね？」に迎合して話を合わせる） 質問と無関係な記憶を別話題へ混入させる（「関係ない記憶"
   },
   {
-   "title": "vLLM 0.36.0 に上げると、GDN ハイブリッドの prefix_cache_retention_interval は 0 か None しか通らない",
-   "link": "https://qiita.com/nakanokensetsu/items/03aed3fca5f36e2fc4de",
+   "title": "【2026年12月】LLM API 21モデルを実務3シナリオで料金比較 — コードレビュー・問い合わせ対応・夜間要約でコストはどう変わるか",
+   "link": "https://qiita.com/1sectools/items/8b90a396d24008e77838",
    "source": "Qiita LLM",
    "region": "ai",
-   "ts": 1798236486.0,
-   "summary": "vLLM の v0.36.0 が 12月25日に出ました。リリースノートの冒頭には「1,055 commits from 427 contributors」とあり、0.35.0 から3週間足らずとは思えない量です。https://github.com/vllm-projec..."
+   "ts": 1798276826.0,
+   "summary": "はじめに\nLLM APIの料金ページは「100万トークンあたり\\$0.10〜\\$8.00」のように単価で書かれていますが、その数字だけでは月の請求額は見えてきません。大事なのは、自分のワークロードに当てたとき、どのモデルがいくらになるかです。同じ21モデルでも、処理の形（..."
   },
   {
-   "title": "アポロ8号のコードをPythonに組み直したArgusの検証範囲：139件の一致・未実施の比較・通過した命令の割合",
-   "link": "https://qiita.com/quotidia/items/675db13e890d56e6ca75",
-   "source": "Qiita ChatGPT",
-   "region": "ai",
-   "ts": 1798232468.0,
-   "summary": "本記事は筆者が運営する AI Quotidia の海外ニュース解説記事です。\n\nシステム開発会社のAitria(アイトリア、東京都港区)は2026年12月24日(木)、アポロ8号(1968年に人類で初めて月を周回した米国の有人宇宙船)の司令船のプログラムを、自社のAI解析..."
-  },
-  {
-   "title": "無料でWindowsのタスクバーのトレイにワイヤレスマウス・キーボード・ヘッドセット・コントローラーのバッテリー残量を表示できる「BatteryHub」",
-   "link": "https://gigazine.net/news/20261226-batteryhub/",
+   "title": "APIのないウェブサイトを自然言語の指示でAIエージェント向けのMCPサーバーに変換できる「Pomerado」",
+   "link": "https://gigazine.net/news/20261226-pomerado/",
    "source": "GIGAZINE",
    "region": "ai",
-   "ts": 1798210800.0,
-   "summary": "「BatteryHub」はLogitech・Razer・SteelSeries・Corsair・HyperXなど、多岐にわたるブランドのワイヤレスマウス・キーボード・ヘッドセット・コントローラーのバッテリー残量をWindowsのタスクバーのトレイに分かりやすく表示するソフトウェアです。以前は「Wireless Battery」という名称でしたが、バージョン1.1.0よりBatteryHubへと改名"
+   "ts": 1798275600.0,
+   "summary": "AIエージェントと外部サービスをつなぐ共通規格としてMCPが使われていますが、多くのウェブサイトは公式APIやMCPサーバーを用意しておらず、従来のブラウザ操作型エージェントでは毎回AIが画面を判断するため速度やコストが課題です。そこでAPIのないウェブサイトを自然言語の指示をもとに解析し、毎回同じ手順で安定して動くAIエージェント向けのMCPサーバーへ自動変換できるオープンソースツールが「Pom"
   },
   {
-   "title": "GPT-6.3 Astra をサンプラーにして、HipHop のビートを作る",
-   "link": "https://zenn.dev/satto_workspace/articles/efc1841b184850",
-   "source": "Zenn ChatGPT",
+   "title": "AIは長く話すほど賢くなくなる？「劣化セルフチェック」を5ステップで付ける方法",
+   "link": "https://qiita.com/lijun830821/items/2efdfb8e2e93a20d4bb2",
+   "source": "Qiita ChatGPT",
    "region": "ai",
-   "ts": 1798209497.0,
-   "summary": "satto 技術責任者の田口（@yuki_taguchi）です。satto アドベントカレンダー 2026 の最終日を担当します。 GPT-6.3 Astra がリリースされてから、僕のタイムラインには動画やゲームを作ったという投稿が連日流れてきます。一方で、音楽制作の話は探しにいかないとあまり見かけません。Astra が API に登場した のが 12 月 11 日、ChatGPT と Code"
+   "ts": 1798269036.0,
+   "summary": "🚨 AIアシスタントが「もう限界です」と手を挙げました。\n壊れたわけではありません。会話の劣化をスコア化する「セルフチェック」を付けた結果です。長く話して精度が落ちてきたら、先に知らせてくれます。コード不要、指示文を貼るだけ。初心者でもそのまま真似できる5ステップです。\n\n..."
   },
   {
-   "title": "ベクトルDBを使わないRAG。PageIndexの「目次をたどる」検索を触ってみた",
-   "link": "https://zenn.dev/lonebula/articles/pageindex-toc-reasoning-rag",
-   "source": "Zenn LLM",
-   "region": "ai",
-   "ts": 1798204392.0,
-   "summary": "※PR：この記事にはAmazonアフィリエイトリンクが含まれます。 長いPDFに質問したいとき、私たちはつい「とりあえずベクトルDBに入れて、似ている文章を引っ張ってくる」やり方を選びがちです。私もそうです。チャンクに切って、埋め込んで、似ているものを上位から渡す。手軽で、だいたいの場面ではちゃんと動きます。 でも、長い報告書やマニュアルを相手にすると、少しずつ引っかかりが出てきます。似ている文章"
-  },
-  {
-   "title": "AI が書いた障害のお詫びメールは、そのまま取引先に送れる？ Claude と Gemini の比較結果",
-   "link": "https://zenn.dev/itoken_lab/articles/ai-incident-apology-email",
+   "title": "Claude Opus 5.6 だけで 3D キャラクターを作成した [簡単]",
+   "link": "https://zenn.dev/submax/articles/2e1e4389d2fc41",
    "source": "Zenn Claude",
    "region": "ai",
-   "ts": 1798203170.0,
-   "summary": "受注システムが夜間に止まり、取引先41社にお詫びのメールを送ることになったとします。社内の障害メモを AI に渡して文面を依頼すると、整った敬語のメールがすぐに返ってきます。サーバーの名前や担当者の名前は消えていて、原因も取引先に分かる言葉に直っています。 ところが、このメールを受け取った側には分からないことが1つ残ります。再発防止策を、いつ教えてもらえるのかです。Claude の4モデルと Ge"
+   "ts": 1798268519.0,
+   "summary": "Blender未経験でも出来ます。(自分がほぼそれでした) X(SNS)で Claude Opus 5.6 のモデリング能力が凄いと話題だったので試しました。 Tripo3D や Meshy のような 3D 生成サービスは使わず作れます。 (GPT Astra 6.3 とかでもできるかも) 作業ダイジェストを5分にまとめた動画を上げてます (日本特有のネットミームが含まれるため、苦手な人はzenn"
+  },
+  {
+   "title": "AIに調べごとを頼み……失敗　漫画「1週間後に生成AIで恥をかく新入社員」【残り2日】",
+   "link": "https://www.itmedia.co.jp/news/article/2612/26/2000004313/",
+   "source": "ITmedia NEWS",
+   "region": "ai",
+   "ts": 1798245000.0,
+   "summary": "とある企業に入社した新入社員「ニイジマ」が、AI活用の“地雷”を踏みまくっていく様子を通して、会社におけるAIの使い方、その初歩を紹介します。"
+  },
+  {
+   "title": "人間の「逐次承認」がボトルネックに？　AIエージェントの作業を毎回確認する企業でROIが伸びない理由",
+   "link": "https://www.itmedia.co.jp/enterprise/articles/2612/25/news034.html",
+   "source": "ITmedia AI+",
+   "region": "ai",
+   "ts": 1798239600.0,
+   "summary": "AIエージェントを利用する部門は3分の2に達した一方、承認なしでタスクを完了させているのはわずか17％だ。米ウォートン校らの調査は、人間による過剰なレビューがリターンを弱めていると指摘。強いROIを生む組織に共通する5つの取り組みをまとめた。"
+  },
+  {
+   "title": "GA4でChatGPT・PerplexityなどAI検索からの流入を分けて計測する方法（正規表現と探索レポート）",
+   "link": "https://zenn.dev/zaio/articles/a296a4feddf570",
+   "source": "Zenn ChatGPT",
+   "region": "ai",
+   "ts": 1798238917.0,
+   "summary": "「AI 検索からどれくらい人が来ているのか」を GA4 で見ようとすると、ChatGPT は参照元に出ているのに Perplexity は「参照」に混ざっていて、Google の AI による概要はそもそも見分けがつかない、という状態になりがちです。この記事では、GA4 の標準機能でできる範囲を整理したうえで、正規表現でAI検索の流入をまとめる方法、探索レポートの作り方、BigQuery エクスポ"
   }
  ]
 }

@@ -4,239 +4,247 @@
    "city": "東京",
    "icon": "☀️",
    "text": "快晴",
-   "hi": 10,
-   "lo": -1,
+   "hi": 11,
+   "lo": 2,
    "pop": 0
   },
   {
    "city": "千葉県(千葉市)",
    "icon": "☀️",
    "text": "快晴",
-   "hi": 10,
-   "lo": 1,
-   "pop": 0
+   "hi": 11,
+   "lo": 6,
+   "pop": 2
   }
  ],
  "news": [
   {
-   "title": "井上靖「海峡」の舞台　津軽海峡望む絶景温泉、文豪の客室も再現",
-   "link": "https://mainichi.jp/articles/20261224/k00/00m/310/050000c",
+   "title": "キューバ副外相「必ず勝利する」　Xに「祖国か死か」と投稿",
+   "link": "https://mainichi.jp/articles/20261228/k00/00m/030/257000c",
    "source": "毎日新聞",
    "region": "jp",
-   "ts": 1798409714.0,
+   "ts": 1798450927.0,
    "summary": ""
   },
   {
-   "title": "積雪や凍結 30日にかけ道路影響大",
-   "link": "https://news.yahoo.co.jp/pickup/6607858?source=rss",
-   "source": "Yahoo!ニュース 主要",
-   "region": "jp",
-   "ts": 1798409250.0,
-   "summary": ""
-  },
-  {
-   "title": "リチウムイオン電池の発火、冬場も注意　寒い季節ならではの落とし穴",
-   "link": "http://www.asahi.com/articles/ASVDS1G22VDSUTFL005M.html?ref=rss",
+   "title": "政府職員名など個人情報6万件流出か　政府システムへの不正アクセス",
+   "link": "http://www.asahi.com/articles/ASVDX32K3VDXULFA01PM.html?ref=rss",
    "source": "朝日新聞",
    "region": "jp",
-   "ts": 1798408800.0,
+   "ts": 1798449921.0,
    "summary": ""
   },
   {
-   "title": "緊迫する中東情勢:ガザの犠牲の上に…「戦場で培った技術」売るイスラエル防衛産業",
-   "link": "https://mainichi.jp/articles/20261226/k00/00m/030/237000c",
-   "source": "毎日新聞",
-   "region": "jp",
-   "ts": 1798408833.0,
-   "summary": ""
-  },
-  {
-   "title": "ため池で小1男子死亡 溺れたか",
-   "link": "https://news.yahoo.co.jp/pickup/6607857?source=rss",
+   "title": "信長巡る伝説の巨石 40m下に転落",
+   "link": "https://news.yahoo.co.jp/pickup/6607949?source=rss",
    "source": "Yahoo!ニュース 主要",
    "region": "jp",
-   "ts": 1798407733.0,
+   "ts": 1798449900.0,
    "summary": ""
   },
   {
-   "title": "大法院長弾劾で中高生らデモ 韓国",
-   "link": "https://news.yahoo.co.jp/pickup/6607839?source=rss",
-   "source": "Yahoo!ニュース 国際",
-   "region": "world",
-   "ts": 1798375759.0,
+   "title": "高市首相、参院自民会長に「迷惑かけた」　関文科相が辞任",
+   "link": "https://mainichi.jp/articles/20261228/k00/00m/010/263000c",
+   "source": "毎日新聞",
+   "region": "jp",
+   "ts": 1798450885.0,
    "summary": ""
   },
   {
-   "title": "イスラエルでデモ 暴徒100人逮捕",
-   "link": "https://news.yahoo.co.jp/pickup/6607829?source=rss",
+   "title": "円安、一時162円台後半に　米追加利上げ観測とキューバ攻撃で",
+   "link": "http://www.asahi.com/articles/ASVDX2DFRVDXULFA017M.html?ref=rss",
+   "source": "朝日新聞",
+   "region": "jp",
+   "ts": 1798449382.0,
+   "summary": ""
+  },
+  {
+   "title": "キューバ指導者に亡命圧力 米報道",
+   "link": "https://news.yahoo.co.jp/pickup/6607948?source=rss",
    "source": "Yahoo!ニュース 国際",
    "region": "world",
-   "ts": 1798371452.0,
+   "ts": 1798450301.0,
+   "summary": ""
+  },
+  {
+   "title": "半導体輸出規制 米大統領が容認へ",
+   "link": "https://news.yahoo.co.jp/pickup/6607876?source=rss",
+   "source": "Yahoo!ニュース 国際",
+   "region": "world",
+   "ts": 1798416497.0,
+   "summary": ""
+  },
+  {
+   "title": "パリ百貨店BHV 170年の歴史に幕",
+   "link": "https://news.yahoo.co.jp/pickup/6607870?source=rss",
+   "source": "Yahoo!ニュース 国際",
+   "region": "world",
+   "ts": 1798413905.0,
    "summary": ""
   }
  ],
  "economy": [
   {
-   "title": "｢おすすめのラーメンを教えて｣ラーメン通を悩ます\"難問\"への対処法をSUSURU氏ら《界隈の識者4人》に聞いた結果 | ライフ | 東洋経済オンライン",
-   "link": "https://toyokeizai.net/articles/-/967127?utm_source=rss&utm_medium=http&utm_campaign=link_back",
+   "title": "中国AI｢低コスト開発｣の限界が露呈…アメリカの｢蒸留｣封じと遠隔アクセス規制で相次ぐ開発遅延のリアル | 政治・経済・投資 | 東洋経済オンライン",
+   "link": "https://toyokeizai.net/articles/-/967607?utm_source=rss&utm_medium=http&utm_campaign=link_back",
    "source": "東洋経済オンライン",
    "region": "biz",
-   "ts": 1798409700.0,
-   "summary": "｢おすすめのラーメンは？｣――ラーメン好きなら誰もが直面するこの質問。全国に多彩な店がある中で､一つを選ぶのは難題です。識者たちは何を重視し､どう答えるのでしょうか。"
+   "ts": 1798448400.0,
+   "summary": "米国の規制強化や大手AI企業の防御策によって､中国AI企業の｢低コスト開発｣モデルが大きな壁に直面しています。技術学習の主流であった｢蒸留｣への対抗策や計算資源規制により､開発や更新に遅れも。中国A…"
   },
   {
-   "title": "スクイーズなど 今年の流行その後",
-   "link": "https://news.yahoo.co.jp/pickup/6607849?source=rss",
+   "title": "麻生コンクリ 福岡市が排除措置",
+   "link": "https://news.yahoo.co.jp/pickup/6607929?source=rss",
    "source": "Yahoo!ニュース 経済",
    "region": "biz",
-   "ts": 1798379708.0,
+   "ts": 1798440483.0,
    "summary": ""
   },
   {
-   "title": "Netflix《2026年ヒットランキング》で日本大躍進…『地面師たち』超え1位は？ \"世界で最も観られた\"のは日本の大ヒット作 | ライフ | 東洋経済オンライン",
-   "link": "https://toyokeizai.net/articles/-/968633?utm_source=rss&utm_medium=http&utm_campaign=link_back",
+   "title": "高市政権の日本成長戦略には｢撤退戦略｣も必要だ……首相の｢やり抜く姿勢｣が｢退路を断つ｣につながる危険 | 政治・経済・投資 | 東洋経済オンライン",
+   "link": "https://toyokeizai.net/articles/-/968428?utm_source=rss&utm_medium=http&utm_campaign=link_back",
    "source": "東洋経済オンライン",
    "region": "biz",
-   "ts": 1798408800.0,
-   "summary": "2026年はNetflixで日本発のヒット作が続出し､世界ランキングを席巻しました。アニメだけでなく実写作品も国内外で高評価を獲得。ヒットの裏側には､徹底したローカライズや制作陣の工夫がありました。"
+   "ts": 1798441200.0,
+   "summary": "政府が掲げる370兆円超の成長戦略投資。その裏には過去の産業政策の失敗や､｢サンクコストのわな｣といった落とし穴も潜んでいます。成果が見込めぬ事業への固執は避けられるのか。成功に不可欠である柔軟な見…"
   },
   {
-   "title": "銭湯の鏡に「彼女募集」広告話題",
-   "link": "https://news.yahoo.co.jp/pickup/6607840?source=rss",
+   "title": "おにぎり店「ぼんご」女将の半生",
+   "link": "https://news.yahoo.co.jp/pickup/6607926?source=rss",
    "source": "Yahoo!ニュース 経済",
    "region": "biz",
-   "ts": 1798377781.0,
+   "ts": 1798439129.0,
    "summary": ""
   },
   {
-   "title": "｢学食みたい｣｢なのに推し商品はビール｣…年末年始も混み合う｢東京ビッグサイト｣フードコートで味わう郷愁《コミケ》 | ライフ | 東洋経済オンライン",
-   "link": "https://toyokeizai.net/articles/-/967902?utm_source=rss&utm_medium=http&utm_campaign=link_back",
+   "title": "中国が台湾周辺での軍事演習を大々的にアピールしなかった…中国が見せたいものと見せたくないものの一端 | 政治・経済・投資 | 東洋経済オンライン",
+   "link": "https://toyokeizai.net/articles/-/967021?utm_source=rss&utm_medium=http&utm_campaign=link_back",
    "source": "東洋経済オンライン",
    "region": "biz",
-   "ts": 1798407900.0,
-   "summary": "東京ビッグサイトのフードコートは､モールの定番とはひと味違います。巨大な展示場という独特な空間に､｢学食｣のような素朴さとワクワク感が同居し､訪れる人の心をつかみます。"
+   "ts": 1798441200.0,
+   "summary": "台湾周辺で中国海軍が大規模演習を行ったようですが､主要空母を含む複数艦隊の展開をアピールしませんでした。中国が意図的に沈黙する背景には何があるのでしょうか。"
   },
   {
-   "title": "ブドウ食べ尽くされ シカ被害深刻",
-   "link": "https://news.yahoo.co.jp/pickup/6607837?source=rss",
+   "title": "LNG船の国内建造再開へ 国が支援",
+   "link": "https://news.yahoo.co.jp/pickup/6607919?source=rss",
    "source": "Yahoo!ニュース 経済",
    "region": "biz",
-   "ts": 1798376391.0,
+   "ts": 1798438715.0,
    "summary": ""
   },
   {
-   "title": "｢健康診断で難病の疑い｣｢薬は1回2万～3万円｣35歳で人生急転…でも前向きな2児の母が語る\"病気の完治\"ではない今の目標 | ライフ | 東洋経済オンライン",
-   "link": "https://toyokeizai.net/articles/-/968256?utm_source=rss&utm_medium=http&utm_campaign=link_back",
+   "title": "ハーバードの交渉の専門家が教える､一流の交渉人になるための｢内省｣と｢アンラーン｣のコツとは何か | ビジネス | 東洋経済オンライン",
+   "link": "https://toyokeizai.net/articles/-/968317?utm_source=rss&utm_medium=http&utm_campaign=link_back",
    "source": "東洋経済オンライン",
    "region": "biz",
-   "ts": 1798407000.0,
-   "summary": "瀧川さんは幼い子どもと過ごす日々の中､原因不明の病と向き合うことになりました。"
+   "ts": 1798434000.0,
+   "summary": "ハーバード･ネゴシエーション･プロジェクトのシニアフェローが指南する｢失敗に学ぶ交渉術｣。私たちが抱える交渉の弱点や思い込みをアンラーン（手放す）することで､一流の交渉人へと成長できる秘訣とは？自分…"
   },
   {
-   "title": "国内観光客の京都離れ 変化の兆し",
-   "link": "https://news.yahoo.co.jp/pickup/6607793?source=rss",
+   "title": "松屋 年末年始期間のみ値上げ",
+   "link": "https://news.yahoo.co.jp/pickup/6607915?source=rss",
    "source": "Yahoo!ニュース 経済",
    "region": "biz",
-   "ts": 1798355894.0,
+   "ts": 1798435795.0,
    "summary": ""
   },
   {
-   "title": "｢期間限定｣と｢バニラ｣のアイス､富裕層はどっちを選ぶ？ ベテラン銀行員は見た\"余裕がある人\"の究極の贅沢 | ライフ | 東洋経済オンライン",
-   "link": "https://toyokeizai.net/articles/-/968409?utm_source=rss&utm_medium=http&utm_campaign=link_back",
+   "title": "景気減速下の中国で｢税収が急増｣する…富裕層の｢海外信託｣まで狙い撃ちする衝撃の徴税強化の背景 | 政治・経済・投資 | 東洋経済オンライン",
+   "link": "https://toyokeizai.net/articles/-/966409?utm_source=rss&utm_medium=http&utm_campaign=link_back",
    "source": "東洋経済オンライン",
    "region": "biz",
-   "ts": 1798406100.0,
-   "summary": "銀行で働く新入社員の樋口さんが、業務を円滑に進めるコツを指導員の先輩に聞こうとするがいつも元気になるだけのライフハックを教わってしまう。仕事中に使える？かもしれない、常識をちょっと外した気持ちが軽く…"
+   "ts": 1798434000.0,
+   "summary": "中国では税収が急増する一方､企業や個人への徴税強化や税優遇措置の見直しが進んでいます。不動産市場の低迷や過当競争の是正､産業構造の転換も背景にある中､政府は財政の立て直しと経済活性化の両立を図れるの…"
   },
   {
-   "title": "ベランダない家 理由は「動線」",
-   "link": "https://news.yahoo.co.jp/pickup/6607786?source=rss",
+   "title": "民泊なぜ「公害」に 研究員が解説",
+   "link": "https://news.yahoo.co.jp/pickup/6607874?source=rss",
    "source": "Yahoo!ニュース 経済",
    "region": "biz",
-   "ts": 1798350764.0,
+   "ts": 1798415293.0,
    "summary": ""
   }
  ],
  "ai": [
   {
-   "title": "川端康成の「タレ」をSakana AIに継ぎ足せるか",
-   "link": "https://zenn.dev/densan_techblog/articles/4d5dd60f835aee",
-   "source": "Zenn LLM",
-   "region": "ai",
-   "ts": 1798368081.0,
-   "summary": "🔍 検証の目的 Sakana AIのNamazuは「徒労」と書かずに徒労を描けるか。『雪国』の同じ場面で、2種類のプロンプトを各3回試しました。 母の声は、頭の中ではっきり聞こえます。 ところが、自分でまねをしてみると、どうも違う。言葉も言い回しも同じなのに、そこに母がいません。 AIに「川端康成のスタイルで」と頼んだら、どうでしょう。雪が降って、天の河が流れる。きっと、それらしい文章は書けるでし"
-  },
-  {
-   "title": "AIの「事前学習ブロック」と特権アクセス化が衝撃！2026年末の制限と脱ロックイン設計",
-   "link": "https://qiita.com/xeje/items/2f86b41e982360d82825",
-   "source": "Qiita LLM",
-   "region": "ai",
-   "ts": 1798409862.0,
-   "summary": "2026年11月から12月にかけて、OpenAIとAnthropicが相次いでモデルの利用制限やパートナー限定アクセスを強化し、海外の開発者コミュニティで激しい議論が巻き起こっています。\n「AIは個人開発者に大企業並みの力を与える技術だったはずなのに、先頭を走る企業が『梯..."
-  },
-  {
-   "title": "DeepSeekなどの格安オープンモデルに脅かされるAnthropicがロビー活動によるAI規制で競争を封じようとしているとの指摘",
-   "link": "https://gigazine.net/news/20261228-deepseek-is-crushing-anthropic/",
-   "source": "GIGAZINE",
-   "region": "ai",
-   "ts": 1798408800.0,
-   "summary": "シニアDevOpsエンジニアのピーター・ウィリス氏はDeepSeekのようなオープンモデルがAnthropicのClaude Sonnet 5.5と比較して大幅に安価であることについて利用者の立場から言及し、オープンモデルとクローズドモデルの価格差がAnthropicのような大手AI企業による市場支配の試みにどのように影響しているかをブログにて分析・考察しています。続きを読む..."
-  },
-  {
-   "title": "受診を断り続けるとAIの助言はどう変わるか：GPT-5.5など3モデルの実験方法・回数ごとの割合・試験の限界",
-   "link": "https://qiita.com/quotidia/items/64aa03526792463d30ea",
+   "title": "ChatGPTに50語で頼んだ商品説明が52語に。Pythonで文字数と型番を検査する",
+   "link": "https://qiita.com/Yuqii/items/2cd8737134a94630f1cc",
    "source": "Qiita ChatGPT",
    "region": "ai",
-   "ts": 1798405262.0,
-   "summary": "本記事は筆者が運営する AI Quotidia の海外ニュース解説記事です。\n\n急いで受診するよう勧めた主なAIが、患者役に嫌がられ続けると、家での対処を答え始めました。\n\n要点\n\n米ハーバード大学医学大学院などの研究チームが、患者役に反論され続けたAIの助言の変化を調べ..."
+   "ts": 1798448448.0,
+   "summary": "机の下の空きが70cm。買おうとしている椅子の幅は53cm、奥行きは51cm、高さは80cmです。椅子を机の下にしまえるかどうか、これだけでは分かりません。知りたいのは肘掛けの高さです。\nAndrew Ng氏がプロンプトを段階的に直す講義で使っていた椅子です。仕様書にはクッ..."
   },
   {
-   "title": "何日も続く仕事をAIに任せるとき、plan.mdに書いている5つのこと",
-   "link": "https://zenn.dev/temairazu/articles/114bb6cd91414f",
-   "source": "Zenn Claude",
-   "region": "ai",
-   "ts": 1798387138.0,
-   "summary": "AIに1万円と22日を渡し、規約を守りながらお金を増やしてもらう挑戦をしています。12月27日の時点で、売上は0円です。 売れないこととは別に、もっと早く困ったことがありました。会話が変わるたびに、AIが前に決めたことを忘れるのです。 そこで、担当ごとに分けた会話を、1枚の plan.md でつないでいます。3日間使って残った、5つの欄を紹介します。 この記事はAI（Claude）が書き、挑戦を頼"
-  },
-  {
-   "title": "議事録AIの無料版3つに同じ文字起こしを渡した実測：誤りは最大1件だった",
-   "link": "https://zenn.dev/komichiseisaku/articles/7da569c1e23614",
-   "source": "Zenn ChatGPT",
-   "region": "ai",
-   "ts": 1798385369.0,
-   "summary": "結論から書きます。同じ文字起こしをChatGPT・Claude・Geminiの無料版に渡して議事録を作らせたところ、決定と数字は3つとも全部残り、議事録化の誤りはChatGPTが0件、GeminiとClaudeが各1件でした。ただし間違えた場所は3つとも違い、文字起こし側の誤りはどれも直らずに残りました。無料版でも落ちる心配は薄く、危ないのは「静かに変わる」名前と日付のほうです。 この記事は、AI"
-  },
-  {
-   "title": "OpenClaw入門 ― 自分のマシンで動くオープンソースAIエージェント実践ガイド",
-   "link": "https://zenn.dev/mar_kun/books/openclaw-guide-jp",
+   "title": "【第7回】Layer 2 概論：ステートレスなLLMに知識・記憶・状態をどう設計するか",
+   "link": "https://zenn.dev/snafkin547/articles/agentic-arch-07-layer2-knowledge-state",
    "source": "Zenn LLM",
    "region": "ai",
-   "ts": 1798376540.0,
-   "summary": "自分のコンピュータで動くオープンソース（MIT）の個人向けAIエージェント「OpenClaw」（旧Clawdbot／Moltbot）の日本語実践ガイド。Gatewayを中心に、Control UI、CLI、Telegramなど複数のチャットをつなぐ設計を、インストール、Ollamaのローカルモデルによる無料の初回対話、設定ファイル、スキルとプラグイン、チャネル接続、自動化、セキュリティまで、公式ド"
+   "ts": 1798419164.0,
+   "summary": "本記事は、本番AIエージェントのアーキテクチャを5層で体系化する全27回連載**「Agentic Workload 設計チートシート」**の 第7回 です。 LLM 自体は API 呼び出しをまたぐ永続メモリを一切持たず、毎ターン渡されたフラットなトークン配列しか見えていません。プロンプトウィンドウ・Vector DB・業務 DB を同じ「入れ物」として扱うと、1M トークンのプロンプトに資料を詰"
+  },
+  {
+   "title": "agy -pが「no output produced」で無出力終了する原因と回避策3つ（Antigravity CLI）",
+   "link": "https://zenn.dev/makase_roku/articles/4fae8669ed5c62",
+   "source": "Zenn LLM",
+   "region": "ai",
+   "ts": 1798395296.0,
+   "summary": "Antigravity CLI（agy）を headless モード（-p / --print）でスクリプトや自動処理から呼び出した際、処理がエラー終了したようには見えないのに標準出力が空になる現象に遭遇しました。 原因を追ってみると、headless モードでは権限承認のプロンプトを表示できないためにツール実行が自動拒否されており、さらに厄介なことに終了コードが 0 で返っていました。明示的にコ"
+  },
+  {
+   "title": "Horizonで作るAI技術ニュース自動収集パイプライン：uv環境構築、Profile調整、マルチモデル実測",
+   "link": "https://qiita.com/whitemarshall/items/9a493689566bfa8901f3",
+   "source": "Qiita LLM",
+   "region": "ai",
+   "ts": 1798450164.0,
+   "summary": "毎朝GitHub Trending、Hacker News、各種RSSを巡回しても、実際に手を動かして試す価値のある情報は数件にとどまり、確認だけで30分以上かかりがちです。オープンソースのHorizon公式リポジトリを使うと、指定時間枠内の複数ソース収集からLLMによるス..."
+  },
+  {
+   "title": "「AI台頭」加速で「将来仕事を奪われる」不安、20代4割　離職には繋がらず　民間調査",
+   "link": "https://www.itmedia.co.jp/news/article/2612/28/2000004458/",
+   "source": "ITmedia NEWS",
+   "region": "ai",
+   "ts": 1798447500.0,
+   "summary": "「AIに仕事を代替されそう」を最大の不安に挙げた20代ホワイトカラー職のうち、今の職種を10年後には「続けていない」とした人は17.0％にとどまることが、ツナグバの調査で分かった。"
+  },
+  {
+   "title": "わずか0.5MBでWebRTCを使ってブラウザからPCを最大120fpsで遠隔操作できる無料ソフト「TailRemote」",
+   "link": "https://gigazine.net/news/20261228-tailremote-webrtc-remote-desktop/",
+   "source": "GIGAZINE",
+   "region": "ai",
+   "ts": 1798443300.0,
+   "summary": "無料のオープンソースソフト「TailRemote」はWindows版のインストーラーのファイルサイズがわずか約0.5MBながら、WebRTCを利用した最大120fpsの映像配信に対応したツールで、スマートフォンやタブレットのウェブブラウザからPCを遠隔操作できます。続きを読む..."
+  },
+  {
+   "title": "AIと私の関係 ― 実践から見えてきた5つの原則",
+   "link": "https://qiita.com/mechamogera/items/7ea95a67b864f92534e7",
+   "source": "Qiita ChatGPT",
+   "region": "ai",
+   "ts": 1798440742.0,
+   "summary": "GitHubに置いたAgent Skillsは7つ。Web版ChatGPTに配ったのは6つ。Codexに差分を確認してもらったところ、6スキル、23ファイルが一致していて、更新は不要でした。\n残りの1つは何かというと、ほかの6つを配るためのスキルです。\nそもそも、何度も同じ..."
   },
   {
    "title": "履歴書100通に1通「AIだけが読める文字」　20万件調査でわかった“就活ハック”の手口　米研究",
    "link": "https://www.itmedia.co.jp/news/article/2612/27/2000004423/",
    "source": "ITmedia AI+",
    "region": "ai",
-   "ts": 1798340400.0,
+   "ts": 1798434351.0,
    "summary": "米ノースカロライナ大学チャペルヒル校、米デューク大学、米UCバークレーなどに所属する研究者らがセキュリティ分野の国際会議「USENIX Security Symposium 2026」で発表した論文「Measuring Real-World Prompt Injection Attacks in LLM-based Resume Screening」は、AIをだます隠し文字入りの履歴書が現実の就職"
   },
   {
-   "title": "AIに丸投げ……で失敗　漫画「1週間後に生成AIで恥をかく新入社員」【残り1日】",
-   "link": "https://www.itmedia.co.jp/news/article/2612/27/2000004314/",
-   "source": "ITmedia NEWS",
+   "title": "AgentMimic の LLM 重み編集は本当に要るのか？Unitree H2 転移を MuJoCo で検証した",
+   "link": "https://zenn.dev/atokiwa/articles/agentmimic-g1-to-h2-ablation",
+   "source": "Zenn LLM",
    "region": "ai",
-   "ts": 1798331400.0,
-   "summary": "とある企業に入社した新入社員「ニイジマ」が、AI活用の“地雷”を踏みまくっていく様子を通して、会社におけるAIの使い方、その初歩を紹介します。"
+   "ts": 1798419606.0,
+   "summary": "AgentMimic は Unitree G1 向けの学習済み全身動作追従ポリシー SONIC に対し、4 つの LLM エージェントが機体差を解析し、重みを直接編集して強化学習（RL）なしで大型機 Unitree H2 などへ転移させる手法です。前半では論文の課題・仕組み・他手法との比較を図解で整理し、後半では手元の MuJoCo で「脚 PD ゲインの変更のみ」と「重み編集を含む完全版」を比較"
   },
   {
-   "title": "exllamav3 1.7.6 で、Muse-Glimmer-1.5 が画像の数字を黙って読み違える不具合が直った",
-   "link": "https://qiita.com/nakanokensetsu/items/5fc1ba1fd51240fc86ab",
-   "source": "Qiita LLM",
+   "title": "プログラミングの知識なしで、AIと電車の乗り換えゲームを作った話",
+   "link": "https://zenn.dev/hitomi_mep/articles/ekirun-train-game-without-coding",
+   "source": "Zenn Claude",
    "region": "ai",
-   "ts": 1798409688.0,
-   "summary": "10桁の数字を画像から読ませると、96個中57個しか合わない。修正後は96個全部合うようになった、という報告が exllamav3 に上がっていました。12月25日に出た 1.7.6 のリリースノートに「Fixed overflow in Muse-Glimmer-1.5 ..."
+   "ts": 1798413793.0,
+   "summary": "建築設備の設計をしています。仕事とは別に、「EKIRUN」という電車の乗り換えゲームを作っています。知らない駅からスタートして、日本中の路線を乗り継ぎ、ゴールの駅になるべく早く着くゲームです。 私はプログラミングの経験がほとんどありません。学生時代の授業でFortranを少しやった程度です。それでも、AIと話しながら作ることで、App Storeで公開するところまで来ました。この記事では、どうやっ"
   }
  ]
 }

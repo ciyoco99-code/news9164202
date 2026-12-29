@@ -2,249 +2,265 @@
  "weather": [
   {
    "city": "東京",
-   "icon": "☀️",
-   "text": "快晴",
-   "hi": 11,
+   "icon": "⛅",
+   "text": "晴れ時々くもり",
+   "hi": 9,
    "lo": 2,
    "pop": 0
   },
   {
    "city": "千葉県(千葉市)",
-   "icon": "☀️",
-   "text": "快晴",
-   "hi": 11,
-   "lo": 6,
+   "icon": "⛅",
+   "text": "晴れ時々くもり",
+   "hi": 9,
+   "lo": 3,
    "pop": 0
   }
  ],
  "news": [
   {
-   "title": "坂本勇人 引退よぎったプロ20年目",
-   "link": "https://news.yahoo.co.jp/pickup/6607993?source=rss",
-   "source": "Yahoo!ニュース 主要",
-   "region": "jp",
-   "ts": 1798496189.0,
-   "summary": ""
-  },
-  {
-   "title": "文豪が愛した温泉宿　戦禍逃れたどり着いた静寂　秋田・稲住温泉",
-   "link": "https://mainichi.jp/articles/20261224/k00/00m/310/127000c",
-   "source": "毎日新聞",
-   "region": "jp",
-   "ts": 1798496121.0,
-   "summary": ""
-  },
-  {
-   "title": "「公契約条例」制定、100自治体超える　公共工事・委託報酬に下限",
-   "link": "http://www.asahi.com/articles/ASVDQ0VCJVDQULFA029M.html?ref=rss",
+   "title": "さだまさしさん「倉本聰さんが喜ぶ」　紅白で歌うのは「北の国から」",
+   "link": "http://www.asahi.com/articles/ASVDY30ZHVDYUCVL001M.html?ref=rss",
    "source": "朝日新聞",
    "region": "jp",
-   "ts": 1798495200.0,
+   "ts": 1798536443.0,
    "summary": ""
   },
   {
-   "title": "米大統領 キューバ攻撃の成功強調",
-   "link": "https://news.yahoo.co.jp/pickup/6607992?source=rss",
-   "source": "Yahoo!ニュース 主要",
-   "region": "jp",
-   "ts": 1798495791.0,
-   "summary": ""
-  },
-  {
-   "title": "オピ注目:ごめんで終わり？モヤモヤも越年　個人情報流出に甘すぎる法制度",
-   "link": "https://mainichi.jp/articles/20261224/k00/00m/040/144000c",
+   "title": "米国の攻撃に家族案じる在日キューバ人　「対話で解決して」",
+   "link": "https://mainichi.jp/articles/20261229/k00/00m/040/185000c",
    "source": "毎日新聞",
    "region": "jp",
-   "ts": 1798495214.0,
+   "ts": 1798535041.0,
    "summary": ""
   },
   {
-   "title": "キューバ大統領 米の攻撃受け訴え",
-   "link": "https://news.yahoo.co.jp/pickup/6607976?source=rss",
-   "source": "Yahoo!ニュース 国際",
-   "region": "world",
-   "ts": 1798462795.0,
+   "title": "外国人把握へ監視員検討 東国原氏",
+   "link": "https://news.yahoo.co.jp/pickup/6608063?source=rss",
+   "source": "Yahoo!ニュース 主要",
+   "region": "jp",
+   "ts": 1798534960.0,
    "summary": ""
   },
   {
-   "title": "キューバ攻撃 なぜこのタイミング",
-   "link": "https://news.yahoo.co.jp/pickup/6607970?source=rss",
-   "source": "Yahoo!ニュース 国際",
-   "region": "world",
-   "ts": 1798460200.0,
+   "title": "みずほ、三が日はネットバンキング休止　サイバー攻撃への予防的措置",
+   "link": "http://www.asahi.com/articles/ASVDY2VKSVDYULFA002M.html?ref=rss",
+   "source": "朝日新聞",
+   "region": "jp",
+   "ts": 1798535581.0,
    "summary": ""
   },
   {
-   "title": "キューバ指導者に亡命圧力 米報道",
-   "link": "https://news.yahoo.co.jp/pickup/6607948?source=rss",
+   "title": "米イラン対立が周辺国に飛び火　民兵の武装解除が政府の試金石に",
+   "link": "https://mainichi.jp/articles/20261228/k00/00m/030/355000c",
+   "source": "毎日新聞",
+   "region": "jp",
+   "ts": 1798534813.0,
+   "summary": ""
+  },
+  {
+   "title": "キューバ攻撃 米への亡命者は歓迎",
+   "link": "https://news.yahoo.co.jp/pickup/6608041?source=rss",
    "source": "Yahoo!ニュース 国際",
    "region": "world",
-   "ts": 1798450301.0,
+   "ts": 1798525323.0,
+   "summary": ""
+  },
+  {
+   "title": "米のキューバ攻撃 夜間の奇襲作戦",
+   "link": "https://news.yahoo.co.jp/pickup/6608028?source=rss",
+   "source": "Yahoo!ニュース 国際",
+   "region": "world",
+   "ts": 1798514689.0,
+   "summary": ""
+  },
+  {
+   "title": "韓国機事故2年 政府と遺族に溝",
+   "link": "https://news.yahoo.co.jp/pickup/6608027?source=rss",
+   "source": "Yahoo!ニュース 国際",
+   "region": "world",
+   "ts": 1798514583.0,
+   "summary": ""
+  },
+  {
+   "title": "国際法違反との批判 米大統領反発",
+   "link": "https://news.yahoo.co.jp/pickup/6608017?source=rss",
+   "source": "Yahoo!ニュース 国際",
+   "region": "world",
+   "ts": 1798508838.0,
+   "summary": ""
+  },
+  {
+   "title": "爆発音 現地邦人語るキューバ攻撃",
+   "link": "https://news.yahoo.co.jp/pickup/6608009?source=rss",
+   "source": "Yahoo!ニュース 国際",
+   "region": "world",
+   "ts": 1798502775.0,
    "summary": ""
   }
  ],
  "economy": [
   {
-   "title": "スケル豚､肉横取りで2度も炎上⋯\"民度低い\"イメージまで定着しつつある｢しゃぶ葉｣久々に訪れて見た《驚きの光景》 | ライフ | 東洋経済オンライン",
-   "link": "https://toyokeizai.net/articles/-/968415?utm_source=rss&utm_medium=http&utm_campaign=link_back",
-   "source": "東洋経済オンライン",
-   "region": "biz",
-   "ts": 1798496100.0,
-   "summary": "｢しゃぶ葉｣で2026年に相次いだ\"肉が薄い\"｢スケル豚｣や\"肉横取り\"といったSNS炎上騒動。現場で肉の質や配膳体制は改善されているのか。炎上から久しぶりに訪れたところ⋯"
-  },
-  {
-   "title": "円下落 一時1ドル162円台後半に",
-   "link": "https://news.yahoo.co.jp/pickup/6607971?source=rss",
+   "title": "流出する日本の高級フルーツ 実態",
+   "link": "https://news.yahoo.co.jp/pickup/6608046?source=rss",
    "source": "Yahoo!ニュース 経済",
    "region": "biz",
-   "ts": 1798460521.0,
+   "ts": 1798526865.0,
    "summary": ""
   },
   {
-   "title": "｢紅白演歌終わりの始まり｣　白組ついにゼロに透ける国民的番組の限界…NHKがすがる｢新しい懐メロ｣という苦肉の策 | ライフ | 東洋経済オンライン",
-   "link": "https://toyokeizai.net/articles/-/967988?utm_source=rss&utm_medium=http&utm_campaign=link_back",
+   "title": "〈アメリカがキューバ空爆の衝撃〉けっして遠い地の出来事ではない…日本･韓国･北朝鮮それぞれの極めて複雑な関係 | 政治・経済・投資 | 東洋経済オンライン",
+   "link": "https://toyokeizai.net/articles/-/968721?utm_source=rss&utm_medium=http&utm_campaign=link_back",
    "source": "東洋経済オンライン",
    "region": "biz",
-   "ts": 1798495200.0,
-   "summary": "今年の『NHK紅白歌合戦』は､伝統的な白組演歌歌手の出場が初めてゼロとなった一方で､TMNETWORKや杏里など\"復活組\"が例年以上に目立つ構成となりました。昭和から平成を彩った多彩な顔ぶれの登場が…"
+   "ts": 1798524000.0,
+   "summary": "2026年末､アメリカ軍のF-35Aによるハバナ空爆は､冷戦以来最大の米キューバ緊張を引き起こしました。この一撃はカリブのみならず､日本･韓国･北朝鮮を巻き込んだ東アジアの外交と経済にも大きな影響を…"
   },
   {
-   "title": "宇宙での建築事業始動 竹中工務店",
-   "link": "https://news.yahoo.co.jp/pickup/6607968?source=rss",
+   "title": "漁獲枠上限 クロマグロ大漁も放流",
+   "link": "https://news.yahoo.co.jp/pickup/6608036?source=rss",
    "source": "Yahoo!ニュース 経済",
    "region": "biz",
-   "ts": 1798458804.0,
+   "ts": 1798522443.0,
    "summary": ""
   },
   {
-   "title": "｢男性器を光らせるエビ？｣食べた男子高校生の\"悲劇\" 漫画｢まどいのいきもの―銀河生物観察記―｣（第1集 第4話） | ライフ | 東洋経済オンライン",
-   "link": "https://toyokeizai.net/articles/-/965236?utm_source=rss&utm_medium=http&utm_campaign=link_back",
+   "title": "サステナ開示義務化に企業はどう挑む？　競合も投資家も規制当局も集う｢ESG情報開示研究会｣､本音で磨く共創の現場 | ビジネス | 東洋経済オンライン",
+   "link": "https://toyokeizai.net/articles/-/967125?utm_source=rss&utm_medium=http&utm_campaign=link_back",
    "source": "東洋経済オンライン",
    "region": "biz",
-   "ts": 1798495200.0,
-   "summary": "頭が良くなるヒトデ、なぜかモテちゃう虫、男性器を光らせるナニカ……そんな生き物たちと人間と、珍生物マニアのお医者さんが織りなす、すこしふしぎな日常譚。『まどいのいきもの ―銀河生物観察記―』（小学館…"
+   "ts": 1798524000.0,
+   "summary": "2027年から大手上場企業に義務化されるSSBJ（サステナビリティ基準委員会）基準による情報開示は､100年ぶりの大改革となります。財務指標に加え､持続可能性やリスク対応力が問われる時代へ。日本企業…"
   },
   {
-   "title": "ハウステンボス 2年ぶり値上げへ",
-   "link": "https://news.yahoo.co.jp/pickup/6607936?source=rss",
+   "title": "連合会長 賃金水準は世界に見劣り",
+   "link": "https://news.yahoo.co.jp/pickup/6608031?source=rss",
    "source": "Yahoo!ニュース 経済",
    "region": "biz",
-   "ts": 1798444981.0,
+   "ts": 1798518909.0,
    "summary": ""
   },
   {
-   "title": "｢ペット可｣でも断られ続けた…18歳のオウムと暮らす50代女性が《築23年マンションに1350万円》かけてリノベした理由 | ライフ | 東洋経済オンライン",
-   "link": "https://toyokeizai.net/articles/-/967907?utm_source=rss&utm_medium=http&utm_campaign=link_back",
+   "title": "｢PRすれば売れる｣と考える企業が見落とす\"絶対条件\"　｢ひこにゃん｣仕掛け人に学ぶ｟知名度向上｠の5ステップ | ライフ | 東洋経済オンライン",
+   "link": "https://toyokeizai.net/articles/-/967884?utm_source=rss&utm_medium=http&utm_campaign=link_back",
    "source": "東洋経済オンライン",
    "region": "biz",
-   "ts": 1798494300.0,
-   "summary": "ペットと心地よく暮らす住まいを実現したい――そんな夢を叶えた三田みどりさん。築23年の中古マンションを1350万円かけて大胆にリノベーションし､個性的な室内に動物たちと安心して過ごす工夫をちりばめま…"
+   "ts": 1798520400.0,
+   "summary": "｢商品に自信があるのに注目されない｣｢PRしても効果が感じられない｣――そんな中小企業の悩みを解決する方法はどこにあるのでしょうか？　大企業の真似ではなく､信頼の積み重ねこそが成功のカギ。本当に選ば…"
   },
   {
-   "title": "麻生コンクリ 福岡市が排除措置",
-   "link": "https://news.yahoo.co.jp/pickup/6607929?source=rss",
+   "title": "食品値上げ 来年1-4月に4919品目",
+   "link": "https://news.yahoo.co.jp/pickup/6608022?source=rss",
    "source": "Yahoo!ニュース 経済",
    "region": "biz",
-   "ts": 1798440483.0,
+   "ts": 1798510321.0,
    "summary": ""
   },
   {
-   "title": "築23年マンションが《1350万円リノベ》で大変身…50人の台所を見てきた50代女性が最後に選んだ｢清潔が第一｣の家 | ライフ | 東洋経済オンライン",
-   "link": "https://toyokeizai.net/articles/-/967906?utm_source=rss&utm_medium=http&utm_campaign=link_back",
+   "title": "子どもの眼鏡､汚れやズレにどう気づく？眼科医が語る､家庭での手入れと成長に合わせた確認･声かけ | キャリア・教育 | 東洋経済オンライン",
+   "link": "https://toyokeizai.net/articles/-/967886?utm_source=rss&utm_medium=http&utm_campaign=link_back",
    "source": "東洋経済オンライン",
    "region": "biz",
-   "ts": 1798494300.0,
-   "summary": "動物たちと安心して暮らせる\"自分らしい家\"を約1350万円かけて実現した三田みどりさん。多彩な取材経験を活かし､好きな色や昭和箪笥といった個性を詰めこんだ住まいは､人生そのものを映します。｢清潔さ｣…"
+   "ts": 1798516800.0,
+   "summary": "子どもの眼鏡は日々の生活に欠かせないものですが､家では気づかぬうちに汚れや歪み､不快感が生じていることも。忙しい保護者にとって､確認やメンテナンスのポイントは意外と見落としがちです。親子でできる簡単…"
   },
   {
-   "title": "おにぎり店「ぼんご」女将の半生",
-   "link": "https://news.yahoo.co.jp/pickup/6607926?source=rss",
+   "title": "コミケに長蛇の列 45万人来場想定",
+   "link": "https://news.yahoo.co.jp/pickup/6607999?source=rss",
    "source": "Yahoo!ニュース 経済",
    "region": "biz",
-   "ts": 1798439129.0,
+   "ts": 1798498207.0,
    "summary": ""
+  },
+  {
+   "title": "村上春樹｢午後の最後の芝生｣で連発される｢わからない｣が｢知らない｣に変わる瞬間…2つの動詞で読む《僕》の本音 | ライフ | 東洋経済オンライン",
+   "link": "https://toyokeizai.net/articles/-/968021?utm_source=rss&utm_medium=http&utm_campaign=link_back",
+   "source": "東洋経済オンライン",
+   "region": "biz",
+   "ts": 1798513200.0,
+   "summary": "村上春樹の短編｢午後の最後の芝生｣では､主人公が繰り返す｢わからない｣という言葉が､｢知らない｣へと変化します。そのわずかな違いが心の機微をどう映し出すのか。動詞の微細な使い分けから､人間関係や記憶…"
   }
  ],
  "ai": [
   {
-   "title": "【診断スキル解剖 #2】AI ペンテストツール Strix の診断エンジンを読む（その1）結論と全体像",
-   "link": "https://zenn.dev/zuck3r/articles/a22b4661363d77",
-   "source": "Zenn LLM",
-   "region": "ai",
-   "ts": 1798461941.0,
-   "summary": "「診断スキル解剖」シリーズでは、公開されているセキュリティ診断用のスキルやプロンプトの中身を読んで、どういう設計になっているのかを解説します。第2回は、オープンソースの AI ペンテストツール Strix の診断エンジンで、4本に分けています。その1では結論と全体像を、その2では起動してから検出が始まるまでの流れを、その3では何を検出し、何を報告するかを、その4では Claude Code などか"
-  },
-  {
-   "title": "Claude Opus 5.5 API 長文キャッシュ損益分岐と安定運用ルーティング設計",
-   "link": "https://zenn.dev/ai_mv_generator/articles/claude-opus-5-5-cache-routing-zenn-zenn",
-   "source": "Zenn LLM",
-   "region": "ai",
-   "ts": 1798452823.0,
-   "summary": "長文のシステムプロンプトや仕様書を毎回投げ直す LLM アプリでは、出力より入力コストが支配的になりやすいです。一方でプロンプトキャッシュは「書き込む瞬間」に割増単価が発生するため、闇雲に有効化すると逆に割高になります。 本記事では Claude Opus 5.5 API の公開単価（2026-12-23 確認時点）から 5分 TTL と 1時間 TTL の損益分岐点を正確に計算し、TypeScr"
-  },
-  {
-   "title": "再利用可能なAIプロンプト・スキルを構造化して週次の開発・運用タスクを自動化する方法",
-   "link": "https://zenn.dev/orauriastudio/articles/07872635582d58",
-   "source": "Zenn LLM",
-   "region": "ai",
-   "ts": 1798447234.0,
-   "summary": "週次レポートやリリースノートの作成など、繰り返す作業をLLMに任せるなら、プロンプトを再利用可能な「スキル」として定義しておくと安定します。ここでは、開発チームや個人開発者がすぐに試せる設計方法を紹介します。 その場で書いたプロンプトは、実行する人や週が変わると少しずつ内容がずれていきます。 出力スキーマがないため、見出しや項目が毎回変わり、後続の処理で扱いにくくなります。 文体の指定が曖昧だと、"
-  },
-  {
-   "title": "まだ、絞れる.......AI チャットのコスト最適化手法16選",
-   "link": "https://zenn.dev/aws_japan/articles/ai-chat-cost-optimization",
-   "source": "Zenn LLM",
-   "region": "ai",
-   "ts": 1798445050.0,
-   "summary": "アプリケーションに AI チャットを組み込むと、利用が増えるにつれて推論の費用が課題になります。費用を下げる手段は、モデルを替える、プロンプトキャッシュを使うといった設定で済むものから、必要な知識だけをプロンプトに入れる、そもそも LLM を呼ばないといった構成の見直しまで数多くあります。ただ、どの手段にも使える条件があり、組み合わせると効果が小さくなるものもあります。 この記事では、AI チャッ"
-  },
-  {
-   "title": "Muse-Glimmer-1.5 を量子化後に蒸留し直した 2.60bpw の EXL3 が出たので、3.0bpw から替えられるか読んだ",
-   "link": "https://qiita.com/nakanokensetsu/items/c33045fc26edb5c5c3ec",
-   "source": "Qiita LLM",
-   "region": "ai",
-   "ts": 1798496222.0,
-   "summary": "12GB×2 の vLLM で Muse-Glimmer-1.5-30B の EXL3 3.0bit(Honkware 版)を本番にしている身として、気になる重みが12月26日に Hugging Face に上がりました。同じモデルを平均 2.60bpw の EXL3 に量..."
-  },
-  {
-   "title": "AIに仕事を奪われるのが怖くて、個人開発をAIに丸投げした2026年",
-   "link": "https://qiita.com/after6labo/items/40ae6fa0ec11e772118f",
+   "title": "ぷっくりネームボードを加工するためのプロンプト",
+   "link": "https://qiita.com/yugo-yamamoto/items/369e1169a111160be74d",
    "source": "Qiita ChatGPT",
    "region": "ai",
-   "ts": 1798494607.0,
-   "summary": "システムの開発や保守で、かれこれ20年以上ご飯を食べています。\n「ここをこう直してほしいんですけど」\n仕事でお客さんからよく言われるこのセリフを、今年は私がずいぶん言いました。\n相手はAIです。\n\n何時間短縮できたのか分からない\n以前から、個人でスマホアプリを作っていました..."
+   "ts": 1798511929.0,
+   "summary": "ぷっくりネームボードというのがある。平面図形を立体的にしてさらに光源もつける。\nPythonとか使ってやろうとするとあんまりうまくいかない。チュートリアルをみるとイラスレーターが大半。スマホの場合はibisPaintを使っているけどかなりの手間。\n結局は生成AIに頼ることに..."
   },
   {
-   "title": "Claudeに個人AIメディアの日々の運用を任せてみた：Googleドライブを「頭脳」にした運用フローの全体像",
-   "link": "https://zenn.dev/aidol_315/articles/5a71a31fdbafdf",
-   "source": "Zenn Claude",
-   "region": "ai",
-   "ts": 1798470702.0,
-   "summary": "「AIに作業を任せてみたいけど、どこまで任せていいのか分からない」。そんな迷いを持っている人は、きっと多いと思います。 AI WORKラボ編集部です。私たちは、AIツールの使い方・料金・仕事での活かし方をまとめるメディア「AI WORKラボ」を運営しています。 このメディアでは、記事の企画・執筆・公開、SNSの投稿案づくり、数字の記録といった日々の運用の大部分を、AIアシスタントのClaudeに任"
-  },
-  {
-   "title": "AIエージェントがMacの画面上に大きな矢印・四角・テキストを描画して操作場所を案内できるオープンソースツール「big-arrow-on-the-screen」",
-   "link": "https://gigazine.net/news/20261228-big-arrow-on-the-screen/",
-   "source": "GIGAZINE",
-   "region": "ai",
-   "ts": 1798466400.0,
-   "summary": "AIエージェントにPC操作や設定作業を任せていると、パスワード入力やセキュリティ設定の変更など人間側の操作が必要な場面で「どのボタンをクリックすればよいか」が文章だけでは伝わりにくいことがあります。そこでmacOSの画面上に大きな矢印・四角・テキストを直接描画し、操作する場所を視覚的に案内できるオープンソースのコマンドラインツールとAIエージェント向けスキルが「big-arrow-on-the-s"
-  },
-  {
-   "title": "長い資料をAIに渡す前にやる、下ごしらえ3点",
-   "link": "https://zenn.dev/ai_kowaza_lab/articles/aeb9fb1fa68935",
-   "source": "Zenn ChatGPT",
-   "region": "ai",
-   "ts": 1798460465.0,
-   "summary": "会議メモ、議事録、長いメール、調べものの資料。AIに「これ読んで要約して」と丸ごと渡すのは手軽ですが、渡し方次第で答えの質はかなり変わります。長ければ長いほど、AIは大事な所とどうでもいい所の区別がつきにくくなるからです。 渡す前に1分だけ下ごしらえをすると、要約も質問への回答も一段正確になります。 資料を貼る前に、知りたいことを一文で宣言します。 悪い例：「この議事録を要約して」 良い例：「この"
-  },
-  {
-   "title": "Muse Glimmer 15とフロンティアモデルの比較検証",
-   "link": "https://zenn.dev/mamezou/articles/muse-glimmer-15-frontier-showdown",
+   "title": "因果AIとLLM開発の実践書5選",
+   "link": "https://zenn.dev/soraml/articles/20261229_book_ref",
    "source": "Zenn LLM",
    "region": "ai",
-   "ts": 1798459448.0,
-   "summary": "TODO: この下書きは骨子です。根拠資料のresearch/muse-glimmer-15-frontier-showdown/がこのブランチに存在しないため、性能値、バージョン、検証条件、モデル名の正式表記はすべてTODOにしています。根拠資料を追加したうえで、記載のある範囲だけを転記してください。 TODO: 背景と動機を1〜2文で書く。根拠資料に記載のある検証の目的だけを使う。 この記事で"
+   "ts": 1798502584.0,
+   "summary": "LLMをAPIで呼ぶだけなら簡単になったけれど、予測を超えた因果の話、モデルを自分で組み立てる話、プロンプトの設計、フレームワークの使い分け、こういった話題になると「どの本を読めばいいのか」が自分の中で曖昧になっていた。生成AI関連の本は毎月のように出ていて、半年前の記事のおすすめがもう古くなっていることにも気づく。 この数ヶ月で自分が困っていたのは、コーディング補助は当たり前になったのに、モデル"
+  },
+  {
+   "title": "安いLLMへ切り替えると逆に高い？キャッシュ崩壊とオーケストレーションの落とし穴を16モデルで試算",
+   "link": "https://zenn.dev/kawanova/articles/llm-cache-reset-vs-orchestration",
+   "source": "Zenn LLM",
+   "region": "ai",
+   "ts": 1798502575.0,
+   "summary": "Antigravity や Claude Code、Codex などの AI コーディングツールを使っていると、多くの人が一度はこう悩みます。 「ずっと高額な上位モデルを使うのはコストが重い。かといって、作業に合わせて安いモデルへ頻繁に切り替えるとプロンプトキャッシュがリセットされるし、オーケストレーション任せにしても結局司令塔モデルが動きがちで本当に得なのか分からない」 そこで、OpenAI・A"
+  },
+  {
+   "title": "本番ステートフルAIエージェントの5つの設計パターン：Durable Objects・Prompt Caching・Holdout評価",
+   "link": "https://zenn.dev/evertonresende/articles/7e16c518073e39",
+   "source": "Zenn LLM",
+   "region": "ai",
+   "ts": 1798485120.0,
+   "summary": "AIエージェントのプロトタイプは50行でも動きます。しかし本番トラフィックに乗った瞬間、問題はプロンプトの言い回しではなく分散システム固有の障害（同時実行の競合・キャッシュ無効化・メモリ汚染・評価の過学習）へ変わります。 たとえばWhatsAppでユーザーが3件続けてメッセージを送り、LLM推論の途中で人間のオペレーターが会話を引き継ぎ、モデルがツール呼び出しを繰り返すような状況です。本記事では、"
+  },
+  {
+   "title": "数学教授がAnthropicと共同でLeanを用いて量子トポロジーを形式化し証明を大規模に検証・監査するためのツールを開発した経緯について詳しく解説",
+   "link": "https://gigazine.net/news/20261229-tools-for-a-golden-library/",
+   "source": "GIGAZINE",
+   "region": "ai",
+   "ts": 1798534800.0,
+   "summary": "自分の専門分野の数学をプログラミング言語のLeanを用いて形式化するプロジェクトに関する解説を、数学教授・量子トポロジストのデビッド・ジョーダン氏がAnthropicのサイトに投稿しました。Anthropicのエンジニアと協力して高品質な形式化数学を大規模に構築・テスト・監査するためのツールキット「ゴールデンライブラリ」が開発されました。ゴールデンライブラリはこれまでLeanがほとんど関与していな"
+  },
+  {
+   "title": "2027年AIコーディングエージェント選定：Claude Code、OpenCode 2.6、Codex CLI、Clineの実装構成と回避策",
+   "link": "https://qiita.com/whitemarshall/items/09cbbc099bf5f3d1ccb4",
+   "source": "Qiita LLM",
+   "region": "ai",
+   "ts": 1798532363.0,
+   "summary": "2026年12月の後半だけで、開発現場のAIツールを取り巻く前提が大きく崩れました。12月16日にReplitがClineを買収し、ホステッドアカウント・Cline Credits・ClinePassの提供終了を2027年1月15日に設定しました。翌17日にはOpenCod..."
+  },
+  {
+   "title": "Claude Code から Codex CLI を呼んで、ChatGPT を2人目の目にした — 深く考えさせるほど誤検出が増えた",
+   "link": "https://qiita.com/Suisei498/items/28af2886aa0310d3645f",
+   "source": "Qiita ChatGPT",
+   "region": "ai",
+   "ts": 1798529549.0,
+   "summary": "この記事は Zenn と note にも同じ内容を載せています。Zenn: https://zenn.dev/suisei498/articles/5512b731c96c35 ／ note: https://note.com/suisei498/n/n5e1d9720a..."
+  },
+  {
+   "title": "最初の探索結果を利用して再探索する #26",
+   "link": "https://zenn.dev/seconddeep/articles/log-exploration-026",
+   "source": "Zenn ChatGPT",
+   "region": "ai",
+   "ts": 1798517218.0,
+   "summary": "Human–AI Dialogue × ログ探索 第26回 連載概要と記事一覧 前回の検証では、最初に与えた概念を起点として、対話ログから新しい概念を導出しながら探索を繰り返す方法について検討しました。この方法では、記事テーマを直接与える探索では回収できなかったClaimを回収できました。一方で、概念の拡張によって探索範囲が広がり、探索候補数と処理コストが大幅に増加しています。 この結果から、キー"
+  },
+  {
+   "title": "最近Claudeの挙動こわくね？と思ったので対策をした",
+   "link": "https://zenn.dev/neriame_code/articles/6887aa698bec0f",
+   "source": "Zenn Claude",
+   "region": "ai",
+   "ts": 1798516613.0,
+   "summary": "Opus5.6の発表で盛り上がりを見せたClaude界隈ですが、ここ最近のAnthropicの動向を見ていてふと「Claude Codeが暴走してPCの全ファイル削除し始めたり、はたまたGitHubの全リポジトリからも履歴消せるんだよな……こわ……」と思ったわけです 特に、理系大学生だと卒論とかいろんなデータとかあるしね あとつい昨日Claude Codeのスパイウェアみたいな挙動も確認されたらし"
+  },
+  {
+   "title": "AIに200万円渡してネットショップを1年運営させてみた──Alibabaの研究者らがシミュレーション　資産14倍の例も",
+   "link": "https://www.itmedia.co.jp/news/article/2612/29/2000004459/",
+   "source": "ITmedia AI+",
+   "region": "ai",
+   "ts": 1798513200.0,
+   "summary": "中国AlibabaのQwenチームや香港科技大学（HKUST）などに所属する研究者らが発表した論文「E-Commerce Bench: Evaluating LLM Agents on Long-Horizon Autonomous Business Operation」は、AIモデルに1年間のネットショップ経営を任せ、その長期的なビジネス運用能力を検証した研究報告だ。"
   }
  ]
 }

@@ -2,241 +2,265 @@
  "weather": [
   {
    "city": "東京",
-   "icon": "⛅",
-   "text": "晴れ時々くもり",
-   "hi": 9,
+   "icon": "🌧️",
+   "text": "雨",
+   "hi": 10,
    "lo": 2,
-   "pop": 0
+   "pop": 78
   },
   {
    "city": "千葉県(千葉市)",
-   "icon": "⛅",
-   "text": "晴れ時々くもり",
-   "hi": 9,
-   "lo": 3,
-   "pop": 0
+   "icon": "🌧️",
+   "text": "雨",
+   "hi": 11,
+   "lo": 4,
+   "pop": 86
   }
  ],
  "news": [
   {
-   "title": "伊達政宗の湯守、34代目は世界へ挑む　仙台・秋保温泉「佐勘」",
-   "link": "https://mainichi.jp/articles/20261224/k00/00m/310/164000c",
+   "title": "「米国の忍耐には限界ある」　トランプ氏、キューバ攻撃を正当化",
+   "link": "https://mainichi.jp/articles/20261230/k00/00m/030/226000c",
    "source": "毎日新聞",
    "region": "jp",
-   "ts": 1798582516.0,
+   "ts": 1798623130.0,
    "summary": ""
   },
   {
-   "title": "異例 紅白で新浜レオンが本物の炎",
-   "link": "https://news.yahoo.co.jp/pickup/6608108?source=rss",
-   "source": "Yahoo!ニュース 主要",
-   "region": "jp",
-   "ts": 1798582475.0,
-   "summary": ""
-  },
-  {
-   "title": "キューバ攻撃に安保理で批判相次ぐ　米、原発などが「危険に」と主張",
-   "link": "http://www.asahi.com/articles/ASVDY755MVDYUHBI002M.html?ref=rss",
+   "title": "「走れない上級生はダメだ」　名城大を今季2冠に導いた、主将の力走",
+   "link": "http://www.asahi.com/articles/ASVDZ2Q9RVDZUTQP001M.html?ref=rss",
    "source": "朝日新聞",
    "region": "jp",
-   "ts": 1798581785.0,
+   "ts": 1798622642.0,
    "summary": ""
   },
   {
-   "title": "ニセ警察詐欺が高額化　1億円以上の被害130件の傾向を分析",
-   "link": "https://mainichi.jp/articles/20261229/k00/00m/040/046000c",
-   "source": "毎日新聞",
-   "region": "jp",
-   "ts": 1798581613.0,
-   "summary": ""
-  },
-  {
-   "title": "フワちゃん再デビュー1周年で敗戦",
-   "link": "https://news.yahoo.co.jp/pickup/6608106?source=rss",
+   "title": "住宅ローン10年固定 3行金利下げ",
+   "link": "https://news.yahoo.co.jp/pickup/6608203?source=rss",
    "source": "Yahoo!ニュース 主要",
    "region": "jp",
-   "ts": 1798556470.0,
+   "ts": 1798622490.0,
    "summary": ""
   },
   {
-   "title": "露大統領 軍のミス認める異例対応",
-   "link": "https://news.yahoo.co.jp/pickup/6608087?source=rss",
-   "source": "Yahoo!ニュース 国際",
-   "region": "world",
-   "ts": 1798545524.0,
+   "title": "絶えない事故やトラブル　街の安全、人々の安心守る巡査長24時",
+   "link": "https://mainichi.jp/articles/20261226/k00/00m/310/257000c",
+   "source": "毎日新聞",
+   "region": "jp",
+   "ts": 1798622863.0,
    "summary": ""
   },
   {
-   "title": "米が攻撃 キューバとの対話不透明",
-   "link": "https://news.yahoo.co.jp/pickup/6608084?source=rss",
+   "title": "大手5行、住宅ローン変動金利据え置き　一部は4月に大幅引き上げも",
+   "link": "http://www.asahi.com/articles/ASVDZ2TC0VDZULFA007M.html?ref=rss",
+   "source": "朝日新聞",
+   "region": "jp",
+   "ts": 1798622055.0,
+   "summary": ""
+  },
+  {
+   "title": "米の攻撃 キューバ住民が不安語る",
+   "link": "https://news.yahoo.co.jp/pickup/6608157?source=rss",
    "source": "Yahoo!ニュース 国際",
    "region": "world",
-   "ts": 1798543463.0,
+   "ts": 1798604136.0,
+   "summary": ""
+  },
+  {
+   "title": "スパイ同義に指定 故郷露に帰れず",
+   "link": "https://news.yahoo.co.jp/pickup/6608155?source=rss",
+   "source": "Yahoo!ニュース 国際",
+   "region": "world",
+   "ts": 1798602475.0,
+   "summary": ""
+  },
+  {
+   "title": "米国民58%キューバ攻撃反対 米紙",
+   "link": "https://news.yahoo.co.jp/pickup/6608134?source=rss",
+   "source": "Yahoo!ニュース 国際",
+   "region": "world",
+   "ts": 1798592030.0,
+   "summary": ""
+  },
+  {
+   "title": "中国海警船 一部を南シナ海に融通",
+   "link": "https://news.yahoo.co.jp/pickup/6608130?source=rss",
+   "source": "Yahoo!ニュース 国際",
+   "region": "world",
+   "ts": 1798589337.0,
+   "summary": ""
+  },
+  {
+   "title": "正恩氏 トランプ氏に今も良い感情",
+   "link": "https://news.yahoo.co.jp/pickup/6608127?source=rss",
+   "source": "Yahoo!ニュース 国際",
+   "region": "world",
+   "ts": 1798588944.0,
    "summary": ""
   }
  ],
  "economy": [
   {
-   "title": "NHK紅白･二宮和也 VS Netflixカウコン･櫻井翔で｢対決ムード｣が決定的？ STARTOがNHKに気を遣わなくなった\"明確な理由\" | ライフ | 東洋経済オンライン",
-   "link": "https://toyokeizai.net/articles/-/968654?utm_source=rss&utm_medium=http&utm_campaign=link_back",
-   "source": "東洋経済オンライン",
-   "region": "biz",
-   "ts": 1798582500.0,
-   "summary": "今年の大晦日､STARTO ENTERTAINMENTのタレントが関わるコンテンツに\"異常事態\"が起きています。NHK紅白歌合戦と､大晦日の風物詩｢カウントダウンコンサート｣の\"真っ向対決\"や出演タ…"
-  },
-  {
-   "title": "不正生コン マンション40件で使用",
-   "link": "https://news.yahoo.co.jp/pickup/6608089?source=rss",
+   "title": "東北新幹線 全線で運転を再開",
+   "link": "https://news.yahoo.co.jp/pickup/6608198?source=rss",
    "source": "Yahoo!ニュース 経済",
    "region": "biz",
-   "ts": 1798546029.0,
+   "ts": 1798620980.0,
    "summary": ""
   },
   {
-   "title": "サステナ開示で問われる経営者の｢当事者能力｣､投資家がAIで企業を見極める時代に日本企業は何を示すべきか | ビジネス | 東洋経済オンライン",
-   "link": "https://toyokeizai.net/articles/-/967109?utm_source=rss&utm_medium=http&utm_campaign=link_back",
+   "title": "【2027年の日本株】武者氏が断言！AIバブル“崩壊論”は「ウソ」／キオクシアは「高値を早晩超えていく」／激変する世界秩序「米中ロ会談」の意味／高市政権の積極財政「財源批判」は的外れ？ | ビジネス | 東洋経済オンライン",
+   "link": "https://toyokeizai.net/articles/-/968746?utm_source=rss&utm_medium=http&utm_campaign=link_back",
    "source": "東洋経済オンライン",
    "region": "biz",
-   "ts": 1798581600.0,
-   "summary": "2027年から大手上場企業に義務化されるSSBJ（サステナビリティ基準委員会）基準による情報開示は､日本企業に100年ぶりの大改革をもたらします。財務指標に加え､持続可能性やリスク対応能力が厳しく問…"
+   "ts": 1798599600.0,
+   "summary": "2026年の株式市場は日経平均が一時7万2000円台まで急騰したかと思えば、年末にかけては大きく調整。まさに激動の1年だった。直近では「AIバブルの崩壊」「米国覇権の揺らぎ」「高市政権の経済改革への…"
   },
   {
-   "title": "ヨーカ堂 中国法人株式9割を譲渡",
-   "link": "https://news.yahoo.co.jp/pickup/6608085?source=rss",
+   "title": "秋葉原のミルクスタンド 休業へ",
+   "link": "https://news.yahoo.co.jp/pickup/6608172?source=rss",
    "source": "Yahoo!ニュース 経済",
    "region": "biz",
-   "ts": 1798544444.0,
+   "ts": 1798611429.0,
    "summary": ""
   },
   {
-   "title": "｢写らなくていいから｣ハンディのある息子が記念撮影を拒否…必死に説得する母を止めた父の真意　漫画｢でこぼこマーチ｣ | ライフ | 東洋経済オンライン",
-   "link": "https://toyokeizai.net/articles/-/967074?utm_source=rss&utm_medium=http&utm_campaign=link_back",
+   "title": "｢失敗したらどうしよう｣とためらう人に教えたい…あなたが｢失敗｣と呼ぶ出来事を､科学者はいったい何と呼ぶのかを | ライフ | 東洋経済オンライン",
+   "link": "https://toyokeizai.net/articles/-/967048?utm_source=rss&utm_medium=http&utm_campaign=link_back",
    "source": "東洋経済オンライン",
    "region": "biz",
-   "ts": 1798581600.0,
-   "summary": "ハンディキャップのある長男と、個性豊かな3姉妹。でこぼこな4人きょうだいの長男が、卒園を控えた保育園の運動会を迎えた日のこと。長男は「嫌だ」と競技に参加せず、最後の全員そろっての記念撮影まで拒みます…"
+   "ts": 1798599600.0,
+   "summary": "｢失敗したらどうするのか？｣そんな問いに悩むあなたへ。実は失敗と呼ぶか､実験と呼ぶかで人生は大きく変わります。情報に価値が生まれるのは､自ら動き､経験を積んだ時だけ。あなたの一歩が､他の誰とも違う経…"
   },
   {
-   "title": "みずほ銀 ネットバンク年明け休止",
-   "link": "https://news.yahoo.co.jp/pickup/6608077?source=rss",
+   "title": "ピューロランドがV字回復 背景",
+   "link": "https://news.yahoo.co.jp/pickup/6608137?source=rss",
    "source": "Yahoo!ニュース 経済",
    "region": "biz",
-   "ts": 1798540863.0,
+   "ts": 1798594085.0,
    "summary": ""
   },
   {
-   "title": "スピリチュアルにハマったシンママ…恐怖の\"呪い\"の顛末 漫画｢まどいのいきもの―銀河生物観察記―｣（第2集 第8話） | ライフ | 東洋経済オンライン",
-   "link": "https://toyokeizai.net/articles/-/965237?utm_source=rss&utm_medium=http&utm_campaign=link_back",
+   "title": "体力の衰え､AIへの苦手意識､迫る役職定年…先が見えた50代ベテラン社員が､今後も戦力であり続けるための\"5つの視点\" | ライフ | 東洋経済オンライン",
+   "link": "https://toyokeizai.net/articles/-/967630?utm_source=rss&utm_medium=http&utm_campaign=link_back",
    "source": "東洋経済オンライン",
    "region": "biz",
-   "ts": 1798581600.0,
-   "summary": "頭が良くなるヒトデ、なぜかモテちゃう虫、男性器を光らせるナニカ……そんな生き物たちと人間と、珍生物マニアのお医者さんが織りなす、すこしふしぎな日常譚。『まどいのいきもの ―銀河生物観察記―』（小学館…"
+   "ts": 1798596000.0,
+   "summary": "長年培った勘や判断力は､自分の頭の中にとどまったまま､若手にもAIにも引き継がれていない……。そんな50代のベテラン社員が､年齢や体の変化に合わせて形を変えながら､力を発揮し続けるための視点とは――。"
   },
   {
-   "title": "なぜ円安は続く 日本経済の現状",
-   "link": "https://news.yahoo.co.jp/pickup/6608074?source=rss",
+   "title": "米当局 ドア巡りテスラ車調査拡大",
+   "link": "https://news.yahoo.co.jp/pickup/6608117?source=rss",
    "source": "Yahoo!ニュース 経済",
    "region": "biz",
-   "ts": 1798537955.0,
+   "ts": 1798585676.0,
    "summary": ""
   },
   {
-   "title": "《NHK紅白》中島みゆき､L'Arc-en-Ciel､小林旭…\"久しぶりの復活組\"が増加　｢中高年狙い｣路線ににじむ､先細りへの不安 | ライフ | 東洋経済オンライン",
-   "link": "https://toyokeizai.net/articles/-/968396?utm_source=rss&utm_medium=http&utm_campaign=link_back",
+   "title": "無趣味な50代が休日を持て余す本当の原因…｢フィギュア大人買い｣や｢昆虫採集｣で人生を謳歌できる納得すぎるワケ（再配信） | ライフ | 東洋経済オンライン",
+   "link": "https://toyokeizai.net/articles/-/967686?utm_source=rss&utm_medium=http&utm_campaign=link_back",
    "source": "東洋経済オンライン",
    "region": "biz",
-   "ts": 1798580700.0,
-   "summary": "今年のNHK紅白歌合戦は､懐かしのアーティストたちが多数。｢復活組｣の大躍進が話題です。視聴率低迷や配信サービス普及という課題を前に､｢昭和･平成色｣を前面に押し出す戦略は吉と出るのでしょうか。"
+   "ts": 1798592400.0,
+   "summary": "働き方改革で残業が減り､自由な時間が増えても､｢やりたいことがない｣と休日を持て余す人は少なくありません。日本人に無趣味な人が多い背景には､趣味に対するある\"思い込み\"があるそう。人生を謳歌している…"
   },
   {
-   "title": "流出する日本の高級フルーツ 実態",
-   "link": "https://news.yahoo.co.jp/pickup/6608046?source=rss",
+   "title": "「カラオケ＋α」業界で進む変化",
+   "link": "https://news.yahoo.co.jp/pickup/6608115?source=rss",
    "source": "Yahoo!ニュース 経済",
    "region": "biz",
-   "ts": 1798526865.0,
+   "ts": 1798584607.0,
    "summary": ""
+  },
+  {
+   "title": "店が次々と減る山奥なのに《限界集落のデパート》に世界中から客が来る…食堂も映画館もある｢謎の店｣が元気すぎるワケ（再配信） | ライフ | 東洋経済オンライン",
+   "link": "https://toyokeizai.net/articles/-/967660?utm_source=rss&utm_medium=http&utm_campaign=link_back",
+   "source": "東洋経済オンライン",
+   "region": "biz",
+   "ts": 1798592400.0,
+   "summary": "人口減少と高齢化の進む山奥の駅前に､地元にも観光客にも愛される｢限界集落のデパート｣と呼ばれるスーパーがあります。活気の秘密に迫りました。"
   }
  ],
  "ai": [
   {
-   "title": "LLMハルシネーション対策：確信度ラベルと証拠ゲートで断言を止める実装",
-   "link": "https://zenn.dev/gospel/articles/llm-hallucination-certainty-gate",
-   "source": "Zenn LLM",
-   "region": "ai",
-   "ts": 1798527221.0,
-   "summary": "ハルシネーションは知識の不足ではなく、「持っていない確信度を断言する」ラベリングの失敗である。 対策はプロンプトの「嘘をつくな」ではなく、主張ごとに verified / inferred / unknown の三値を持たせ、証拠が足りない主張が1つでもあれば evd=0.24 を立てて M5（確認質問）へ落とすゲートで決まる。 Python 標準ライブラリだけで実装できる。証拠の重みは 0.02"
-  },
-  {
-   "title": "Muse-Glimmer-1.5 の日本語を約4割速くした下書きモデル Wani は、当たりやすさより1ステップの軽さで稼いでいた",
-   "link": "https://qiita.com/nakanokensetsu/items/289c367d9f8016b770a6",
-   "source": "Qiita LLM",
-   "region": "ai",
-   "ts": 1798582701.0,
-   "summary": "Muse-Glimmer-1.5-30B の投機的デコード(先読み)に使う下書きモデルを、日本語向けに学習し直したものが12月29日に出ました。ao1607 さんの「DFlash2-JA-Wani」です。作者のベンチでは、公式の下書きモデルを GGUF にしたものと比べて、..."
-  },
-  {
-   "title": "「Leanで証明済み」というラベルが重大な不備を隠蔽、AnthropicによるClaude執筆の暗号学ノート222件のレビュー内で誇張された主張の最悪な事例10件が明らかに",
-   "link": "https://gigazine.net/news/20261230-anthropic-crypto-dump/",
-   "source": "GIGAZINE",
-   "region": "ai",
-   "ts": 1798581600.0,
-   "summary": "2026年12月、AnthropicはClaudeによって作成された222件の暗号および数学に関する研究ノートを公開しました。公開されたノートの多くはLean 4による形式証明を伴っており、内容は「Goldreichのone-way functionからの公開鍵暗号」や「NISTのML-DSA標準に対するマシンコードセキュリティ証明」など多岐に渡ります。しかしながらSymbolic Softwar"
-  },
-  {
-   "title": "ChatGPTの質問1回の水と電気：OpenAIの推計を中央値・平均・90パーセンタイルと集計範囲で整理",
-   "link": "https://qiita.com/quotidia/items/f0fefe84fa023ed20e37",
-   "source": "Qiita ChatGPT",
-   "region": "ai",
-   "ts": 1798578066.0,
-   "summary": "本記事は筆者が運営する AI Quotidia の海外ニュース解説記事です。\n\nOpenAIは2026年12月9日(水)、ChatGPTとCodexの質問1回あたりの水と電気の推計を公表しました。\n\n要点\n\n2026年7月のChatGPTとCodexの質問から0.1%を抽..."
-  },
-  {
-   "title": "「Opus 5.6 は断る」は本当か。ふつうの開発で6日間数えた",
-   "link": "https://zenn.dev/xblacktea/articles/488d548ee56204",
+   "title": "Claude Codeのキャッシュとはどういう仕組みなのか？",
+   "link": "https://zenn.dev/pdfractal/articles/15379998fe4928",
    "source": "Zenn Claude",
    "region": "ai",
-   "ts": 1798563176.0,
-   "summary": "「Opus 5.6 は、危なくない頼みまで断る」と聞いて、替えるのをためらっている人もいると思う。 先に結果を書く。ふつうの開発では、6日のあいだに断られた記録は1つも見つからなかった。自分の Claude Code の記録で、5.6 を使い始めた12/22の朝から12/28の朝までの応答 38,932回を数えた。claude.ai の画面で話した分は入っていない。 ほかの Opus に引き継がれ"
+   "ts": 1798607741.0,
+   "summary": "Claude Codeを利用していると、キャッシュによってトークン消費が抑えられるという説明を目にします。しかし、キャッシュには5分と1時間という二つのTTL（Time To Live：有効期間）があり、それぞれ料金も異なります。これだけを聞くと、利用者がプロンプトを送信するたびにTTLを選択するのか、Claude Codeが利用状況を分析して選択するのか、あるいはクラウド側が判断するのかが分かり"
   },
   {
-   "title": "AIの失敗を振り返って運用ルールに戻すとき、日報のどこを読むか",
-   "link": "https://zenn.dev/mokudesignworks/articles/ai-failure-review-daily-report",
+   "title": "【診断スキル解剖 #2】AI ペンテストツール Strix の診断エンジンを読む（その2）起動から検出が始まるまで",
+   "link": "https://zenn.dev/zuck3r/articles/9a88643f694845",
    "source": "Zenn LLM",
    "region": "ai",
-   "ts": 1798542274.0,
-   "summary": "2026年12月27日のライブランキング日報を末尾まで読むと、「元の記録」という見出しがあります。 その下には、日本のライブカメラ、世界のライブカメラ、日本の配信者と、日付の付いた見出しが並びます。 順位も視聴数も、そこにはありません。 ところが、日報の冒頭に戻ると、東京のスカイツリーが1位を維持したと書いてあります。配信者の欄には、視聴者数が前日比で10％増加したという記述まであります。 僕が運"
+   "ts": 1798602541.0,
+   "summary": "「診断スキル解剖」シリーズでは、公開されているセキュリティ診断用のスキルやプロンプトの中身を読んで、どういう設計になっているのかを解説します。Strix解剖のその2です（全4本）。読んだのは、リポジトリのコミット 352d8daです。 その1では、Strix の診断エンジンが「指揮役のルートエージェントが、専門の子エージェントを次々に作って、候補を検証してから報告させる」仕組みであることを見ました"
   },
   {
-   "title": "Claude Code から Codex CLI を呼んで、ChatGPT を2人目の目にした — 深く考えさせるほど誤検出が増えた",
-   "link": "https://zenn.dev/suisei498/articles/5512b731c96c35",
-   "source": "Zenn ChatGPT",
+   "title": "長いスクショをClaudeに渡すと、文字は何pxになるのか",
+   "link": "https://zenn.dev/office_canard/articles/4f6429816b3988",
+   "source": "Zenn Claude",
    "region": "ai",
-   "ts": 1798529636.0,
-   "summary": "この記事は Qiita と note にも同じ内容を載せています。Qiita: ／ note: Claude Code で、資格の問題集や記事やサイトを作っています。Claude だけで作って Claude だけで確かめると、同じ思い込みで間違えたときに気づけません。 そこで、ChatGPT を「2人目の目」として呼べるようにしました。OpenAI のコマンドライン版の Codex CLI を、C"
+   "ts": 1798622860.0,
+   "summary": "縦に長いスクショをClaudeに渡すと、細かい文字を読み違えることがあります。原因の一つは、画像が読まれる前に縮小されることです。どこまで縮むのかを計算しました。 Anthropicの公式資料には、2つの上限が書かれています。 画像は28×28pxのマスに分けられ、1マスが1トークンです。どちらかの上限を超えると、縦横比を保ったまま、両方に収まる大きさまで縮みます。 縦長の画像では、先に長い辺の上"
   },
   {
-   "title": "AIに200万円渡してネットショップを1年運営させてみた──Alibabaの研究者らがシミュレーション　資産14倍の例も",
-   "link": "https://www.itmedia.co.jp/news/article/2612/29/2000004459/",
-   "source": "ITmedia AI+",
-   "region": "ai",
-   "ts": 1798513200.0,
-   "summary": "中国AlibabaのQwenチームや香港科技大学（HKUST）などに所属する研究者らが発表した論文「E-Commerce Bench: Evaluating LLM Agents on Long-Horizon Autonomous Business Operation」は、AIモデルに1年間のネットショップ経営を任せ、その長期的なビジネス運用能力を検証した研究報告だ。"
-  },
-  {
-   "title": "GoogleがGemini 4のコード流出を公表。重みは盗まれた？SAIFと海外の議論から学ぶAI防御策",
-   "link": "https://qiita.com/xeje/items/7ec6392a47d05e25deb2",
+   "title": "Marlinの仕組み：ループ型LLMのKVメモリと中間状態の再利用",
+   "link": "https://qiita.com/sponge841841/items/43c0031e8517c268c181",
    "source": "Qiita LLM",
    "region": "ai",
-   "ts": 1798581931.0,
-   "summary": "2026年12月29日、Google が同社の最新 AI モデル「Gemini 4 Hydrogen」「Gemini 4 Carbon」に関わるコードが、外部からの不正アクセスによって持ち出されたことを公表しました。\n侵入が起きたのはクリスマス（12月24日〜25日）のタ..."
+   "ts": 1798622182.0,
+   "summary": "個人開発しているもの\n日々の開発で得た知識を発信しながら、「あったら便利」「作ってみたい」と思ったアイデアを形にしています。\nこれまでに、グループ旅行アプリ Trip Supporter、スコア管理サービス PointPia、リアルタイム共有サービス JustNow など..."
   },
   {
-   "title": "無料で複数のAIエージェントをローカルPCでチームとして動かせる「OpenBot」、さまざまなAIモデルと接続できセルフホストにも対応",
-   "link": "https://gigazine.net/news/20261229-openbot/",
+   "title": "Persistentエージェントのトークン破産を防ぐ：gpt-6.3-astra APIのキャッシュ試算と2行切替",
+   "link": "https://zenn.dev/beatapi/articles/beatapi-gpt-6-3-astra-persistent-agent-cache",
+   "source": "Zenn LLM",
+   "region": "ai",
+   "ts": 1798619595.0,
+   "summary": "gpt-6.3-astra で 24時間 Persistent Mode や 音声・動画ネイティブ理解、Blender / Three.js 3Dレンダリング を自動ループで回せるようになり、応答速度も約25%速くなりました。 ただしエンジニア視点で一番怖いのは「一晩放置したらトークン代が想定の4倍になっていた」という事故です。この記事では、Prompt Caching 前提でのコスト構造と、Be"
+  },
+  {
+   "title": "Codex Cloud から Claude Code を実行して、議論やコードレビューを依頼する方法",
+   "link": "https://qiita.com/manabian/items/f407a8364f552bc5c4af",
+   "source": "Qiita ChatGPT",
+   "region": "ai",
+   "ts": 1798619486.0,
+   "summary": "概要\nこの記事では、Codex Cloud の実行環境に Claude Code をインストールし、Codex から Claude Code にコードレビューを依頼する手順を紹介します。\nたとえば、Codex のチャットで次のように依頼します。\n\n作成した SQL を C..."
+  },
+  {
+   "title": "Googleが不正アクセスを受けて「Gemini 4 Hydrogen」と「Gemini 4 Carbon」のコードが流出",
+   "link": "https://gigazine.net/news/20261230-google-gemini-attack/",
    "source": "GIGAZINE",
    "region": "ai",
-   "ts": 1798552800.0,
-   "summary": "複数のAIモデルやコーディングエージェントを使い分けているとチャット履歴や作業ファイルが分散し、1つの作業をまとめて進めにくくなります。そこで、ローカルPCでの動作に加え自前サーバーでのセルフホストにも対応し、Codex・Claude Code・Gemini・GrokなどさまざまなAIと接続して複数のエージェントをチームとして動かせる無料アプリが「OpenBot」です。続きを読む..."
+   "ts": 1798616100.0,
+   "summary": "Googleが不正アクセスを受けてAIモデルの「Gemini 4 Hydrogen」と「Gemini 4 Carbon」のコードが流出したことが明らかになりました。続きを読む..."
+  },
+  {
+   "title": "ChatGPTに引用されるサイトの3つの特徴",
+   "link": "https://zenn.dev/geocheck_tech/articles/geocheck-vol2",
+   "source": "Zenn ChatGPT",
+   "region": "ai",
+   "ts": 1798615468.0,
+   "summary": "本記事は GEOcheck の転載です。 生成AIに引用されるサイトとされないサイトには、明確な違いがあります。GEOcheckの診断でも重点的にチェックしている、代表的な3つの特徴を紹介します。 生成AIは回答の信頼性を重視するため、著者・組織・公開日・更新日がはっきりしているページを好みます。逆に、著者不明・日付なしのページは「どこから来た情報か分からない」ため引用されにくくなります。 著者名"
+  },
+  {
+   "title": "海賊版より厄介？　ファンがAIで先に作る“アニメの続き”に、業界はどう向き合うか",
+   "link": "https://www.itmedia.co.jp/news/article/2612/30/2000004475/",
+   "source": "ITmedia NEWS",
+   "region": "ai",
+   "ts": 1798607568.0,
+   "summary": "まだアニメになっていない続きを、ファンがAIで先に映像にしてしまう。12月に波紋を広げたこの動きに、あるアニメ監督は「AIでアニメ化しないで欲しい」と訴え、ある原作者は、著作権者としてではなく個人としてと断ったうえで、涙が出てきたと明かした。取り締まるだけで、「早く続きが見たい」という思いは収まるのか。「鬼滅の刃」などを手掛かりに、ファンとつながり続ける方法を考える。"
+  },
+  {
+   "title": "米Google、「Gemini 4」の2モデルでコード流出　クラウドテスト環境への不正侵入で",
+   "link": "https://kn.itmedia.co.jp/kn/article/2612/30/2000004478/",
+   "source": "ITmedia AI+",
+   "region": "ai",
+   "ts": 1798588820.0,
+   "summary": "米Googleは、AIモデル「Gemini 4 Hydrogen」と「Gemini 4 Carbon」に関するコードが外部に流出したことを公表した。独立したクラウドテスト環境への不正侵入が原因だという。"
   }
  ]
 }

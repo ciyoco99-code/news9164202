@@ -5,7 +5,7 @@
    "icon": "🌧️",
    "text": "雨",
    "hi": 10,
-   "lo": 2,
+   "lo": 3,
    "pop": 82
   },
   {
@@ -13,11 +13,27 @@
    "icon": "🌧️",
    "text": "雨",
    "hi": 9,
-   "lo": 4,
+   "lo": 3,
    "pop": 90
   }
  ],
  "news": [
+  {
+   "title": "モキチも味わった天然の炭酸水　山形・肘折温泉漂うノスタルジー",
+   "link": "https://mainichi.jp/articles/20261226/k00/00m/310/038000c",
+   "region": "jp",
+   "ts": 1798668913.0,
+   "source": "毎日新聞",
+   "summary": ""
+  },
+  {
+   "title": "物価高の年の瀬に買うもの、見送るもの　全国で聞いた譲れない一品",
+   "link": "http://www.asahi.com/articles/ASVDY32NMVDYUQIP00BM.html?ref=rss",
+   "region": "jp",
+   "ts": 1798668000.0,
+   "source": "朝日新聞",
+   "summary": ""
+  },
   {
    "title": "RIZIN 公開計量で大幅超過相次ぐ",
    "link": "https://news.yahoo.co.jp/pickup/6608246?source=rss",
@@ -27,35 +43,19 @@
    "summary": ""
   },
   {
-   "title": "NHK紅白歌合戦　特別企画に玉置浩二さん、吉田拓郎さんも出場",
-   "link": "https://mainichi.jp/articles/20261230/k00/00m/200/246000c",
+   "title": "プーチン氏、トランプ氏に「キューバの考え」伝達　露見解も説明",
+   "link": "https://mainichi.jp/articles/20261231/k00/00m/030/003000c",
    "region": "jp",
-   "ts": 1798637837.0,
+   "ts": 1798668330.0,
    "source": "毎日新聞",
    "summary": ""
   },
   {
-   "title": "レコード大賞、ミセスが史上初の4年連続受賞　最優秀新人賞はモナキ",
-   "link": "http://www.asahi.com/articles/ASVDZ4CX5VDZUCVL02PM.html?ref=rss",
+   "title": "社屋はプレハブ、支える「ワンオペ部長」　能登のバス会社が守るもの",
+   "link": "http://www.asahi.com/articles/ASVDT0RWMVDTPTIL00QM.html?ref=rss",
    "region": "jp",
-   "ts": 1798637400.0,
+   "ts": 1798664400.0,
    "source": "朝日新聞",
-   "summary": ""
-  },
-  {
-   "title": "緑地に無断でドッグラン整備 苦情",
-   "link": "https://news.yahoo.co.jp/pickup/6608242?source=rss",
-   "region": "jp",
-   "ts": 1798639848.0,
-   "source": "Yahoo!ニュース 主要",
-   "summary": ""
-  },
-  {
-   "title": "「米国の忍耐には限界ある」トランプ氏、協議は「順調」とも主張",
-   "link": "https://mainichi.jp/articles/20261230/k00/00m/030/226000c",
-   "region": "jp",
-   "ts": 1798636365.0,
-   "source": "毎日新聞",
    "summary": ""
   },
   {
@@ -65,25 +65,17 @@
    "ts": 1798627923.0,
    "source": "Yahoo!ニュース 国際",
    "summary": ""
-  },
-  {
-   "title": "米がキューバに追加攻撃警告 報道",
-   "link": "https://news.yahoo.co.jp/pickup/6608180?source=rss",
-   "region": "world",
-   "ts": 1798614437.0,
-   "source": "Yahoo!ニュース 国際",
-   "summary": ""
-  },
-  {
-   "title": "スパイ同義に指定 故郷露に帰れず",
-   "link": "https://news.yahoo.co.jp/pickup/6608155?source=rss",
-   "region": "world",
-   "ts": 1798602475.0,
-   "source": "Yahoo!ニュース 国際",
-   "summary": ""
   }
  ],
  "economy": [
+  {
+   "title": "年末年始に見たい《配信作品》アマプラの嵐ドキュメンタリーや､ネトフリのクドカン×役所広司など見どころ紹介 | ライフ | 東洋経済オンライン",
+   "link": "https://toyokeizai.net/articles/-/967467?utm_source=rss&utm_medium=http&utm_campaign=link_back",
+   "region": "biz",
+   "ts": 1798668900.0,
+   "source": "東洋経済オンライン",
+   "summary": "ネトフリやアマプラなど､この年末年始におすすめの配信作品を紹介します。"
+  },
   {
    "title": "「逆輸入車」が過去最多 品質向上",
    "link": "https://news.yahoo.co.jp/pickup/6608238?source=rss",
@@ -93,12 +85,12 @@
    "summary": ""
   },
   {
-   "title": "【大手自動車メーカーが中国で大苦戦】／「日本車の牙城」東南アジアでもシェア低下／HV需要高まる北米が頼みの綱／BYDは10年で世界4位に浮上？／トヨタ、ホンダ、日産の「最大のリスク」 | ビジネス | 東洋経済オンライン",
-   "link": "https://toyokeizai.net/articles/-/968754?utm_source=rss&utm_medium=http&utm_campaign=link_back",
+   "title": "｢障害の受容なんて､できるはずない｣31歳で突然倒れ半身麻痺に…復職･結婚しても続く苦悩､それでも見つけた\"帰る場所\"  | ライフ | 東洋経済オンライン",
+   "link": "https://toyokeizai.net/articles/-/968371?utm_source=rss&utm_medium=http&utm_campaign=link_back",
    "region": "biz",
-   "ts": 1798624800.0,
+   "ts": 1798668000.0,
    "source": "東洋経済オンライン",
-   "summary": "2027年は日本車と中国車のシェア争いが、世界各地で一段と厳しさを増しそうだ。国内の年間販売台数2000万台超と、世界最大の自動車市場である中国。日本車メーカーにとっても最重要地域の1つだが、近年は…"
+   "summary": "大宮の自宅から渋谷の会社まで､42.195kmを歩く――。31歳で脳出血を発症し､左半身に麻痺が残った営業マンの御池優さんは､退院後､そんな計画を立てた。欲しかったのは､｢何かをやりきった｣という実…"
   },
   {
    "title": "チケ転売百枚超 メールで日常一変",
@@ -109,12 +101,12 @@
    "summary": ""
   },
   {
-   "title": "【2027年の日本株】武者氏が断言！AIバブル“崩壊論”は「ウソ」／キオクシアは「高値を早晩超えていく」／激変する世界秩序「米中ロ会談」の意味／高市政権の積極財政「財源批判」は的外れ？ | ビジネス | 東洋経済オンライン",
-   "link": "https://toyokeizai.net/articles/-/968746?utm_source=rss&utm_medium=http&utm_campaign=link_back",
+   "title": "｢仕事しすぎかな｣時々あった目の奥の痛み…\"夜も土日も仕事だった\"31歳営業マンが突然倒れ半身麻痺に､退院後に見た地獄 | ライフ | 東洋経済オンライン",
+   "link": "https://toyokeizai.net/articles/-/968370?utm_source=rss&utm_medium=http&utm_campaign=link_back",
    "region": "biz",
-   "ts": 1798599600.0,
+   "ts": 1798668000.0,
    "source": "東洋経済オンライン",
-   "summary": "2026年の株式市場は日経平均が一時7万2000円台まで急騰したかと思えば、年末にかけては大きく調整。まさに激動の1年だった。直近では「AIバブルの崩壊」「米国覇権の揺らぎ」「高市政権の経済改革への…"
+   "summary": "｢僕､友達がいないんですよ｣。31歳で脳出血を発症し､左半身に麻痺が残った御池優さんは､冗談めかしてそう言った。営業マンらしくリハビリにも｢KPI｣を設定し､約6カ月で退院。だが､そこから待っていた…"
   },
   {
    "title": "三井住友FG 印大手銀の買収発表",
@@ -125,12 +117,12 @@
    "summary": ""
   },
   {
-   "title": "｢失敗したらどうしよう｣とためらう人に教えたい…あなたが｢失敗｣と呼ぶ出来事を､科学者はいったい何と呼ぶのかを | ライフ | 東洋経済オンライン",
-   "link": "https://toyokeizai.net/articles/-/967048?utm_source=rss&utm_medium=http&utm_campaign=link_back",
+   "title": "3位は｢1日2時間営業｣の行列店､2位は｢店主1人｣の新店､では1位は…ラーメンライターが選ぶ《2026年ベスト10》 | ライフ | 東洋経済オンライン",
+   "link": "https://toyokeizai.net/articles/-/968380?utm_source=rss&utm_medium=http&utm_campaign=link_back",
    "region": "biz",
-   "ts": 1798599600.0,
+   "ts": 1798667100.0,
    "source": "東洋経済オンライン",
-   "summary": "｢失敗したらどうするのか？｣そんな問いに悩むあなたへ。実は失敗と呼ぶか､実験と呼ぶかで人生は大きく変わります。情報に価値が生まれるのは､自ら動き､経験を積んだ時だけ。あなたの一歩が､他の誰とも違う経…"
+   "summary": "2026年､食べ歩きの達人が初訪問で選んだラーメンの名店ベスト10を発表！話題の新店から復活の老舗､唯一無二の一杯まで､感動と驚きに満ちた味の記録を徹底レビューします。"
   },
   {
    "title": "日本郵政 楽天G株で718億円損失",
@@ -141,12 +133,12 @@
    "summary": ""
   },
   {
-   "title": "体力の衰え､AIへの苦手意識､迫る役職定年…先が見えた50代ベテラン社員が､今後も戦力であり続けるための\"5つの視点\" | ライフ | 東洋経済オンライン",
-   "link": "https://toyokeizai.net/articles/-/967630?utm_source=rss&utm_medium=http&utm_campaign=link_back",
+   "title": "｢お菓子爆食でも体重16キロ減｣｢やたら喉が渇く｣ノンフィクション作家が綴る\"診断まで気付かなかった\"糖尿病の初期症状 | ライフ | 東洋経済オンライン",
+   "link": "https://toyokeizai.net/articles/-/967284?utm_source=rss&utm_medium=http&utm_campaign=link_back",
    "region": "biz",
-   "ts": 1798596000.0,
+   "ts": 1798666200.0,
    "source": "東洋経済オンライン",
-   "summary": "長年培った勘や判断力は､自分の頭の中にとどまったまま､若手にもAIにも引き継がれていない……。そんな50代のベテラン社員が､年齢や体の変化に合わせて形を変えながら､力を発揮し続けるための視点とは――。"
+   "summary": "ノンフィクション作家･山田清機の新著『明るいトーニョー生活』は､突然の｢超高血糖｣宣告から始まる。糖尿病と向き合う､切なくもユーモラスな日常とは――。"
   },
   {
    "title": "グッチの社内会議流出 反発広がる",
@@ -155,14 +147,6 @@
    "ts": 1798624481.0,
    "source": "Yahoo!ニュース 経済",
    "summary": ""
-  },
-  {
-   "title": "無趣味な50代が休日を持て余す本当の原因…｢フィギュア大人買い｣や｢昆虫採集｣で人生を謳歌できる納得すぎるワケ（再配信） | ライフ | 東洋経済オンライン",
-   "link": "https://toyokeizai.net/articles/-/967686?utm_source=rss&utm_medium=http&utm_campaign=link_back",
-   "region": "biz",
-   "ts": 1798592400.0,
-   "source": "東洋経済オンライン",
-   "summary": "働き方改革で残業が減り､自由な時間が増えても､｢やりたいことがない｣と休日を持て余す人は少なくありません。日本人に無趣味な人が多い背景には､趣味に対するある\"思い込み\"があるそう。人生を謳歌している…"
   }
  ],
  "ai": [
@@ -183,12 +167,36 @@
    "summary": "「診断スキル解剖」シリーズでは、公開されているセキュリティ診断用のスキルやプロンプトの中身を読んで、どういう設計になっているのかを解説します。Strix解剖のその2です（全4本）。読んだのは、リポジトリのコミット 352d8daです。 その1では、Strix の診断エンジンが「指揮役のルートエージェントが、専門の子エージェントを次々に作って、候補を検証してから報告させる」仕組みであることを見ました"
   },
   {
-   "title": "話題のローカルLLM 3つをRTX 5090で実測|Qwen4・Muse Glimmer 1.5・LLM-jp-4.2、標準を奪ったのは1つだけ",
-   "link": "https://qiita.com/secure-auto-lab/items/897615942bb35231017d",
+   "title": "Muse-Glimmer-1.5-30B を 6.61GB にした Ora の 1.9bpw 版を、本番の 3.0bpw と比べて読んだ",
+   "link": "https://qiita.com/nakanokensetsu/items/9c9702de206d084afd2b",
    "region": "ai",
-   "ts": 1798648633.0,
+   "ts": 1798668611.0,
    "source": "Qiita LLM",
-   "summary": "話題のローカルLLM 3つをRTX 5090で実測|Qwen4・Muse Glimmer 1.5・LLM-jp-4.2、標準を奪ったのは1つだけ\n\n💡 実践Tips:思考モデルの出力を自動で採点する\nLLM の出力を自動で採点するときにハマった点と、直し方をまとめます。P..."
+   "summary": "自分が本番で動かしている Muse-Glimmer-1.5-30B に、平均 1.9bpw まで縮めた重みが出ました。Ora Computing が12月30日(UTC)に Hugging Face で公開したもので、言語モデル部分は bf16 の 55.71GB から 6..."
+  },
+  {
+   "title": "書面の保証なしでCodexに秘密資料を読ませ、保護命令違反：米連邦地裁の決定の要点と、退けられた請求",
+   "link": "https://qiita.com/quotidia/items/a295d533e5c8101b1b08",
+   "region": "ai",
+   "ts": 1798664476.0,
+   "source": "Qiita ChatGPT",
+   "summary": "本記事は筆者が運営する AI Quotidia の海外ニュース解説記事です。\n\n米国のカンザス連邦地裁は2026年12月2日(水)、Airbnb(宿泊先の仲介サービスを運営する米国の会社)との裁判で相手の秘密資料をAIに読ませた男性について、裁判所の命令への違反を認め、A..."
+  },
+  {
+   "title": "MCP サーバーのツールを Web ページから直接呼んで、求人検索フォームを作った",
+   "link": "https://zenn.dev/daydreamer/articles/mcp-tools-call-from-web-page",
+   "region": "ai",
+   "ts": 1798648293.0,
+   "source": "Zenn Claude",
+   "summary": "jobContext は、日本で仕事を探す人が Claude などの AI アシスタントにつないで使う、求人の情報源（MCP サーバー）です。個人で運営している公開ベータ版で、現在は無料、会員登録も履歴書もいりません。約15万4,000件の求人（2026年12月24日時点）を、ふだんの言葉で探せます。 AI アシスタントにつなぐ前に中身を試せるように、紹介ページ（ ）に検索フォームを置きました。こ"
+  },
+  {
+   "title": "LLMエージェントに学習なしで別のモデルの重みを直接いじらせてみた(AWE-bench T1を試す)",
+   "link": "https://zenn.dev/matsushima_a/articles/day-091-llm-agent-edits-model-weights",
+   "region": "ai",
+   "ts": 1798639856.0,
+   "source": "Zenn LLM",
+   "summary": "AWE-benchという、LLMエージェントに勾配学習を一切使わせず、別のモデルの重みテンソルを直接編集させて不具合を直せるかを測るベンチマークの論文(arXiv:2612.06726)を見つけた。 公式の実行基盤(GPUホストへのSSH、ベンダー製エージェントCLI)はこのRoutine環境では動かせないため、公式ルール(勾配・最適化禁止、重み編集のみ、フォワードパス予算)だけを自前のスクリプト"
   },
   {
    "title": "無料でGemini NotebookLM風のノート環境を好きなAIモデルでローカルに構築できるオープンソースツール「Open Notebook」",
@@ -197,30 +205,6 @@
    "ts": 1798639200.0,
    "source": "GIGAZINE",
    "summary": "2026年7月に「Gemini Notebook」に改名されたGoogleの「NotebookLM」は資料の要約やポッドキャスト生成に便利ですが、クラウド上でのみ動作するためローカル環境で好きなAIモデルと組み合わせて使えません。そこで自前のPCやサーバー上で動かせるセルフホスト型で、手元の端末で大規模言語モデルを実行できるOllamaなど20以上のAIプロバイダーに対応した無料のオープンソース代"
-  },
-  {
-   "title": "ローカル LLM を指揮官の席に座らせる：戦術ゲーム ECHELON で、人間と同じ情報と同じ命令だけを渡す作り",
-   "link": "https://zenn.dev/ikokeba/articles/echelon-local-llm-commander-seat",
-   "region": "ai",
-   "ts": 1798624805.0,
-   "source": "Zenn LLM",
-   "summary": "前回の記事では X に動画を投稿できなかった話を書きました。今回は個人開発している戦術ゲーム ECHELON に戻り、ローカルの LLM に指揮官の席を1つ受け持たせる仕組みを書きます。 ECHELON は歩兵の部隊を上から見下ろして指揮するブラウザゲームです。中隊長から兵士1人まで、好きな階層の席に座れます。席ごとに見える情報が違うことは「座る席で、見える戦場を変える」に書きました。その席に、人"
-  },
-  {
-   "title": "Codex Cloud から Claude Code を実行して、議論やコードレビューを依頼する方法",
-   "link": "https://qiita.com/manabian/items/f407a8364f552bc5c4af",
-   "region": "ai",
-   "ts": 1798619486.0,
-   "source": "Qiita ChatGPT",
-   "summary": "概要\nこの記事では、Codex Cloud の実行環境に Claude Code をインストールし、Codex から Claude Code にコードレビューを依頼する手順を紹介します。\nたとえば、Codex のチャットで次のように依頼します。\n\n作成した SQL を C..."
-  },
-  {
-   "title": "Claude Code・CursorのMCPエージェントがAI動画API予算を溶かすのを防ぐ実践ガイド【上限ガードレール設計】",
-   "link": "https://zenn.dev/cnych/articles/de69c6e202fa82",
-   "region": "ai",
-   "ts": 1798616837.0,
-   "source": "Zenn Claude",
-   "summary": "エージェント用シェルやCIスクリプトに次のハード上限付きCLIコマンドを1行仕込むだけで、リアルタイム見積もりが $1.50 を超えた場合（または非対話環境で --max-cost 未指定の場合）に、1セントも課金される前に 終了コード 6 で即座に実行を中断できます。 また、CLIではなく Claude Code・Cursor・Claude Desktop 上で Remote MCP を使ってい"
   },
   {
    "title": "ChatGPTに引用されるサイトの3つの特徴",
@@ -249,6 +233,30 @@
  ],
  "music": [
   {
+   "title": "サブスク時代のNHK紅白歌合戦！Adoもミセスもピンク・レディーも小林旭も、ぜーんぶ今の歌 - Re:minder",
+   "link": "https://news.google.com/rss/articles/CBMiRkFVX3lxTE8xS0Y0Z202U3FLMFQ1ek8tWS16S1NJYUhIXzhOZHAyZWVFcE1HXzdlWmdrNFBqaGNsRWlEUzhYLVFWY0x1SVE?oc=5",
+   "region": "music",
+   "ts": 1798664669.0,
+   "source": "Re:minder",
+   "summary": "サブスク時代のNHK紅白歌合戦！Adoもミセスもピンク・レディーも小林旭も、ぜーんぶ今の歌  Re:minder",
+   "artist": [
+    "Ado"
+   ],
+   "new": true
+  },
+  {
+   "title": "藤井 風（Fujii Kaze）、東京ドーム2Daysのチケット直前先着販売が急きょ決定 機材席開放につき - 山陽新聞",
+   "link": "https://news.google.com/rss/articles/CBMic0FVX3lxTE02Y3VJRXhHLWRaTjdrNldHWVR2TEpDMXRadWptVWx3UmZiNGhFWXBOYVdCb1pjNTBCaldtZUVwdVRYMllhWXA3cGZ1MnZHSUp5UnhTOVlPTmpoZ0F6cEpIS1VxOGFUUFRtVElBaUpoYk1GbzQ?oc=5",
+   "region": "music",
+   "ts": 1798650417.0,
+   "source": "山陽新聞",
+   "summary": "藤井 風（Fujii Kaze）、東京ドーム2Daysのチケット直前先着販売が急きょ決定 機材席開放につき  山陽新聞",
+   "artist": [
+    "藤井風"
+   ],
+   "new": true
+  },
+  {
    "title": "film A moment (live ver.) -TK from 凛として時雨- Guitar Cover - YouTube",
    "link": "https://news.google.com/rss/articles/CBMiXEFVX3lxTE44eDc0a3pVUjgwWUVoUVd0UjJIQ1VTVE5FRUpWZkNWN0F6bzV5SVJnV2ZMNlJrbUhhM3p6UWR2MkpKdW9BcThUMGdUSkhmMVlSV3hibERSdkhKWE9C?oc=5",
    "region": "music",
@@ -258,31 +266,7 @@
    "artist": [
     "凛として時雨"
    ],
-   "new": true
-  },
-  {
-   "title": "milet、Ado、FUNKY MONKEY BΛBY'S 注目のNew Songをピックアップ ―USENディレクターズ・チョイス - USENの音楽情報サイト",
-   "link": "https://news.google.com/rss/articles/CBMihAFBVV95cUxOZTN5UU1iM21rRm90WnBWOTdtX1QzVXpGRWlRdjN0dElfQlRMLUhjeV90cUZfR3poV01UWWw0V3V1dldNRk83dDg3dTFlcEk2OW00eFJpcW83UnlLd01tc3hxNUw4TEpJTmZYY01fZFJ4NktNQWtONk9BQXFHZldvVmZmaDQ?oc=5",
-   "region": "music",
-   "ts": 1798609633.0,
-   "source": "USENの音楽情報サイト",
-   "summary": "milet、Ado、FUNKY MONKEY BΛBY'S 注目のNew Songをピックアップ ―USENディレクターズ・チョイス  USENの音楽情報サイト",
-   "artist": [
-    "Ado"
-   ],
-   "new": true
-  },
-  {
-   "title": "「藤井風にお兄さんいたんだ！」杏里と紅白出演の兄・藤井空、楽器を持つ姿に「ご兄弟でお顔が…」「初めてみた 」驚きの声 - 西スポWEB OTTO!",
-   "link": "https://news.google.com/rss/articles/CBMihwFBVV95cUxORWowZnYwVUtNMGhvMVowSlJ3bGxRSGE1R3JHbmdsTHpKbVNTWmF4ZlpPUkR5VUlQOEpudExhQUxXZXdjT3BrS0Q4NF9BakxjcEFTc1lMRHlxb1JPMzE1Tm16TUhXOE9VaV84RlVSNndJdXFfMi1WYm9qdEo5dUVGaHgxUGdTRUk?oc=5",
-   "region": "music",
-   "ts": 1798609139.0,
-   "source": "西スポWEB OTTO!",
-   "summary": "「藤井風にお兄さんいたんだ！」杏里と紅白出演の兄・藤井空、楽器を持つ姿に「ご兄弟でお顔が…」「初めてみた 」驚きの声  西スポWEB OTTO!",
-   "artist": [
-    "藤井風"
-   ],
-   "new": true
+   "new": false
   },
   {
    "title": "ビリー・アイリッシュとアデルの映画デビュー作は2027年の映画祭へ？ ペドロ・パスカル主演『De Noche』も - Martin Cid Magazine",
@@ -294,7 +278,7 @@
    "artist": [
     "ビリー・アイリッシュ"
    ],
-   "new": true
+   "new": false
   },
   {
    "title": "BUCK-TICK TOUR 2007 天使のリボルバー セットリストまとめ - もとりょこblog -",
@@ -306,7 +290,7 @@
    "artist": [
     "BUCK-TICK"
    ],
-   "new": true
+   "new": false
   },
   {
    "title": "ピャビョーク山で作家のナム・カオとトー・ホアイにタイ語を教えた教師の物語。 - Vietnam.vn",
@@ -317,6 +301,30 @@
    "summary": "ピャビョーク山で作家のナム・カオとトー・ホアイにタイ語を教えた教師の物語。  Vietnam.vn",
    "artist": [
     "ビョーク"
+   ],
+   "new": false
+  },
+  {
+   "title": "milet、Ado、FUNKY MONKEY BΛBY'S 注目のNew Songをピックアップ ―USENディレクターズ・チョイス - USENの音楽情報サイト",
+   "link": "https://news.google.com/rss/articles/CBMihAFBVV95cUxOZTN5UU1iM21rRm90WnBWOTdtX1QzVXpGRWlRdjN0dElfQlRMLUhjeV90cUZfR3poV01UWWw0V3V1dldNRk83dDg3dTFlcEk2OW00eFJpcW83UnlLd01tc3hxNUw4TEpJTmZYY01fZFJ4NktNQWtONk9BQXFHZldvVmZmaDQ?oc=5",
+   "region": "music",
+   "ts": 1798609633.0,
+   "source": "USENの音楽情報サイト",
+   "summary": "milet、Ado、FUNKY MONKEY BΛBY'S 注目のNew Songをピックアップ ―USENディレクターズ・チョイス  USENの音楽情報サイト",
+   "artist": [
+    "Ado"
+   ],
+   "new": false
+  },
+  {
+   "title": "Mrs. GREEN APPLE「プロジェクト4」、「ストリーミング急上昇」1位 BIGBANG、藤井 風もランクイン【オリコンランキング】 - 山陽新聞",
+   "link": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE12eFRocVQ1bUVWMW1Za3llV2w3dWRoUzViSW9sRWhkMXhFOWg0UjN1SkctelVBYjZkZnBnTkxhTVQxQkYwRklENjNUUllnNXJocXc?oc=5",
+   "region": "music",
+   "ts": 1798649417.0,
+   "source": "山陽新聞",
+   "summary": "Mrs. GREEN APPLE「プロジェクト4」、「ストリーミング急上昇」1位 BIGBANG、藤井 風もランクイン【オリコンランキング】  山陽新聞",
+   "artist": [
+    "藤井風"
    ],
    "new": true
   },
@@ -330,31 +338,7 @@
    "artist": [
     "凛として時雨"
    ],
-   "new": true
-  },
-  {
-   "title": "Adoの新曲「ありがとう青春」が今日好き新作シドニー編の主題歌に - Excite エキサイト",
-   "link": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE5LSmgzNWVaVVNMbThBeHZNdXUxVjFEc25KeHhpY2VyaTM2T25Wakl3ZUFZeVhFMTVGRVRSRndEZWJ2OFA1c2RZMFBoM3doZURLTUJzUFFqRXVTMGpORm95eFA5RkFndw?oc=5",
-   "region": "music",
-   "ts": 1798588740.0,
-   "source": "Excite エキサイト",
-   "summary": "Adoの新曲「ありがとう青春」が今日好き新作シドニー編の主題歌に  Excite エキサイト",
-   "artist": [
-    "Ado"
-   ],
-   "new": true
-  },
-  {
-   "title": "『レコ大』『紅白』、米津＆藤井風が不在でも“問題なし”な理由 - 現代ビジネス",
-   "link": "https://news.google.com/rss/articles/CBMiWEFVX3lxTE0wTTF1RXRMLVZzeGp5MXZ0ZWpHMVZwZlEwbVIyNTVTSThOWV9RZ3B2NXVtWnB4aGJTQ1ZTT00xdGdGZzlZcUV1aXVheF9PWjZIQk0zY2lOSnM?oc=5",
-   "region": "music",
-   "ts": 1798597769.0,
-   "source": "現代ビジネス",
-   "summary": "『レコ大』『紅白』、米津＆藤井風が不在でも“問題なし”な理由  現代ビジネス",
-   "artist": [
-    "藤井風"
-   ],
-   "new": true
+   "new": false
   },
   {
    "title": "BUCK-TICK TOUR PARADE 2007 セットリストまとめ - もとりょこblog -",
@@ -366,7 +350,7 @@
    "artist": [
     "BUCK-TICK"
    ],
-   "new": true
+   "new": false
   }
  ]
 }

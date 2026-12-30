@@ -6,261 +6,367 @@
    "text": "雨",
    "hi": 10,
    "lo": 2,
-   "pop": 78
+   "pop": 82
   },
   {
    "city": "千葉県(千葉市)",
    "icon": "🌧️",
    "text": "雨",
-   "hi": 11,
+   "hi": 9,
    "lo": 4,
-   "pop": 86
+   "pop": 90
   }
  ],
  "news": [
   {
-   "title": "「米国の忍耐には限界ある」　トランプ氏、キューバ攻撃を正当化",
-   "link": "https://mainichi.jp/articles/20261230/k00/00m/030/226000c",
-   "source": "毎日新聞",
+   "title": "RIZIN 公開計量で大幅超過相次ぐ",
+   "link": "https://news.yahoo.co.jp/pickup/6608246?source=rss",
    "region": "jp",
-   "ts": 1798623130.0,
-   "summary": ""
-  },
-  {
-   "title": "「走れない上級生はダメだ」　名城大を今季2冠に導いた、主将の力走",
-   "link": "http://www.asahi.com/articles/ASVDZ2Q9RVDZUTQP001M.html?ref=rss",
-   "source": "朝日新聞",
-   "region": "jp",
-   "ts": 1798622642.0,
-   "summary": ""
-  },
-  {
-   "title": "住宅ローン10年固定 3行金利下げ",
-   "link": "https://news.yahoo.co.jp/pickup/6608203?source=rss",
+   "ts": 1798642462.0,
    "source": "Yahoo!ニュース 主要",
-   "region": "jp",
-   "ts": 1798622490.0,
    "summary": ""
   },
   {
-   "title": "絶えない事故やトラブル　街の安全、人々の安心守る巡査長24時",
-   "link": "https://mainichi.jp/articles/20261226/k00/00m/310/257000c",
+   "title": "NHK紅白歌合戦　特別企画に玉置浩二さん、吉田拓郎さんも出場",
+   "link": "https://mainichi.jp/articles/20261230/k00/00m/200/246000c",
+   "region": "jp",
+   "ts": 1798637837.0,
    "source": "毎日新聞",
-   "region": "jp",
-   "ts": 1798622863.0,
    "summary": ""
   },
   {
-   "title": "大手5行、住宅ローン変動金利据え置き　一部は4月に大幅引き上げも",
-   "link": "http://www.asahi.com/articles/ASVDZ2TC0VDZULFA007M.html?ref=rss",
+   "title": "レコード大賞、ミセスが史上初の4年連続受賞　最優秀新人賞はモナキ",
+   "link": "http://www.asahi.com/articles/ASVDZ4CX5VDZUCVL02PM.html?ref=rss",
+   "region": "jp",
+   "ts": 1798637400.0,
    "source": "朝日新聞",
-   "region": "jp",
-   "ts": 1798622055.0,
    "summary": ""
   },
   {
-   "title": "米の攻撃 キューバ住民が不安語る",
-   "link": "https://news.yahoo.co.jp/pickup/6608157?source=rss",
-   "source": "Yahoo!ニュース 国際",
+   "title": "緑地に無断でドッグラン整備 苦情",
+   "link": "https://news.yahoo.co.jp/pickup/6608242?source=rss",
+   "region": "jp",
+   "ts": 1798639848.0,
+   "source": "Yahoo!ニュース 主要",
+   "summary": ""
+  },
+  {
+   "title": "「米国の忍耐には限界ある」トランプ氏、協議は「順調」とも主張",
+   "link": "https://mainichi.jp/articles/20261230/k00/00m/030/226000c",
+   "region": "jp",
+   "ts": 1798636365.0,
+   "source": "毎日新聞",
+   "summary": ""
+  },
+  {
+   "title": "キューバ攻撃制限 米下院採決調整",
+   "link": "https://news.yahoo.co.jp/pickup/6608215?source=rss",
    "region": "world",
-   "ts": 1798604136.0,
+   "ts": 1798627923.0,
+   "source": "Yahoo!ニュース 国際",
+   "summary": ""
+  },
+  {
+   "title": "米がキューバに追加攻撃警告 報道",
+   "link": "https://news.yahoo.co.jp/pickup/6608180?source=rss",
+   "region": "world",
+   "ts": 1798614437.0,
+   "source": "Yahoo!ニュース 国際",
    "summary": ""
   },
   {
    "title": "スパイ同義に指定 故郷露に帰れず",
    "link": "https://news.yahoo.co.jp/pickup/6608155?source=rss",
-   "source": "Yahoo!ニュース 国際",
    "region": "world",
    "ts": 1798602475.0,
-   "summary": ""
-  },
-  {
-   "title": "米国民58%キューバ攻撃反対 米紙",
-   "link": "https://news.yahoo.co.jp/pickup/6608134?source=rss",
    "source": "Yahoo!ニュース 国際",
-   "region": "world",
-   "ts": 1798592030.0,
-   "summary": ""
-  },
-  {
-   "title": "中国海警船 一部を南シナ海に融通",
-   "link": "https://news.yahoo.co.jp/pickup/6608130?source=rss",
-   "source": "Yahoo!ニュース 国際",
-   "region": "world",
-   "ts": 1798589337.0,
-   "summary": ""
-  },
-  {
-   "title": "正恩氏 トランプ氏に今も良い感情",
-   "link": "https://news.yahoo.co.jp/pickup/6608127?source=rss",
-   "source": "Yahoo!ニュース 国際",
-   "region": "world",
-   "ts": 1798588944.0,
    "summary": ""
   }
  ],
  "economy": [
   {
-   "title": "東北新幹線 全線で運転を再開",
-   "link": "https://news.yahoo.co.jp/pickup/6608198?source=rss",
-   "source": "Yahoo!ニュース 経済",
+   "title": "「逆輸入車」が過去最多 品質向上",
+   "link": "https://news.yahoo.co.jp/pickup/6608238?source=rss",
    "region": "biz",
-   "ts": 1798620980.0,
+   "ts": 1798637591.0,
+   "source": "Yahoo!ニュース 経済",
+   "summary": ""
+  },
+  {
+   "title": "【大手自動車メーカーが中国で大苦戦】／「日本車の牙城」東南アジアでもシェア低下／HV需要高まる北米が頼みの綱／BYDは10年で世界4位に浮上？／トヨタ、ホンダ、日産の「最大のリスク」 | ビジネス | 東洋経済オンライン",
+   "link": "https://toyokeizai.net/articles/-/968754?utm_source=rss&utm_medium=http&utm_campaign=link_back",
+   "region": "biz",
+   "ts": 1798624800.0,
+   "source": "東洋経済オンライン",
+   "summary": "2027年は日本車と中国車のシェア争いが、世界各地で一段と厳しさを増しそうだ。国内の年間販売台数2000万台超と、世界最大の自動車市場である中国。日本車メーカーにとっても最重要地域の1つだが、近年は…"
+  },
+  {
+   "title": "チケ転売百枚超 メールで日常一変",
+   "link": "https://news.yahoo.co.jp/pickup/6608232?source=rss",
+   "region": "biz",
+   "ts": 1798634599.0,
+   "source": "Yahoo!ニュース 経済",
    "summary": ""
   },
   {
    "title": "【2027年の日本株】武者氏が断言！AIバブル“崩壊論”は「ウソ」／キオクシアは「高値を早晩超えていく」／激変する世界秩序「米中ロ会談」の意味／高市政権の積極財政「財源批判」は的外れ？ | ビジネス | 東洋経済オンライン",
    "link": "https://toyokeizai.net/articles/-/968746?utm_source=rss&utm_medium=http&utm_campaign=link_back",
-   "source": "東洋経済オンライン",
    "region": "biz",
    "ts": 1798599600.0,
+   "source": "東洋経済オンライン",
    "summary": "2026年の株式市場は日経平均が一時7万2000円台まで急騰したかと思えば、年末にかけては大きく調整。まさに激動の1年だった。直近では「AIバブルの崩壊」「米国覇権の揺らぎ」「高市政権の経済改革への…"
   },
   {
-   "title": "秋葉原のミルクスタンド 休業へ",
-   "link": "https://news.yahoo.co.jp/pickup/6608172?source=rss",
-   "source": "Yahoo!ニュース 経済",
+   "title": "三井住友FG 印大手銀の買収発表",
+   "link": "https://news.yahoo.co.jp/pickup/6608224?source=rss",
    "region": "biz",
-   "ts": 1798611429.0,
+   "ts": 1798631589.0,
+   "source": "Yahoo!ニュース 経済",
    "summary": ""
   },
   {
    "title": "｢失敗したらどうしよう｣とためらう人に教えたい…あなたが｢失敗｣と呼ぶ出来事を､科学者はいったい何と呼ぶのかを | ライフ | 東洋経済オンライン",
    "link": "https://toyokeizai.net/articles/-/967048?utm_source=rss&utm_medium=http&utm_campaign=link_back",
-   "source": "東洋経済オンライン",
    "region": "biz",
    "ts": 1798599600.0,
+   "source": "東洋経済オンライン",
    "summary": "｢失敗したらどうするのか？｣そんな問いに悩むあなたへ。実は失敗と呼ぶか､実験と呼ぶかで人生は大きく変わります。情報に価値が生まれるのは､自ら動き､経験を積んだ時だけ。あなたの一歩が､他の誰とも違う経…"
   },
   {
-   "title": "ピューロランドがV字回復 背景",
-   "link": "https://news.yahoo.co.jp/pickup/6608137?source=rss",
-   "source": "Yahoo!ニュース 経済",
+   "title": "日本郵政 楽天G株で718億円損失",
+   "link": "https://news.yahoo.co.jp/pickup/6608210?source=rss",
    "region": "biz",
-   "ts": 1798594085.0,
+   "ts": 1798625579.0,
+   "source": "Yahoo!ニュース 経済",
    "summary": ""
   },
   {
    "title": "体力の衰え､AIへの苦手意識､迫る役職定年…先が見えた50代ベテラン社員が､今後も戦力であり続けるための\"5つの視点\" | ライフ | 東洋経済オンライン",
    "link": "https://toyokeizai.net/articles/-/967630?utm_source=rss&utm_medium=http&utm_campaign=link_back",
-   "source": "東洋経済オンライン",
    "region": "biz",
    "ts": 1798596000.0,
+   "source": "東洋経済オンライン",
    "summary": "長年培った勘や判断力は､自分の頭の中にとどまったまま､若手にもAIにも引き継がれていない……。そんな50代のベテラン社員が､年齢や体の変化に合わせて形を変えながら､力を発揮し続けるための視点とは――。"
   },
   {
-   "title": "米当局 ドア巡りテスラ車調査拡大",
-   "link": "https://news.yahoo.co.jp/pickup/6608117?source=rss",
-   "source": "Yahoo!ニュース 経済",
+   "title": "グッチの社内会議流出 反発広がる",
+   "link": "https://news.yahoo.co.jp/pickup/6608208?source=rss",
    "region": "biz",
-   "ts": 1798585676.0,
+   "ts": 1798624481.0,
+   "source": "Yahoo!ニュース 経済",
    "summary": ""
   },
   {
    "title": "無趣味な50代が休日を持て余す本当の原因…｢フィギュア大人買い｣や｢昆虫採集｣で人生を謳歌できる納得すぎるワケ（再配信） | ライフ | 東洋経済オンライン",
    "link": "https://toyokeizai.net/articles/-/967686?utm_source=rss&utm_medium=http&utm_campaign=link_back",
-   "source": "東洋経済オンライン",
    "region": "biz",
    "ts": 1798592400.0,
+   "source": "東洋経済オンライン",
    "summary": "働き方改革で残業が減り､自由な時間が増えても､｢やりたいことがない｣と休日を持て余す人は少なくありません。日本人に無趣味な人が多い背景には､趣味に対するある\"思い込み\"があるそう。人生を謳歌している…"
-  },
-  {
-   "title": "「カラオケ＋α」業界で進む変化",
-   "link": "https://news.yahoo.co.jp/pickup/6608115?source=rss",
-   "source": "Yahoo!ニュース 経済",
-   "region": "biz",
-   "ts": 1798584607.0,
-   "summary": ""
-  },
-  {
-   "title": "店が次々と減る山奥なのに《限界集落のデパート》に世界中から客が来る…食堂も映画館もある｢謎の店｣が元気すぎるワケ（再配信） | ライフ | 東洋経済オンライン",
-   "link": "https://toyokeizai.net/articles/-/967660?utm_source=rss&utm_medium=http&utm_campaign=link_back",
-   "source": "東洋経済オンライン",
-   "region": "biz",
-   "ts": 1798592400.0,
-   "summary": "人口減少と高齢化の進む山奥の駅前に､地元にも観光客にも愛される｢限界集落のデパート｣と呼ばれるスーパーがあります。活気の秘密に迫りました。"
   }
  ],
  "ai": [
   {
    "title": "Claude Codeのキャッシュとはどういう仕組みなのか？",
    "link": "https://zenn.dev/pdfractal/articles/15379998fe4928",
-   "source": "Zenn Claude",
    "region": "ai",
    "ts": 1798607741.0,
+   "source": "Zenn Claude",
    "summary": "Claude Codeを利用していると、キャッシュによってトークン消費が抑えられるという説明を目にします。しかし、キャッシュには5分と1時間という二つのTTL（Time To Live：有効期間）があり、それぞれ料金も異なります。これだけを聞くと、利用者がプロンプトを送信するたびにTTLを選択するのか、Claude Codeが利用状況を分析して選択するのか、あるいはクラウド側が判断するのかが分かり"
   },
   {
    "title": "【診断スキル解剖 #2】AI ペンテストツール Strix の診断エンジンを読む（その2）起動から検出が始まるまで",
    "link": "https://zenn.dev/zuck3r/articles/9a88643f694845",
-   "source": "Zenn LLM",
    "region": "ai",
    "ts": 1798602541.0,
+   "source": "Zenn LLM",
    "summary": "「診断スキル解剖」シリーズでは、公開されているセキュリティ診断用のスキルやプロンプトの中身を読んで、どういう設計になっているのかを解説します。Strix解剖のその2です（全4本）。読んだのは、リポジトリのコミット 352d8daです。 その1では、Strix の診断エンジンが「指揮役のルートエージェントが、専門の子エージェントを次々に作って、候補を検証してから報告させる」仕組みであることを見ました"
   },
   {
-   "title": "長いスクショをClaudeに渡すと、文字は何pxになるのか",
-   "link": "https://zenn.dev/office_canard/articles/4f6429816b3988",
-   "source": "Zenn Claude",
+   "title": "話題のローカルLLM 3つをRTX 5090で実測|Qwen4・Muse Glimmer 1.5・LLM-jp-4.2、標準を奪ったのは1つだけ",
+   "link": "https://qiita.com/secure-auto-lab/items/897615942bb35231017d",
    "region": "ai",
-   "ts": 1798622860.0,
-   "summary": "縦に長いスクショをClaudeに渡すと、細かい文字を読み違えることがあります。原因の一つは、画像が読まれる前に縮小されることです。どこまで縮むのかを計算しました。 Anthropicの公式資料には、2つの上限が書かれています。 画像は28×28pxのマスに分けられ、1マスが1トークンです。どちらかの上限を超えると、縦横比を保ったまま、両方に収まる大きさまで縮みます。 縦長の画像では、先に長い辺の上"
-  },
-  {
-   "title": "Marlinの仕組み：ループ型LLMのKVメモリと中間状態の再利用",
-   "link": "https://qiita.com/sponge841841/items/43c0031e8517c268c181",
+   "ts": 1798648633.0,
    "source": "Qiita LLM",
-   "region": "ai",
-   "ts": 1798622182.0,
-   "summary": "個人開発しているもの\n日々の開発で得た知識を発信しながら、「あったら便利」「作ってみたい」と思ったアイデアを形にしています。\nこれまでに、グループ旅行アプリ Trip Supporter、スコア管理サービス PointPia、リアルタイム共有サービス JustNow など..."
+   "summary": "話題のローカルLLM 3つをRTX 5090で実測|Qwen4・Muse Glimmer 1.5・LLM-jp-4.2、標準を奪ったのは1つだけ\n\n💡 実践Tips:思考モデルの出力を自動で採点する\nLLM の出力を自動で採点するときにハマった点と、直し方をまとめます。P..."
   },
   {
-   "title": "Persistentエージェントのトークン破産を防ぐ：gpt-6.3-astra APIのキャッシュ試算と2行切替",
-   "link": "https://zenn.dev/beatapi/articles/beatapi-gpt-6-3-astra-persistent-agent-cache",
-   "source": "Zenn LLM",
+   "title": "無料でGemini NotebookLM風のノート環境を好きなAIモデルでローカルに構築できるオープンソースツール「Open Notebook」",
+   "link": "https://gigazine.net/news/20261230-open-notebook/",
    "region": "ai",
-   "ts": 1798619595.0,
-   "summary": "gpt-6.3-astra で 24時間 Persistent Mode や 音声・動画ネイティブ理解、Blender / Three.js 3Dレンダリング を自動ループで回せるようになり、応答速度も約25%速くなりました。 ただしエンジニア視点で一番怖いのは「一晩放置したらトークン代が想定の4倍になっていた」という事故です。この記事では、Prompt Caching 前提でのコスト構造と、Be"
+   "ts": 1798639200.0,
+   "source": "GIGAZINE",
+   "summary": "2026年7月に「Gemini Notebook」に改名されたGoogleの「NotebookLM」は資料の要約やポッドキャスト生成に便利ですが、クラウド上でのみ動作するためローカル環境で好きなAIモデルと組み合わせて使えません。そこで自前のPCやサーバー上で動かせるセルフホスト型で、手元の端末で大規模言語モデルを実行できるOllamaなど20以上のAIプロバイダーに対応した無料のオープンソース代"
+  },
+  {
+   "title": "ローカル LLM を指揮官の席に座らせる：戦術ゲーム ECHELON で、人間と同じ情報と同じ命令だけを渡す作り",
+   "link": "https://zenn.dev/ikokeba/articles/echelon-local-llm-commander-seat",
+   "region": "ai",
+   "ts": 1798624805.0,
+   "source": "Zenn LLM",
+   "summary": "前回の記事では X に動画を投稿できなかった話を書きました。今回は個人開発している戦術ゲーム ECHELON に戻り、ローカルの LLM に指揮官の席を1つ受け持たせる仕組みを書きます。 ECHELON は歩兵の部隊を上から見下ろして指揮するブラウザゲームです。中隊長から兵士1人まで、好きな階層の席に座れます。席ごとに見える情報が違うことは「座る席で、見える戦場を変える」に書きました。その席に、人"
   },
   {
    "title": "Codex Cloud から Claude Code を実行して、議論やコードレビューを依頼する方法",
    "link": "https://qiita.com/manabian/items/f407a8364f552bc5c4af",
-   "source": "Qiita ChatGPT",
    "region": "ai",
    "ts": 1798619486.0,
+   "source": "Qiita ChatGPT",
    "summary": "概要\nこの記事では、Codex Cloud の実行環境に Claude Code をインストールし、Codex から Claude Code にコードレビューを依頼する手順を紹介します。\nたとえば、Codex のチャットで次のように依頼します。\n\n作成した SQL を C..."
   },
   {
-   "title": "Googleが不正アクセスを受けて「Gemini 4 Hydrogen」と「Gemini 4 Carbon」のコードが流出",
-   "link": "https://gigazine.net/news/20261230-google-gemini-attack/",
-   "source": "GIGAZINE",
+   "title": "Claude Code・CursorのMCPエージェントがAI動画API予算を溶かすのを防ぐ実践ガイド【上限ガードレール設計】",
+   "link": "https://zenn.dev/cnych/articles/de69c6e202fa82",
    "region": "ai",
-   "ts": 1798616100.0,
-   "summary": "Googleが不正アクセスを受けてAIモデルの「Gemini 4 Hydrogen」と「Gemini 4 Carbon」のコードが流出したことが明らかになりました。続きを読む..."
+   "ts": 1798616837.0,
+   "source": "Zenn Claude",
+   "summary": "エージェント用シェルやCIスクリプトに次のハード上限付きCLIコマンドを1行仕込むだけで、リアルタイム見積もりが $1.50 を超えた場合（または非対話環境で --max-cost 未指定の場合）に、1セントも課金される前に 終了コード 6 で即座に実行を中断できます。 また、CLIではなく Claude Code・Cursor・Claude Desktop 上で Remote MCP を使ってい"
   },
   {
    "title": "ChatGPTに引用されるサイトの3つの特徴",
    "link": "https://zenn.dev/geocheck_tech/articles/geocheck-vol2",
-   "source": "Zenn ChatGPT",
    "region": "ai",
    "ts": 1798615468.0,
+   "source": "Zenn ChatGPT",
    "summary": "本記事は GEOcheck の転載です。 生成AIに引用されるサイトとされないサイトには、明確な違いがあります。GEOcheckの診断でも重点的にチェックしている、代表的な3つの特徴を紹介します。 生成AIは回答の信頼性を重視するため、著者・組織・公開日・更新日がはっきりしているページを好みます。逆に、著者不明・日付なしのページは「どこから来た情報か分からない」ため引用されにくくなります。 著者名"
   },
   {
    "title": "海賊版より厄介？　ファンがAIで先に作る“アニメの続き”に、業界はどう向き合うか",
    "link": "https://www.itmedia.co.jp/news/article/2612/30/2000004475/",
-   "source": "ITmedia NEWS",
    "region": "ai",
    "ts": 1798607568.0,
+   "source": "ITmedia NEWS",
    "summary": "まだアニメになっていない続きを、ファンがAIで先に映像にしてしまう。12月に波紋を広げたこの動きに、あるアニメ監督は「AIでアニメ化しないで欲しい」と訴え、ある原作者は、著作権者としてではなく個人としてと断ったうえで、涙が出てきたと明かした。取り締まるだけで、「早く続きが見たい」という思いは収まるのか。「鬼滅の刃」などを手掛かりに、ファンとつながり続ける方法を考える。"
   },
   {
    "title": "米Google、「Gemini 4」の2モデルでコード流出　クラウドテスト環境への不正侵入で",
    "link": "https://kn.itmedia.co.jp/kn/article/2612/30/2000004478/",
-   "source": "ITmedia AI+",
    "region": "ai",
    "ts": 1798588820.0,
+   "source": "ITmedia AI+",
    "summary": "米Googleは、AIモデル「Gemini 4 Hydrogen」と「Gemini 4 Carbon」に関するコードが外部に流出したことを公表した。独立したクラウドテスト環境への不正侵入が原因だという。"
+  }
+ ],
+ "music": [
+  {
+   "title": "film A moment (live ver.) -TK from 凛として時雨- Guitar Cover - YouTube",
+   "link": "https://news.google.com/rss/articles/CBMiXEFVX3lxTE44eDc0a3pVUjgwWUVoUVd0UjJIQ1VTVE5FRUpWZkNWN0F6bzV5SVJnV2ZMNlJrbUhhM3p6UWR2MkpKdW9BcThUMGdUSkhmMVlSV3hibERSdkhKWE9C?oc=5",
+   "region": "music",
+   "ts": 1798632021.0,
+   "source": "YouTube",
+   "summary": "film A moment (live ver.) -TK from 凛として時雨- Guitar Cover  YouTube",
+   "artist": [
+    "凛として時雨"
+   ],
+   "new": true
+  },
+  {
+   "title": "milet、Ado、FUNKY MONKEY BΛBY'S 注目のNew Songをピックアップ ―USENディレクターズ・チョイス - USENの音楽情報サイト",
+   "link": "https://news.google.com/rss/articles/CBMihAFBVV95cUxOZTN5UU1iM21rRm90WnBWOTdtX1QzVXpGRWlRdjN0dElfQlRMLUhjeV90cUZfR3poV01UWWw0V3V1dldNRk83dDg3dTFlcEk2OW00eFJpcW83UnlLd01tc3hxNUw4TEpJTmZYY01fZFJ4NktNQWtONk9BQXFHZldvVmZmaDQ?oc=5",
+   "region": "music",
+   "ts": 1798609633.0,
+   "source": "USENの音楽情報サイト",
+   "summary": "milet、Ado、FUNKY MONKEY BΛBY'S 注目のNew Songをピックアップ ―USENディレクターズ・チョイス  USENの音楽情報サイト",
+   "artist": [
+    "Ado"
+   ],
+   "new": true
+  },
+  {
+   "title": "「藤井風にお兄さんいたんだ！」杏里と紅白出演の兄・藤井空、楽器を持つ姿に「ご兄弟でお顔が…」「初めてみた 」驚きの声 - 西スポWEB OTTO!",
+   "link": "https://news.google.com/rss/articles/CBMihwFBVV95cUxORWowZnYwVUtNMGhvMVowSlJ3bGxRSGE1R3JHbmdsTHpKbVNTWmF4ZlpPUkR5VUlQOEpudExhQUxXZXdjT3BrS0Q4NF9BakxjcEFTc1lMRHlxb1JPMzE1Tm16TUhXOE9VaV84RlVSNndJdXFfMi1WYm9qdEo5dUVGaHgxUGdTRUk?oc=5",
+   "region": "music",
+   "ts": 1798609139.0,
+   "source": "西スポWEB OTTO!",
+   "summary": "「藤井風にお兄さんいたんだ！」杏里と紅白出演の兄・藤井空、楽器を持つ姿に「ご兄弟でお顔が…」「初めてみた 」驚きの声  西スポWEB OTTO!",
+   "artist": [
+    "藤井風"
+   ],
+   "new": true
+  },
+  {
+   "title": "ビリー・アイリッシュとアデルの映画デビュー作は2027年の映画祭へ？ ペドロ・パスカル主演『De Noche』も - Martin Cid Magazine",
+   "link": "https://news.google.com/rss/articles/CBMikgFBVV95cUxNMHlMaFdhZ3YtSGRhSzBfMEx1X04xS2dNWkRLZlJfTWRzQTBxVWhqMlYzT3V4ckdhSkVETUY3MkFwZ3UzMHMxQ18yRFZXSDFKc3hOem5MQUpRMFZtSTU3QWhxeXpxRVUtbFdjZWZaa1F6MTVRQ0EyYmI3T0J2VHo1aDlRR2JZSWZRMjZGUE02dF9BUQ?oc=5",
+   "region": "music",
+   "ts": 1798603200.0,
+   "source": "Martin Cid Magazine",
+   "summary": "ビリー・アイリッシュとアデルの映画デビュー作は2027年の映画祭へ？ ペドロ・パスカル主演『De Noche』も  Martin Cid Magazine",
+   "artist": [
+    "ビリー・アイリッシュ"
+   ],
+   "new": true
+  },
+  {
+   "title": "BUCK-TICK TOUR 2007 天使のリボルバー セットリストまとめ - もとりょこblog -",
+   "link": "https://news.google.com/rss/articles/CBMiSkFVX3lxTE81bmdmNjNYYkJ5Z2Y3cVFma1l5Z1dGQW1rcGFHWmVEa1haX0hzb2pwTk16ZTU2RnhpM0I3QVM2VElsem1tN0lLSE93?oc=5",
+   "region": "music",
+   "ts": 1798554812.0,
+   "source": "もとりょこblog -",
+   "summary": "BUCK-TICK TOUR 2007 天使のリボルバー セットリストまとめ  もとりょこblog -",
+   "artist": [
+    "BUCK-TICK"
+   ],
+   "new": true
+  },
+  {
+   "title": "ピャビョーク山で作家のナム・カオとトー・ホアイにタイ語を教えた教師の物語。 - Vietnam.vn",
+   "link": "https://news.google.com/rss/articles/CBMiogFBVV95cUxNWGxvNTVjeEo0TjRZTmJGUEw3M08xeU52SGVMbkdIaHhiREtQMnZnWFRlMlRtWXRNRWVOVlhrS0RKWmY5d0l6YW1ydzBZclJIX3pWVFU4UlhFbUNCUm1hUDBERXNMZEdNNmk3ajE0VFVZUldSZl9qakk5REg2OUpwMUZuWDhFV29ISHRNRGw2TFNONEwteUNtQ1c4VUZ6UDJhbFE?oc=5",
+   "region": "music",
+   "ts": 1798516627.0,
+   "source": "Vietnam.vn",
+   "summary": "ピャビョーク山で作家のナム・カオとトー・ホアイにタイ語を教えた教師の物語。  Vietnam.vn",
+   "artist": [
+    "ビョーク"
+   ],
+   "new": true
+  },
+  {
+   "title": "＜画像3 / 4＞凛として時雨TKが語る「本作りは自分の鳴らす音楽と近いものを感じた」 - ウォーカープラス",
+   "link": "https://news.google.com/rss/articles/CBMibkFVX3lxTE1DaGthQUViMFJjRjRDcjBWUDQyUnlieENEOHZYZ1VTVGU4RVRZSnFHTWM0NEdFQmxlbkkwR3RodkxUc2x6X3FwdEo5eEdrdHNwbDhnLUFZM1VsMTVxVm12Yng4RGJTSmNZcHlZenBn?oc=5",
+   "region": "music",
+   "ts": 1798540990.0,
+   "source": "ウォーカープラス",
+   "summary": "＜画像3 / 4＞凛として時雨TKが語る「本作りは自分の鳴らす音楽と近いものを感じた」  ウォーカープラス",
+   "artist": [
+    "凛として時雨"
+   ],
+   "new": true
+  },
+  {
+   "title": "Adoの新曲「ありがとう青春」が今日好き新作シドニー編の主題歌に - Excite エキサイト",
+   "link": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE5LSmgzNWVaVVNMbThBeHZNdXUxVjFEc25KeHhpY2VyaTM2T25Wakl3ZUFZeVhFMTVGRVRSRndEZWJ2OFA1c2RZMFBoM3doZURLTUJzUFFqRXVTMGpORm95eFA5RkFndw?oc=5",
+   "region": "music",
+   "ts": 1798588740.0,
+   "source": "Excite エキサイト",
+   "summary": "Adoの新曲「ありがとう青春」が今日好き新作シドニー編の主題歌に  Excite エキサイト",
+   "artist": [
+    "Ado"
+   ],
+   "new": true
+  },
+  {
+   "title": "『レコ大』『紅白』、米津＆藤井風が不在でも“問題なし”な理由 - 現代ビジネス",
+   "link": "https://news.google.com/rss/articles/CBMiWEFVX3lxTE0wTTF1RXRMLVZzeGp5MXZ0ZWpHMVZwZlEwbVIyNTVTSThOWV9RZ3B2NXVtWnB4aGJTQ1ZTT00xdGdGZzlZcUV1aXVheF9PWjZIQk0zY2lOSnM?oc=5",
+   "region": "music",
+   "ts": 1798597769.0,
+   "source": "現代ビジネス",
+   "summary": "『レコ大』『紅白』、米津＆藤井風が不在でも“問題なし”な理由  現代ビジネス",
+   "artist": [
+    "藤井風"
+   ],
+   "new": true
+  },
+  {
+   "title": "BUCK-TICK TOUR PARADE 2007 セットリストまとめ - もとりょこblog -",
+   "link": "https://news.google.com/rss/articles/CBMiSkFVX3lxTFBiUzlmd0loaklqWGZwYmFISW82OGxkTVJOeHJaTUU0bHZ4a2RvcnAwLThZYU1XMldvbWxsWGd4WWdnNk5sN0hnbVpn?oc=5",
+   "region": "music",
+   "ts": 1798554809.0,
+   "source": "もとりょこblog -",
+   "summary": "BUCK-TICK TOUR PARADE 2007 セットリストまとめ  もとりょこblog -",
+   "artist": [
+    "BUCK-TICK"
+   ],
+   "new": true
   }
  ]
 }

@@ -1,159 +1,184 @@
 {
- "weather": [],
- "news": [
+ "weather": [
   {
-   "title": "G松井監督 14年日本一なく危機的",
-   "link": "https://news.yahoo.co.jp/pickup/6608398?source=rss",
-   "region": "jp",
-   "ts": 1798755630.0,
-   "source": "Yahoo!ニュース 主要",
-   "summary": ""
+   "city": "東京",
+   "icon": "☀️",
+   "text": "快晴",
+   "hi": 9,
+   "lo": 0,
+   "pop": 0
   },
   {
-   "title": "竹久夢二をいやした会津の旅館　「憂いと戯れ」東山温泉での日々",
-   "link": "https://mainichi.jp/articles/20261226/k00/00m/310/061000c",
+   "city": "千葉県(千葉市)",
+   "icon": "☀️",
+   "text": "快晴",
+   "hi": 8,
+   "lo": 2,
+   "pop": 2
+  }
+ ],
+ "news": [
+  {
+   "title": "遺体は6歳～74歳の5人　身元判明　北海道の新聞販売店火災",
+   "link": "https://mainichi.jp/articles/20270101/k00/00m/040/128000c",
    "region": "jp",
-   "ts": 1798755311.0,
+   "ts": 1798796276.0,
    "source": "毎日新聞",
    "summary": ""
   },
   {
-   "title": "カジノ含むIR「初期投資額、もう膨らまない」運営会社トップが説明",
-   "link": "http://www.asahi.com/articles/ASVDT21Y6VDTPLFA007M.html?ref=rss",
+   "title": "妻との思い出つまった千枚田「心の支え」　能登地震、遺族代表が語る",
+   "link": "http://www.asahi.com/articles/ASVD01S36VD0PJLB00CM.html?ref=rss",
    "region": "jp",
-   "ts": 1798754400.0,
+   "ts": 1798795685.0,
    "source": "朝日新聞",
    "summary": ""
   },
   {
-   "title": "天皇陛下 希望を持って歩める年に",
-   "link": "https://news.yahoo.co.jp/pickup/6608397?source=rss",
+   "title": "ノンスタイル井上裕介 離婚を報告",
+   "link": "https://news.yahoo.co.jp/pickup/6608469?source=rss",
    "region": "jp",
-   "ts": 1798755507.0,
+   "ts": 1798795397.0,
    "source": "Yahoo!ニュース 主要",
    "summary": ""
   },
   {
-   "title": "北九弁の演技、力が宿った　俳優・光石研さんの転機と誇る街",
-   "link": "https://mainichi.jp/articles/20261226/k00/00m/310/123000c",
+   "title": "サンベルクス過去最高2位、吉田響不調も底力　ニューイヤー駅伝",
+   "link": "https://mainichi.jp/articles/20270101/k00/00m/050/126000c",
    "region": "jp",
-   "ts": 1798751715.0,
+   "ts": 1798795548.0,
    "source": "毎日新聞",
    "summary": ""
   },
   {
-   "title": "人の漢字は支え合う形 習氏が演説",
-   "link": "https://news.yahoo.co.jp/pickup/6608379?source=rss",
+   "title": "北海道岩内町の火災　遺体の身元判明　新聞販売所の家族5人",
+   "link": "http://www.asahi.com/articles/ASW112R26W11IIPE001M.html?ref=rss",
+   "region": "jp",
+   "ts": 1798792588.0,
+   "source": "朝日新聞",
+   "summary": ""
+  },
+  {
+   "title": "米 カナダ車関税35%に引き上げへ",
+   "link": "https://news.yahoo.co.jp/pickup/6608463?source=rss",
    "region": "world",
-   "ts": 1798726620.0,
+   "ts": 1798792058.0,
    "source": "Yahoo!ニュース 国際",
    "summary": ""
   },
   {
-   "title": "キューバ攻撃の根拠 証拠は乏しく",
-   "link": "https://news.yahoo.co.jp/pickup/6608377?source=rss",
+   "title": "台湾総統 対米関係は「盤石」強調",
+   "link": "https://news.yahoo.co.jp/pickup/6608438?source=rss",
    "region": "world",
-   "ts": 1798726023.0,
+   "ts": 1798777118.0,
    "source": "Yahoo!ニュース 国際",
    "summary": ""
   },
   {
-   "title": "カシミールで大規模雪崩 65人死亡",
-   "link": "https://news.yahoo.co.jp/pickup/6608378?source=rss",
+   "title": "米の再攻撃浮上に警告 イラン高官",
+   "link": "https://news.yahoo.co.jp/pickup/6608429?source=rss",
    "region": "world",
-   "ts": 1798725486.0,
+   "ts": 1798772349.0,
    "source": "Yahoo!ニュース 国際",
    "summary": ""
   },
   {
-   "title": "09年以降生まれにたばこ売らず 英",
-   "link": "https://news.yahoo.co.jp/pickup/6608332?source=rss",
+   "title": "習氏 新年演説で台湾側に呼びかけ",
+   "link": "https://news.yahoo.co.jp/pickup/6608420?source=rss",
    "region": "world",
-   "ts": 1798710475.0,
+   "ts": 1798767076.0,
+   "source": "Yahoo!ニュース 国際",
+   "summary": ""
+  },
+  {
+   "title": "フーシ派 紅海南部に機雷敷設か",
+   "link": "https://news.yahoo.co.jp/pickup/6608411?source=rss",
+   "region": "world",
+   "ts": 1798763316.0,
    "source": "Yahoo!ニュース 国際",
    "summary": ""
   }
  ],
  "economy": [
   {
-   "title": "｢寝ても疲れが取れない｣年末年始の正体。整体に通っても治らない首･肩こりの黒幕は｢あご｣にあった | ライフ | 東洋経済オンライン",
-   "link": "https://toyokeizai.net/articles/-/968392?utm_source=rss&utm_medium=http&utm_campaign=link_back",
+   "title": "まるで別班 ミシュラン調査員とは",
+   "link": "https://news.yahoo.co.jp/pickup/6608464?source=rss",
    "region": "biz",
-   "ts": 1798755300.0,
-   "source": "東洋経済オンライン",
-   "summary": "年末年始の長期休暇､しっかり寝たはずなのに疲れが取れない…そんな悩みに心当たりはありませんか？その原因は意外にも｢あご｣の過緊張かもしれません。休養のつもりが逆に疲れを溜め込むメカニズム､その解決策…"
-  },
-  {
-   "title": "国内向けインプレッサ 生産終了へ",
-   "link": "https://news.yahoo.co.jp/pickup/6608391?source=rss",
-   "region": "biz",
-   "ts": 1798731138.0,
+   "ts": 1798792511.0,
    "source": "Yahoo!ニュース 経済",
    "summary": ""
   },
   {
-   "title": "｢グランピング？｣\"インドア一家\"､人生初ロピアと忘れ物3回のドタバタ出発 漫画『小林一家と今日は｢おでかけ！｣』（1） | ライフ | 東洋経済オンライン",
-   "link": "https://toyokeizai.net/articles/-/967065?utm_source=rss&utm_medium=http&utm_campaign=link_back",
+   "title": "｢格付けチェック！｣がより楽しめる盆栽の目利き術 プロは\"鉢\"で価値を見る！時代劇でも間違い多発の《鉢の教養》 | ライフ | 東洋経済オンライン",
+   "link": "https://toyokeizai.net/articles/-/968233?utm_source=rss&utm_medium=http&utm_campaign=link_back",
    "region": "biz",
-   "ts": 1798754400.0,
+   "ts": 1798772400.0,
    "source": "東洋経済オンライン",
-   "summary": "5人家族と愛犬2匹の「小林一家」が、20年ぶりに家族旅行へ出かけることに！選んだ行き先は、インドア派の一家にとって初めてのグランピング。スーパーで迷子になるお父さん、忘れ物で3度目となる出発…"
+   "summary": "正月恒例の｢芸能人格付けチェック！｣でも出題されることのある盆栽。その評価には､樹だけでなく｢鉢｣との絶妙な相性が大きく影響します。歴史ある中国製や国内の名陶の鉢､そして組み合わせによる芸術的価値と…"
   },
   {
-   "title": "ケリングCEO謝罪 客への発言巡り",
-   "link": "https://news.yahoo.co.jp/pickup/6608331?source=rss",
+   "title": "経済3団体首脳 2027年の展望語る",
+   "link": "https://news.yahoo.co.jp/pickup/6608445?source=rss",
    "region": "biz",
-   "ts": 1798709674.0,
+   "ts": 1798780794.0,
    "source": "Yahoo!ニュース 経済",
    "summary": ""
   },
   {
-   "title": "東大生があえて試験前日に｢新しい参考書｣を開く納得の理由…103人調査でわかった試験前の過ごし方　復習ばかりは危険？ | ライフ | 東洋経済オンライン",
-   "link": "https://toyokeizai.net/articles/-/968045?utm_source=rss&utm_medium=http&utm_campaign=link_back",
+   "title": "｢相手に興味がなかった｣｢仕事内容よく知らない｣…980社･33.8万人の行動データから見えた｟ダメ社員｠卒業の習慣 | ライフ | 東洋経済オンライン",
+   "link": "https://toyokeizai.net/articles/-/967858?utm_source=rss&utm_medium=http&utm_campaign=link_back",
    "region": "biz",
-   "ts": 1798753500.0,
+   "ts": 1798768800.0,
    "source": "東洋経済オンライン",
-   "summary": "試験直前､どんな勉強法を選ぶべきか迷ったことはありませんか？東大生へのアンケートから､多くの受験生が｢復習｣を重視していることが明らかになりました。しかし､その復習法や新しい知識の取り入れ方には個性…"
+   "summary": "｢なぜエース社員は周囲から抜きん出た成果を上げられるのか？｣——その疑問を､980社･33.8万人の行動データをもとにリクエスト株式会社の甲畑智康氏が徹底解明します。エース社員に共通する習慣と､仕事…"
   },
   {
-   "title": "チョコ市場前半戦 2トップけん引",
-   "link": "https://news.yahoo.co.jp/pickup/6608309?source=rss",
+   "title": "年賀状の元日配達 3億通下回る",
+   "link": "https://news.yahoo.co.jp/pickup/6608418?source=rss",
    "region": "biz",
-   "ts": 1798702800.0,
+   "ts": 1798766661.0,
    "source": "Yahoo!ニュース 経済",
    "summary": ""
   },
   {
-   "title": "正月の帰省で9割以上の人が感じる｢親の老い｣…なぜ急に老けて見えるのか？ 一方､同居のきょうだいは気がつかないワケ | ライフ | 東洋経済オンライン",
-   "link": "https://toyokeizai.net/articles/-/968659?utm_source=rss&utm_medium=http&utm_campaign=link_back",
+   "title": "髙嶋ちさ子父･弘之さん（92歳）ダウン症の長女と囲む食卓…《週1でケンタ･脂身大好き》でも､｢週5出勤｣で超元気なワケ（再配信） | ライフ | 東洋経済オンライン",
+   "link": "https://toyokeizai.net/articles/-/967671?utm_source=rss&utm_medium=http&utm_campaign=link_back",
    "region": "biz",
-   "ts": 1798752600.0,
+   "ts": 1798765200.0,
    "source": "東洋経済オンライン",
-   "summary": "年末年始の帰省で久しぶりに親の顔を見た瞬間､｢急に老けた｣と感じた経験はありませんか？　実はその印象には科学的な理由が隠れています。なぜ毎日顔を合わせる家族は気付きにくく､離れて暮らす人ほど変化を強…"
+   "summary": "ヴァイオリニスト･髙嶋ちさ子さんの父で､92歳の音楽プロデューサー･髙嶋弘之さんは糖尿病と向き合いながらも､｢ストレスをかけない食事｣でイキイキと暮らしています。92歳にしてCDデビューも果たした､…"
   },
   {
-   "title": "「第4の肉」注目の羊 輸入量増加",
-   "link": "https://news.yahoo.co.jp/pickup/6608302?source=rss",
+   "title": "こどもNISAスタート 年間60万円",
+   "link": "https://news.yahoo.co.jp/pickup/6608413?source=rss",
    "region": "biz",
-   "ts": 1798698634.0,
+   "ts": 1798764369.0,
    "source": "Yahoo!ニュース 経済",
    "summary": ""
   },
   {
-   "title": "元ゴールドマン･サックスの父が我が子に｢お年玉｣で教えている現実　投資は｢したい人｣ばかりで｢されたい人｣が少ない | ライフ | 東洋経済オンライン",
-   "link": "https://toyokeizai.net/articles/-/968276?utm_source=rss&utm_medium=http&utm_campaign=link_back",
+   "title": "認知症を引き起こす｢ペットボトル飲料｣のリスク…亡くなった人の脳から｢クレヨン1本分｣の微小プラスチックが検出された（再配信） | ライフ | 東洋経済オンライン",
+   "link": "https://toyokeizai.net/articles/-/967663?utm_source=rss&utm_medium=http&utm_campaign=link_back",
    "region": "biz",
-   "ts": 1798751700.0,
+   "ts": 1798765200.0,
    "source": "東洋経済オンライン",
-   "summary": "お年玉の使い道に｢貯金｣や｢投資｣を選ぶ家庭が増える中で､ただお金を管理するだけでなく､お金の本質や社会で果たす役割を子どもにどう教えるか――。人気の経済小説『きみのお金は誰のため』の著者が､未来を…"
+   "summary": "ペットボトルや日常のプラスチック製品が､実は脳に微粒子として蓄積し､認知症リスクにも関わる――そんな驚きの研究結果が明らかになりました。気付かぬうちに脳内に溜まるナノプラスチックの影響と､今すぐ始め…"
   },
   {
-   "title": "マチアプに疲れ どう距離縮める",
-   "link": "https://news.yahoo.co.jp/pickup/6608295?source=rss",
+   "title": "郵便料金値上げ方針 はがき120円",
+   "link": "https://news.yahoo.co.jp/pickup/6608406?source=rss",
    "region": "biz",
-   "ts": 1798694425.0,
+   "ts": 1798760193.0,
    "source": "Yahoo!ニュース 経済",
    "summary": ""
+  },
+  {
+   "title": "36歳の医師が5年間ひきこもり､エリート一家はバラバラになった〜城山真一『月曜のこない部屋』第1話全公開（2） | ライフ | 東洋経済オンライン",
+   "link": "https://toyokeizai.net/articles/-/968031?utm_source=rss&utm_medium=http&utm_campaign=link_back",
+   "region": "biz",
+   "ts": 1798763400.0,
+   "source": "東洋経済オンライン",
+   "summary": "ひきこもりは本人だけが悪いのか――。勤務医だった息子が突然5年間も部屋にこもるようになり､家族もバラバラになっていった。母は誰にも相談できず悩み続けるが､支援施設の提案にどんな決断を下すのか。胸に響…"
   }
  ],
  "ai": [
@@ -166,102 +191,114 @@
    "summary": "プロンプトを直したら次の1回はうまくいった。それ、ほんまに直ったんか、たまたまなんか、どっちやろ？この本では、AIの出力を同じ基準で繰り返し採点する「evals」を、合否の決め方からPromptfooでの実行まで順番に解説するで。10回中8回と10回中10回の差をどう読むか、ざっくりした指示では直らんかったスライドのはみ出しをどう直したか、DeckOne AIでの実測記録もそのまま載せとるで。"
   },
   {
-   "title": "LLM-jp-4.2-8B は 8B なのに、会話1トークンあたりの KV が本番の 30B の約10倍ある",
-   "link": "https://qiita.com/nakanokensetsu/items/f6ec87375434b4845ff7",
+   "title": "生成 AI モデルのサポート終了に備える：90 日前の警告・使っている所の一覧・後継への一括切り替えを実装した【Production Ready Suite】",
+   "link": "https://qiita.com/engchina/items/050aeaf6d3f18c2d9a0b",
    "region": "ai",
-   "ts": 1798755321.0,
+   "ts": 1798795565.0,
    "source": "Qiita LLM",
-   "summary": "国立情報学研究所が12月25日に、日本語に強い「LLM-jp-4.2」シリーズの1本目として 8B の思考モデルを公開しました。重みは Apache 2.0 で、公式の FP8 版と GGUF 版もあります。vLLM の起動手順が用意されていて、FP8 版は 10.2GB ..."
+   "summary": "はじめに\n生成 AI のモデルには、提供が終わる日があります。終わったモデルを指定したままの所は、その日を境に動かなくなります。\n困るのは、モデルの指定が 1 か所ではないことです。全体の既定、業務ごとの Agent、検索のプロファイル。どこで使っているかを探して 1 つ..."
   },
   {
-   "title": "学習も分析もオフなのにコード送信。ChatGPT Desktop最大1MiBアップロードの仕組みと対策",
-   "link": "https://qiita.com/vivoje/items/e2c95df4f19df2f7ad59",
+   "title": "2027年の AI 学習の最初の一歩：小さく任せる・記録する・止め方を先に決める",
+   "link": "https://zenn.dev/neuralalpha/articles/ai-first-step-2027",
    "region": "ai",
-   "ts": 1798754852.0,
-   "source": "Qiita ChatGPT",
-   "summary": "AIコーディングツールで「学習オフ・分析オフ」にしていれば、コードは勝手に送られないと思っていませんか。2026年12月31日、ChatGPT Desktopでその前提を覆す挙動が報告され、海外の開発者コミュニティで大きな議論になっています。\nこの記事では、業務リポジトリ..."
-  },
-  {
-   "title": "コードが書けない私が、Claude Code に指示文を貼って任せたら、アプリの新機能が一晩でほぼできた",
-   "link": "https://zenn.dev/yamamotoxqx/articles/8b98df44c6b946",
-   "region": "ai",
-   "ts": 1798750415.0,
+   "ts": 1798794926.0,
    "source": "Zenn Claude",
-   "summary": "前の記事 コード1行も書けない私が、Claude Codeと「4K60fps録画＆低遅延Webカメラ」のiPhoneアプリを作った話 PC アプリが無いと動かない iPhone アプリを、App Store に通すまで iPhone を PC の録画カメラ兼 Webカメラにするアプリ「Mado」を作っています。コードは今回も 1 行も書いていません。 大晦日の夜、ためていた新機能を全部まとめた指示"
+   "summary": "今年こそ AI を使いこなしたい、と思って新しい講座や本を探している人へ。 私はこの数か月、Claude に副業の仕事（記事の下書き・販売ページの点検・数字の集計など）を毎日任せて運用してきました。うまくいったことより、止まったこと・やめたことのほうが多かったのですが、振り返ると、最初にやるべきだったことは「AI について学ぶこと」ではなく、自分の仕事を1つ、小さく任せてみることでした。 この記事"
   },
   {
-   "title": "AI時代に、パソコンは必要なのだろうか — iPhoneとiPad miniとApple Watchで、パソコン中心の生活をやめた話",
-   "link": "https://zenn.dev/noah33/articles/ai-era-personal-computer",
+   "title": "無料でAIエージェントの利用先を定額プラン・割安API・無料枠の3段階で自動切り替えしトークン消費も抑えて作業を止めずに続けられるオープンソースのAIルーター「9Router」、40以上のプロバイダーに対応しセルフホストも可能",
+   "link": "https://gigazine.net/news/20270101-9router/",
    "region": "ai",
-   "ts": 1798716567.0,
-   "source": "Zenn LLM",
-   "summary": "本記事は個人の学習と考察をまとめたもので、所属組織の公式見解ではありません。 — iPhoneとiPad miniとApple Watchで、パソコン中心の生活をやめた話 — 私はAIエージェントの開発に携わり、自分でもAI基盤を構築して運用しています。 ここ半年ほどで、AIエージェントが人間に代わってコンピューターを操作し、調査や資料作成、プログラミングといった仕事を自律的に進められるようになっ"
-  },
-  {
-   "title": "コアテーマの設定によって探索結果はどう変わるのか #28",
-   "link": "https://zenn.dev/seconddeep/articles/log-exploration-028",
-   "region": "ai",
-   "ts": 1798713358.0,
-   "source": "Zenn ChatGPT",
-   "summary": "Human–AI Dialogue × ログ探索 第28回 連載概要と記事一覧 前回の検証では、コアテーマによる探索結果からサブテーマを形成し、そのサブテーマについて再探索することで、最初の探索では回収できなかった情報を回収できる可能性について検討しました。この方法については、実際の記事制作におけるHuman-in-the-loopの探索フローに組み込むことを考えています。 ただし、サブテーマの形"
-  },
-  {
-   "title": "無料でAIエージェント向けのスクレイピング・データ抽出をセルフホストできる「Crawl4AI」、クラウド版はページ変更監視・Googleマップ情報取得・人物や企業の調査・有名サイト検索にも対応",
-   "link": "https://gigazine.net/news/20261231-crawl4ai/",
-   "region": "ai",
-   "ts": 1798696800.0,
+   "ts": 1798794000.0,
    "source": "GIGAZINE",
-   "summary": "AIエージェントでウェブ上の情報を継続的に収集しようとするとページの取得・データ抽出・変更監視・店舗や企業の調査など用途ごとに別々のツールを使い分ける必要があります。こうした作業を1つにまとめウェブページから情報を集めるスクレイピングやデータ抽出を手元の環境で動かせるセルフホスト型のオープンソースとして提供しつつ、公式クラウドサービスではページ変更監視・Googleマップの情報取得・人物や企業の調"
+   "summary": "Claude CodeやCodexなどのAIコーディングエージェントで開発を進めていると利用上限に達して作業が止まったりAPI利用料がかさんだりすることがあります。そこで既存の定額プラン・割安API・無料枠の3段階を自動で切り替え、AIとのやり取りで消費する処理単位のトークンも公称で20％から65％抑えられる、MITライセンスの無料オープンソースAIルーターが「9Router」です。続きを読む.."
   },
   {
-   "title": "ChatGPT vs. Google検索──どっちで調べるのが学習効果が高い？　8日間の実験で検証した研究",
-   "link": "https://www.itmedia.co.jp/news/article/2612/31/2000004461/",
+   "title": "実務で毎日使っているAIコーディングツール・サービス10選",
+   "link": "https://qiita.com/NekoByte/items/0ca2c290bfa34ff54ddd",
    "region": "ai",
-   "ts": 1798686000.0,
-   "source": "ITmedia AI+",
-   "summary": "米ジョージア工科大学やミシガン大学などに所属する研究者らが発表した論文「Learning by Chatting? Investigating the Impact of Generative AI on Information Seeking and Learning」は、AIチャットbotと検索エンジンではどちらが学習効果が高いかを検証した研究報告だ。"
-  },
-  {
-   "title": "ローカルLLMに必要なVRAMを、GGUFのファイルサイズから見積もる",
-   "link": "https://qiita.com/openmodelsnow/items/74b39238510c21db5786",
-   "region": "ai",
-   "ts": 1798753994.0,
-   "source": "Qiita LLM",
-   "summary": "この記事で分かること\n「このGPUで、あのローカルLLMは動くのか」を、ダウンロードする前に見積もる方法です。使うのは、Hugging Faceに書かれているファイルサイズと config.json だけです。\n\n早見の式：GGUFのファイルサイズ × 1.2 が、GPU..."
-  },
-  {
-   "title": "米カリフォルニア州法AB 1609：顧客対応AIの表示、担当者につなぐ15分の目安、対象企業、制裁金、日本の指針",
-   "link": "https://qiita.com/quotidia/items/dd381292b3786a335357",
-   "region": "ai",
-   "ts": 1798750865.0,
+   "ts": 1798783278.0,
    "source": "Qiita ChatGPT",
-   "summary": "本記事は筆者が運営する AI Quotidia の海外ニュース解説記事です。\n\n米カリフォルニア州で、現地の2027年1月1日(金)に「AB 1609」という法律が施行されます。\n\n要点\n\n対象は全米の年間総売上高が5億ドルを超える企業で、客はカリフォルニア州に住む人\n対..."
+   "summary": "同じエラーで30分詰まっていたのに、AIに投げたら10秒で解決した——そんな経験をきっかけに、気づけば開発のあらゆる場面でAIツールを頼るようになっていました。とはいえ全部が全部便利なわけではなく、向き不向きもあります。ここでは、実際に業務で使い続けて「これは手放せない」と..."
+  },
+  {
+   "title": "Ollamaのformat=jsonで構造化出力を安定させる：実測と検証の書き方",
+   "link": "https://zenn.dev/warrobotsxyz/articles/ollama-structured-output-json",
+   "region": "ai",
+   "ts": 1798761623.0,
+   "source": "Zenn LLM",
+   "summary": "LLMの出力をそのままプログラムで使うと、前置きやMarkdownのコードフェンスが混ざって json.loads() が失敗します。Ollamaの format: \"json\" は、JSONだけを返すようモデルに制約できます。 この記事では、実際に構造化出力を生成し、パースと検証の書き方を確認します。 時短向けショートカット: 手元の PC で VRAM 占有や生成速度をすぐ確認したい場合は無料"
+  },
+  {
+   "title": "図解で分かる「AI変革」のギモン　DXとの違い、情シス任せにしない推進体制――まとめてチェック",
+   "link": "https://www.itmedia.co.jp/business/articles/2701/01/news005.html",
+   "region": "ai",
+   "ts": 1798758000.0,
+   "source": "ITmedia AI+",
+   "summary": "AI時代に叫ばれる「AI変革」は、DXとどう違うのでしょうか。情シスに頼らないAI推進体制をどう作ればよいのでしょうか。「AX」のギモンを解説します。"
+  },
+  {
+   "title": "Androidの音声アシスタントをハンズフリーで使うために、テストで分けて確認した4つの状態",
+   "link": "https://zenn.dev/kingkhayoh/articles/ca414b3cfc40e8",
+   "region": "ai",
+   "ts": 1798734026.0,
+   "source": "Zenn ChatGPT",
+   "summary": "Androidで「Hey Jarvis」のようなウェイクワード（起動フレーズ）を使い、画面に触れずにAIアシスタントを呼び出す場合、音声の認識に成功しただけでは、ハンズフリー操作が成功したとはいえません。 ブラジルでAndroid向けの音声ランチャーAssiFalaを開発しているKing Khayoh Projectsです。閉鎖テスト中のアプリとは別に、開発版（0.4.5、Code 18）をGal"
+  },
+  {
+   "title": "River-1-Baseの仕組み：2.66兆パラメータとMoE・Engramの関係",
+   "link": "https://qiita.com/sponge841841/items/e56e7a9b159ded64ca05",
+   "region": "ai",
+   "ts": 1798794835.0,
+   "source": "Qiita LLM",
+   "summary": "個人開発しているもの\n日々の開発で得た知識を発信しながら、「あったら便利」「作ってみたい」と思ったアイデアを形にしています。\nこれまでに、グループ旅行アプリ Trip Supporter、スコア管理サービス PointPia、リアルタイム共有サービス JustNow など..."
+  },
+  {
+   "title": "Anthropicの新言語Rattleが気になったのでZip解凍ツールを作ったら、テスト3,000回でも見えない1行があった",
+   "link": "https://zenn.dev/kei013144/articles/648fc54547c955",
+   "region": "ai",
+   "ts": 1798794017.0,
+   "source": "Zenn Claude",
+   "summary": "次の1行に、まずいところがあります。どこかわかるでしょうか。 ZIPの中のファイル名を見て、最後の文字が/ならフォルダとして扱う、という処理です。 問題は、名前が空のときです。name.len()は0なので、0から1を引くことになります。 このコードは、Anthropicが2026年12月に公開した言語「Rattle」で作った、Zip解凍ツールrzipの一部です。ランダムに壊したZIPを3,000"
   }
  ],
  "music": [
   {
-   "title": "インドの“阿部寛”も出演… ネトフリ配信『池の水ぜんぶ抜く大作戦』ゲスト＆助っ人発表 カンボジアの“藤井風”＆タイの“出川哲朗”も…【出演者一覧】 - 福井新聞社",
-   "link": "https://news.google.com/rss/articles/CBMibEFVX3lxTE04UVQxV3kwSlFsS3VuOUFQeEJyTlBENV9JTUNLZFQwTU5qckNyekhnQ2RYV2w2empOa3hnOXVfMFNYMVhoVFhzNG5NWkVfN3hFUWRkbEVyZndVQWZWdzNodVZqNGJvWVVraEhSWQ?oc=5",
+   "title": "【紅白】杏里のステージに藤井 風(Fujii Kaze)の兄・藤井 空が登場 トランペット演奏に「やっぱり上手なんだな」 - オリコンニュース",
+   "link": "https://news.google.com/rss/articles/CBMiWkFVX3lxTFBiSWxnbmRJM3gyTFhERU52bFBNM0ZBb3ZXLVhXWFFtRl9OWnlkUTA2NzREeUpUU2Z4MEJwTEMwU0w4NnFoSVFJOWpKU2xVSDJELTJfWld1THphQQ?oc=5",
    "region": "music",
-   "ts": 1798702080.0,
-   "source": "福井新聞社",
-   "summary": "インドの“阿部寛”も出演… ネトフリ配信『池の水ぜんぶ抜く大作戦』ゲスト＆助っ人発表 カンボジアの“藤井風”＆タイの“出川哲朗”も…【出演者一覧】  福井新聞社",
+   "ts": 1798786906.0,
+   "source": "オリコンニュース",
+   "summary": "【紅白】杏里のステージに藤井 風(Fujii Kaze)の兄・藤井 空が登場 トランペット演奏に「やっぱり上手なんだな」  オリコンニュース",
    "artist": [
     "藤井風"
    ],
-   "new": false
+   "new": true
   },
   {
-   "title": "サブスク時代のNHK紅白歌合戦！Adoもミセスもピンク・レディーも小林旭も、ぜーんぶ今の歌 - Re:minder",
-   "link": "https://news.google.com/rss/articles/CBMiRkFVX3lxTE8xS0Y0Z202U3FLMFQ1ek8tWS16S1NJYUhIXzhOZHAyZWVFcE1HXzdlWmdrNFBqaGNsRWlEUzhYLVFWY0x1SVE?oc=5",
+   "title": "BUCK-TICK、ダブルリードトラックシングル「獣たちの夜/RONDO」から 新曲「RONDO」の初オンエアが決定！ - WWSチャンネル",
+   "link": "https://news.google.com/rss/articles/CBMiigFBVV95cUxPbWxPRWlCQmtDQmdmLS1aMFFtZnBraW96ci00bDF1eFl1a0tUVG5DZFRYNzk4RnV0cExXckctcWhZY3ZOWmRnQ19NNGVYZkQzM1ZMVGN1cHJqVU0tNF9SdTRmeHNwMDdHcGU4RmxSRXl5NEZGekcxcEh0Y0FVSlBlTDZrSUM5QVB6QkE?oc=5",
    "region": "music",
-   "ts": 1798664669.0,
-   "source": "Re:minder",
-   "summary": "サブスク時代のNHK紅白歌合戦！Adoもミセスもピンク・レディーも小林旭も、ぜーんぶ今の歌  Re:minder",
+   "ts": 1798778665.0,
+   "source": "WWSチャンネル",
+   "summary": "BUCK-TICK、ダブルリードトラックシングル「獣たちの夜/RONDO」から 新曲「RONDO」の初オンエアが決定！  WWSチャンネル",
+   "artist": [
+    "BUCK-TICK"
+   ],
+   "new": true
+  },
+  {
+   "title": "【紅白】Ado、松原みきの名曲熱唱 親交深い浜辺美波もあだ名交え期待寄せる - ライブドアニュース",
+   "link": "https://news.google.com/rss/articles/CBMiX0FVX3lxTFBGdm9zVWIzLUNmR0s3OWhkTURLQ0Z0UzJKSVJpbmZQX2hOQ24tZVhUOV8zNkdrUHg2M3BFaWFaZE9sUnVEWTI0SVNySGZpTEZ5U1JBSzBBRkZiTDlRVFRr?oc=5",
+   "region": "music",
+   "ts": 1798724798.0,
+   "source": "ライブドアニュース",
+   "summary": "【紅白】Ado、松原みきの名曲熱唱 親交深い浜辺美波もあだ名交え期待寄せる  ライブドアニュース",
    "artist": [
     "Ado"
    ],
-   "new": false
+   "new": true
   },
   {
    "title": "film A moment (live ver.) -TK from 凛として時雨- Guitar Cover - YouTube",
@@ -288,18 +325,6 @@
    "new": false
   },
   {
-   "title": "BUCK-TICK TOUR 2007 天使のリボルバー セットリストまとめ - もとりょこblog -",
-   "link": "https://news.google.com/rss/articles/CBMiSkFVX3lxTE81bmdmNjNYYkJ5Z2Y3cVFma1l5Z1dGQW1rcGFHWmVEa1haX0hzb2pwTk16ZTU2RnhpM0I3QVM2VElsem1tN0lLSE93?oc=5",
-   "region": "music",
-   "ts": 1798554812.0,
-   "source": "もとりょこblog -",
-   "summary": "BUCK-TICK TOUR 2007 天使のリボルバー セットリストまとめ  もとりょこblog -",
-   "artist": [
-    "BUCK-TICK"
-   ],
-   "new": false
-  },
-  {
    "title": "ピャビョーク山で作家のナム・カオとトー・ホアイにタイ語を教えた教師の物語。 - Vietnam.vn",
    "link": "https://news.google.com/rss/articles/CBMiogFBVV95cUxNWGxvNTVjeEo0TjRZTmJGUEw3M08xeU52SGVMbkdIaHhiREtQMnZnWFRlMlRtWXRNRWVOVlhrS0RKWmY5d0l6YW1ydzBZclJIX3pWVFU4UlhFbUNCUm1hUDBERXNMZEdNNmk3ajE0VFVZUldSZl9qakk5REg2OUpwMUZuWDhFV29ISHRNRGw2TFNONEwteUNtQ1c4VUZ6UDJhbFE?oc=5",
    "region": "music",
@@ -312,28 +337,40 @@
    "new": false
   },
   {
-   "title": "藤井 風、大阪スーパー玉出で買い物姿に反響 ヒョウ柄コーデ…「大阪似合いすぎてやばい」の声 - 福井新聞社",
-   "link": "https://news.google.com/rss/articles/CBMibEFVX3lxTFBrZTBhR3BSUkdpbnBfNWFaMk9RYzczRGRMV3NTTnozbEk0SEdDQUtVbHhZYUt2TkVEdDBKRUxlRUFMWHZxTkFpQzAwVzJFVWFRYTJFOW9lbHBfcVRCNTV5dGZQRFhuaVkxcFd5cA?oc=5",
+   "title": "【2026年邦楽ライブレポまとめ】あいみょん／EBiDAN／藤井 風／米津玄師ら 日本を沸かせたライブの数々を振り返る - Yahoo!ニュース",
+   "link": "https://news.google.com/rss/articles/CBMif0FVX3lxTFAtdzgtNk5kN2Z0QVJSelp2Y0VwSGJYUHQxU1I2RTNsMTRzcmFQSExzX2d5aDlsNUk4UHRZZmxLMGlsN0pseWlxWUFwZnhsMzc2blhORFZxODVDMk1oVVNBWWpPUlpseUhibk1WM3NnRUNuSnZHUDQ3SDFDZXAyTVE?oc=5",
    "region": "music",
-   "ts": 1798701127.0,
-   "source": "福井新聞社",
-   "summary": "藤井 風、大阪スーパー玉出で買い物姿に反響 ヒョウ柄コーデ…「大阪似合いすぎてやばい」の声  福井新聞社",
+   "ts": 1798772710.0,
+   "source": "Yahoo!ニュース",
+   "summary": "【2026年邦楽ライブレポまとめ】あいみょん／EBiDAN／藤井 風／米津玄師ら 日本を沸かせたライブの数々を振り返る  Yahoo!ニュース",
    "artist": [
     "藤井風"
+   ],
+   "new": true
+  },
+  {
+   "title": "BUCK-TICK TOUR 2007 天使のリボルバー セットリストまとめ - もとりょこblog -",
+   "link": "https://news.google.com/rss/articles/CBMiSkFVX3lxTE81bmdmNjNYYkJ5Z2Y3cVFma1l5Z1dGQW1rcGFHWmVEa1haX0hzb2pwTk16ZTU2RnhpM0I3QVM2VElsem1tN0lLSE93?oc=5",
+   "region": "music",
+   "ts": 1798554812.0,
+   "source": "もとりょこblog -",
+   "summary": "BUCK-TICK TOUR 2007 天使のリボルバー セットリストまとめ  もとりょこblog -",
+   "artist": [
+    "BUCK-TICK"
    ],
    "new": false
   },
   {
-   "title": "milet、Ado、FUNKY MONKEY BΛBY'S 注目のNew Songをピックアップ ―USENディレクターズ・チョイス - USENの音楽情報サイト",
-   "link": "https://news.google.com/rss/articles/CBMihAFBVV95cUxOZTN5UU1iM21rRm90WnBWOTdtX1QzVXpGRWlRdjN0dElfQlRMLUhjeV90cUZfR3poV01UWWw0V3V1dldNRk83dDg3dTFlcEk2OW00eFJpcW83UnlLd01tc3hxNUw4TEpJTmZYY01fZFJ4NktNQWtONk9BQXFHZldvVmZmaDQ?oc=5",
+   "title": "紅白　3年ぶり出場のAdo、キタニタツヤとSPステージ…シティポップの名曲「真夜中のドア〜Stay　With　Me」も - ｄメニューニュース",
+   "link": "https://news.google.com/rss/articles/CBMitgFBVV95cUxNMlE1di1raF9EMkdQbnE5THp5YkEwZkZ5RFhkMlc0dVlFNkRIX2JEVXdteU5DelV3d29LWEp4ZnVBb1gzUE1EcjB6ano3OVVzNVp6SWpvM3JrYllpOXJYQlJGdkJkMUNmVnR1bTJBQ0V0cFRrR1c2ZWZGYkRhVDdyRjZHaW8zRWpBdllzMHhWajR3aE9iNFkxM1VtWDBZMHN2cklmRU9ERlhLbm9YQ1pXV2U2aWtaQdIBuwFBVV95cUxQQUxxWUIxVi10NFpucVJDVVlMc3VERDR4bjBoNW5OcE5xWkFBLURfQ1c1aFhBOXBhMi1NM3ozeHROZW5EQk1QWGdKZExMNTMwU2FzN2VydWtCQU1CcmtVdUw3QVppTUxPY2tIN0g4b01FeEZqY3dXQmRUdXpfNGhVUDVTemg5WG1kYWEyeWxrZ21HWTQwY0VvV0FyNDBPWXFCMmVCMFBiSXZ4VjRwSjZ4N29EbHJ1NmdZWHo0?oc=5",
    "region": "music",
-   "ts": 1798609633.0,
-   "source": "USENの音楽情報サイト",
-   "summary": "milet、Ado、FUNKY MONKEY BΛBY'S 注目のNew Songをピックアップ ―USENディレクターズ・チョイス  USENの音楽情報サイト",
+   "ts": 1798721940.0,
+   "source": "ｄメニューニュース",
+   "summary": "紅白　3年ぶり出場のAdo、キタニタツヤとSPステージ…シティポップの名曲「真夜中のドア〜Stay　With　Me」も  ｄメニューニュース",
    "artist": [
     "Ado"
    ],
-   "new": false
+   "new": true
   },
   {
    "title": "＜画像3 / 4＞凛として時雨TKが語る「本作りは自分の鳴らす音楽と近いものを感じた」 - ウォーカープラス",
@@ -344,18 +381,6 @@
    "summary": "＜画像3 / 4＞凛として時雨TKが語る「本作りは自分の鳴らす音楽と近いものを感じた」  ウォーカープラス",
    "artist": [
     "凛として時雨"
-   ],
-   "new": false
-  },
-  {
-   "title": "BUCK-TICK TOUR PARADE 2007 セットリストまとめ - もとりょこblog -",
-   "link": "https://news.google.com/rss/articles/CBMiSkFVX3lxTFBiUzlmd0loaklqWGZwYmFISW82OGxkTVJOeHJaTUU0bHZ4a2RvcnAwLThZYU1XMldvbWxsWGd4WWdnNk5sN0hnbVpn?oc=5",
-   "region": "music",
-   "ts": 1798554809.0,
-   "source": "もとりょこblog -",
-   "summary": "BUCK-TICK TOUR PARADE 2007 セットリストまとめ  もとりょこblog -",
-   "artist": [
-    "BUCK-TICK"
    ],
    "new": false
   }
